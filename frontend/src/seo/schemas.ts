@@ -21,7 +21,7 @@ export function getOrganizationSchema() {
     logo: `${SITE_URL}/favicon.svg`,
     image: `${SITE_URL}/images/bombayB1.webp`,
     description:
-      'Premier commercial interior designers and turnkey contracting firm in Mumbai. Specializing in corporate offices, executive boardrooms, commercial fit-outs, and bespoke atelier millwork.',
+      'Premier commercial interior designers and turnkey contracting firm in Mumbai. Specializing in corporate offices, executive boardrooms, and commercial fit-outs.',
     telephone: BUSINESS_INFO.phone,
     email: BUSINESS_INFO.email,
     priceRange: BUSINESS_INFO.priceRange,
@@ -61,7 +61,7 @@ export function getOrganizationSchema() {
       'Workspace Spatial Planning',
       'Mechanical, Electrical & Plumbing (MEP) Engineering',
       'HVAC Systems & Acoustics',
-      'Bespoke Joinery & Millwork',
+      'Custom Joinery & Furniture',
       'Airport Commercial Interior Design',
       'Aviation Office & Lounge Fit-Outs',
     ],

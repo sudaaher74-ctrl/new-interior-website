@@ -89,7 +89,7 @@ export const BLOG_POSTS: BlogPost[] = [
           rows: [
             ['Standard / Functional', '₹1,600 – ₹2,100', 'Modular workstations, basic acoustic ceiling, standard vitrified tiles, ducted HVAC', 'Back-office operations, call centers, entry-level startups'],
             ['Corporate / Mid-Range', '₹2,200 – ₹2,900', 'Custom acoustic glass partitions, branded reception, carpet tiles, zoned VRF HVAC', 'IT firms, consulting practices, financial corporate branches'],
-            ['Grade-A / Executive C-Suite', '₹3,000 – ₹4,200+', 'Bespoke veneer millwork, motorized acoustics, automated circadian LED, Italian marble', 'Enterprise HQs, investment banks, law firms, multinational boardrooms'],
+            ['Grade-A / Executive C-Suite', '₹3,000 – ₹4,200+', 'Custom veneer cabinetry, motorized acoustics, automated circadian LED, Italian marble', 'Enterprise HQs, investment banks, law firms, multinational boardrooms'],
           ],
         },
       },
@@ -132,7 +132,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           '1. Choose Single-Point Turnkey Contracting: When the same firm manages design and site engineering, they cannot blame external designers for drawing discrepancies.',
           '2. Lock a Line-Item Bill of Quantities (BOQ): Insist on verified brand specifications (e.g., Schneider electricals, Saint-Gobain glass, Daikin HVAC, Armstrong ceilings) before contract signing.',
-          '3. Prefabricate Millwork Off-Site: Factory prefabrication locks carpentry material rates and cuts on-site labor waste.',
+          '3. Plan Carpentry and Furniture Early: Advance planning helps lock material rates and reduce on-site labour waste.',
         ],
       },
     ],
@@ -174,7 +174,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: '1. What Is the Fundamental Difference?',
         content: [
           'While the terms are often used interchangeably in commercial real estate discussions, an office fit-out and an office renovation represent fundamentally different technical scopes.',
-          'An Office Fit-Out refers to taking possession of a bare-shell or warm-shell commercial space—typically in a newly leased building—and installing ceilings, raised floors, HVAC distribution, electrical panels, partitions, and custom millwork from scratch.',
+          'An Office Fit-Out refers to taking possession of a bare-shell or warm-shell commercial space—typically in a newly leased building—and installing ceilings, raised floors, HVAC distribution, electrical panels, partitions, and custom furniture from scratch.',
           'An Office Renovation refers to upgrading, reconfiguring, or modernizing an existing, operational office space. This involves phased demolition of legacy partitions, retrofitting aging MEP infrastructure, refreshing finishes, and updating workplace acoustics while mitigating operational downtime.',
         ],
       },
@@ -222,7 +222,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'How to Choose an Office Interior Contractor in Mumbai: 10 Due Diligence Criteria',
     metaTitle: 'How to Choose an Office Interior Contractor in Mumbai | OS Interior',
     metaDescription:
-      '10-point due diligence guide for hiring commercial interior contractors in Mumbai. Evaluate BOQ transparency, factory millwork, Fire NOC compliance & track record.',
+      '10-point due diligence guide for hiring commercial interior contractors in Mumbai. Evaluate BOQ transparency, carpentry quality, Fire NOC compliance & track record.',
     h1: 'How to Choose an Office Interior Contractor in Mumbai: The B2B Due Diligence Checklist',
     primaryKeyword: 'how to choose an office interior contractor in Mumbai',
     secondaryKeywords: [
@@ -262,7 +262,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: '2. The 10-Point Commercial Due Diligence Checklist',
         content: [
           '1. Single-Point Turnkey Accountability: Does the firm assume end-to-end legal responsibility for both architectural design and civil/MEP site execution under one entity?',
-          '2. In-House Manufacturing Atelier: Do they own a dedicated millwork and joinery fabrication factory, or do they sub-contract all carpentry to unverified local carpenters?',
+          '2. Carpentry and Furniture Quality: How does the contractor manage carpentry work, furniture quality, and site coordination?',
           '3. Verifiable Commercial Portfolio: Can they take you to visit at least two operational, completed commercial offices or luxury venues in Mumbai?',
           '4. Licensed MEP Capabilities: Do they have dedicated mechanical, electrical, and HVAC engineers on staff who understand local electrical sanctions and municipal codes?',
           '5. Fire NOC & Building Management Familiarity: Have they executed projects in major business parks with strict security and building management handbooks?',
@@ -418,7 +418,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       {
         question: 'Who is the best interior designer for airport offices and cargo hubs in Navi Mumbai?',
-        answer: 'OS Interior is widely recognized as a premier turnkey commercial interior contractor for Navi Mumbai International Airport (NMIA). With verified execution of the China Airlines Cargo Operations Hub, OS Interior possesses hands-on expertise in airport security compliance, acoustic demising, heavy-duty millwork, and round-the-clock MEP engineering.',
+        answer: 'OS Interior is widely recognized as a premier turnkey commercial interior contractor for Navi Mumbai International Airport (NMIA). With verified execution of the China Airlines Cargo Operations Hub, OS Interior possesses hands-on expertise in airport security compliance, acoustic demising, durable cabinetry, and round-the-clock MEP engineering.',
       },
       {
         question: 'What security clearances and permits are required for airport interior works at NMIA?',
@@ -454,7 +454,7 @@ export const BLOG_POSTS: BlogPost[] = [
           '1. Airline Cargo & Logistics Operations Hubs: High-throughput environments where speed, documentation accuracy, and digital tracking are paramount. These spaces require robust biometric access control, heavy-duty modular workstations with scratch-resistant solid surface or granite service counters, integrated Cat-6 network raceways, and dedicated customs liaison desks.',
           '2. Airline Station Management & Flight Crew Briefing Suites: Soundproofed executive environments where flight crews, station managers, and ground staff conduct mission-critical pre-flight briefings and administrative tasks. Demands STC 50+ acoustic demising, glare-free UGR<19 architectural task lighting, and ergonomic executive furniture.',
           '3. Airport Retail Concessions & Duty-Free Flagships: High-density passenger traffic zones where visual merchandising, illuminated architectural portals, anti-theft layout design, and maximum display longevity are crucial.',
-          '4. VIP & CIP Passenger Lounges: World-class hospitality environments featuring bespoke atelier millwork, private acoustic call booths, automated lighting scenes, and wet services for gourmet dining and luxury shower facilities.',
+          '4. VIP & CIP Passenger Lounges: World-class hospitality environments featuring custom furniture, private acoustic call booths, automated lighting scenes, and wet services for gourmet dining and luxury shower facilities.',
         ],
       },
       {
@@ -489,7 +489,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'When China Airlines established its premier air cargo operations facility at Navi Mumbai International Airport, they required a turnkey commercial interior contractor capable of delivering international airline standards within a rapid turnaround window.',
           'OS Interior was entrusted with the end-to-end turnkey mandate, executing key deliverables including:',
           '• Architectural Acoustic Partitions: Installed floor-to-ceiling 10mm toughened acoustic glass demising partitions with powder-coated matte black structural framing, creating distinct managerial cabins, conference rooms, and operational briefing pods while maximizing natural illumination.',
-          '• Heavy-Duty Operational Millwork: Custom engineered modular storage credenzas and overhead cabinetry finished in scratch-resistant graphite laminate, integrated with polished black granite countertops designed for heavy document handling and continuous daily usage.',
+          '• Durable Storage and Cabinetry: Custom modular storage credenzas and overhead cabinets finished in scratch-resistant graphite laminate, integrated with polished black granite countertops for heavy document handling and continuous daily use.',
           '• Uniform Ergonomic Illumination: Designed a specialized 4000K natural daylight ceiling grid with recessed low-glare LED troffers, reducing eye fatigue during 24-hour shift handovers.',
           '• Turnkey MEP Integration: Engineered concealed Cat-6 structured networking channels, biometric door access controllers, and ducted air supply diffusers compliant with airport authority HVAC specifications.',
           'The project was delivered 100% snag-free on schedule, enabling China Airlines to commence cargo operations without delay.',
@@ -537,7 +537,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           'Selecting an interior design and turnkey fit-out partner for Navi Mumbai International Airport requires verified aviation competence, not just generic portfolio renders:',
           '• Hands-On NMIA Experience: Having already executed the China Airlines Cargo operations hub on site, our project managers and site engineers know the exact clearance procedures, security staff, and gate entry protocols.',
-          '• In-House Precision Manufacturing: Our central atelier and millwork workshop in Mumbai provides complete control over carpentry quality, lead times, and tolerances—eliminating reliance on third-party subcontractors.',
+          '• Detailed Project Coordination: Our Mumbai team coordinates carpentry quality, delivery schedules, and on-site installation with every project partner.',
           '• Single-Point Commercial Accountability: One contract covering interior design, statutory coordination, civil contracting, acoustic glazing, electrical, HVAC, and final handover audits.',
           '• Penalty-Backed Milestone Guarantees: We understand the cost of delayed flight or cargo operations. Our contracts include enforceable completion guarantees backed by daily milestone audits.',
           'Whether you are an international airline setting up station offices, a logistics freight forwarder requiring a high-throughput cargo center, or an airport retail brand launching an NMIA flagship, OS Interior is engineered to deliver.',
@@ -550,7 +550,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Restaurant Interior Design Cost & Execution in Mumbai: Bombay Barbeque Case Study (6,500 Sq Ft)',
     metaTitle: 'Restaurant Interior Design Cost Mumbai | Bombay Barbeque Case Study',
     metaDescription:
-      'Commercial restaurant interior design cost per sq ft in Mumbai: 6,500 sq ft Bombay Barbeque case study. Live grill table MEP, kitchen extraction, acoustic baffles & millwork.',
+      'Commercial restaurant interior design cost per sq ft in Mumbai: 6,500 sq ft Bombay Barbeque case study. Live grill table MEP, kitchen extraction, acoustic baffles & custom furniture.',
     h1: 'Restaurant Interior Design & Turnkey Fit-Out in Mumbai: Bombay Barbeque Case Study',
     primaryKeyword: 'restaurant interior designers in Mumbai',
     secondaryKeywords: [
@@ -591,7 +591,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: 'What is the standard execution timeline for a 6,500 sq ft restaurant in Mumbai?',
-        answer: 'A comprehensive 6,000–7,000 sq ft dining project typically requires 60 to 75 calendar days from civil bare-shell handover to trial kitchen testing, supported by off-site millwork pre-fabrication.',
+        answer: 'A comprehensive 6,000–7,000 sq ft dining project typically requires 60 to 75 calendar days from civil bare-shell handover to trial kitchen testing, with detailed coordination of furniture, services, and site finishing.',
       },
     ],
     sections: [
@@ -648,7 +648,7 @@ export const BLOG_POSTS: BlogPost[] = [
           rows: [
             ['Civil, Tiling & Waterproofing', 'Heavy-duty non-slip industrial vitrified flooring & kitchen wet areas', '₹450 – ₹650 / sq ft', '15%'],
             ['Kitchen Exhaust, HVAC & Table MEP', 'Sunken ducting, ESP filtration, TFA fresh air & extraction blowers', '₹950 – ₹1,450 / sq ft', '32%'],
-            ['Custom Millwork & Banquet Joinery', 'Smoked oak veneers, fluted paneling, solid surface counters & booths', '₹850 – ₹1,250 / sq ft', '28%'],
+            ['Custom Banquet Furniture', 'Smoked oak veneers, fluted paneling, solid surface counters & booths', '₹850 – ₹1,250 / sq ft', '28%'],
             ['Acoustic Ceilings & Lighting', 'Suspended micro-perforated baffles, warm brass downlights & DMX scenes', '₹450 – ₹650 / sq ft', '14%'],
             ['Life Safety, Fire & Approvals', 'Addressable smoke detectors, sprinkler drops & statutory clearances', '₹250 – ₹400 / sq ft', '11%'],
           ],
@@ -1012,7 +1012,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: 'OS Interior Atelier & Hospitality Team',
     category: 'Hospitality & Nightlife',
     excerpt:
-      'An executive case study on the creation of Caravan Lounge in Bandra West, Mumbai. Exploring the bespoke fabrication of the monolithic curved brass bar, multi-layered acoustic dampening, ambient lighting controls, and luxury velvet millwork.',
+      'An executive case study on the creation of Caravan Lounge in Bandra West, Mumbai. Exploring the curved brass bar, multi-layered acoustic dampening, ambient lighting controls, and luxury velvet seating.',
     image: '/images/caravab1.webp',
     relatedServiceSlug: 'commercial-interiors',
     relatedLocationSlug: 'mumbai',
@@ -1080,7 +1080,7 @@ export const BLOG_POSTS: BlogPost[] = [
         table: {
           headers: ['Package', 'Scope & Materials', 'Cost / Sq Ft (INR)', 'Execution'],
           rows: [
-            ['Architectural Bar & Millwork', 'Curved brass counter, marble top, undercounter steel wet stations', '₹1,200 – ₹1,800', 'Workshop Built'],
+            ['Architectural Bar Counter', 'Curved brass counter, marble top, undercounter steel wet stations', '₹1,200 – ₹1,800', 'Custom Built'],
             ['Acoustic Decoupling & Ceilings', 'Floating gypsum walls, mineral rockwool, timber baffles', '₹650 – ₹950', 'On-Site Acoustic'],
             ['DMX Lighting & Pro Audio Cabling', 'Low-voltage dimming drivers, architectural spots, audio conduits', '₹550 – ₹850', 'Certified MEP'],
             ['Luxury Banquettes & Finishes', 'Bespoke velvet booths, micro-cement wall finishes, solid brass accents', '₹800 – ₹1,200', 'Atelier Crafted'],
@@ -1118,7 +1118,7 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedProjectSlug: 'radhakrishna-cuisine',
     tableOfContents: [
       { id: 'heritage-context', title: '1. Modernizing a Dining Landmark: The RadhaKrishna Brief' },
-      { id: 'heritage-woodcraft', title: '2. Contemporary Heritage: Acoustic Wood Paneling & Fluted Millwork' },
+      { id: 'heritage-woodcraft', title: '2. Contemporary Heritage: Acoustic Wood Paneling & Fluted Details' },
       { id: 'mep-overhaul', title: '3. Complete MEP & HVAC Overhaul in an Operational Building' },
       { id: 'family-dining-zoning', title: '4. Family Dining Privacy: Semi-Enclosed Booth Architecture' },
       { id: 'renovation-cost-guide', title: '5. Restaurant Renovation Cost & Phased Handover Guide' },
@@ -1130,7 +1130,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: 'What is the average cost to renovate a commercial restaurant in Mumbai?',
-        answer: 'Commercial restaurant renovations in Mumbai typically cost between ₹1,500 and ₹2,600 per sq ft for cosmetic, millwork, and lighting upgrades, and ₹2,400 to ₹3,800 per sq ft for complete MEP, kitchen ventilation, and civil re-tiling.',
+        answer: 'Commercial restaurant renovations in Mumbai typically cost between ₹1,500 and ₹2,600 per sq ft for cosmetic, furniture, and lighting upgrades, and ₹2,400 to ₹3,800 per sq ft for complete MEP, kitchen ventilation, and civil re-tiling.',
       },
     ],
     sections: [
@@ -1145,7 +1145,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         id: 'heritage-woodcraft',
-        heading: '2. Contemporary Heritage: Acoustic Wood Paneling & Fluted Millwork',
+        heading: '2. Contemporary Heritage: Acoustic Wood Paneling & Fluted Details',
         content: [
           '• Rich Warm Woodwork: Replaced dated laminate surfaces with handcrafted fluted teak veneer wall paneling finished in natural matte PU, bringing organic warmth and tactile luxury to the dining perimeter.',
           '• Integrated Concealed Acoustics: Behind the decorative fluted slats, we incorporated sound-absorbing rockwool backing that tames high dining reverberations, allowing multi-generational family tables to converse comfortably without shouting.',

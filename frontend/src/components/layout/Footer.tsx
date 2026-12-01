@@ -51,7 +51,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-[#52525B] font-light leading-relaxed max-w-sm mb-6">
-              Premier commercial and corporate interior design and contracting firm. Delivering high-performance office fit-outs, executive boardrooms, and bespoke atelier millwork across Mumbai and pan-India.
+              Premier commercial and corporate interior design and contracting firm. Delivering high-performance office fit-outs, executive boardrooms, and considered interior detailing across India.
             </p>
             <div className="flex items-start gap-2.5 text-xs text-[#52525B] font-light">
               <MapPin className="h-4 w-4 text-[#8F6E38] shrink-0 mt-0.5" />

@@ -107,7 +107,7 @@ export default function HomePage() {
               </h2>
             </div>
             <p className="text-xs sm:text-sm text-stone-600 font-light max-w-md leading-relaxed">
-              Headquartered in Kandivali West, OS Interior deploys dedicated on-site engineering crews and factory-direct millwork to prime corporate clusters across the Mumbai Metropolitan Region.
+              Headquartered in Kandivali West, OS Interior deploys dedicated on-site engineering teams to corporate clusters across the Mumbai Metropolitan Region.
             </p>
           </div>
 

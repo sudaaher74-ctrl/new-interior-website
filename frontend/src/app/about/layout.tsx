@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About OS Interior | Commercial & Turnkey Interior Contractors Mumbai',
   description:
-    'Learn about OS Interior — premier commercial and corporate interior contracting studio headquartered in Kandivali, Mumbai. Uniting spatial design, civil MEP engineering & in-house millwork.',
+    'Learn about OS Interior — premier commercial and corporate interior contracting studio headquartered in Kandivali, Mumbai. Uniting spatial design, civil and MEP engineering, and turnkey execution.',
   alternates: {
     canonical: '/about',
   },

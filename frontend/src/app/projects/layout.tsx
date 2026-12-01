@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Commercial Interior Projects & Case Studies | OS Interior',
     description:
-      'Turnkey commercial and corporate interior portfolio by OS Interior. Realized corporate headquarters, dining venues, and bespoke architectural millwork.',
+      'Turnkey commercial and corporate interior portfolio by OS Interior. Realized corporate headquarters and dining venues across India.',
     url: 'https://osinterior.in/projects',
   },
 };

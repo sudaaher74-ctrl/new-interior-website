@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Corporate Interior Designers in Mumbai | OS Interior',
     description:
-      'Premier commercial interior design and turnkey contracting studio in Mumbai. Executive headquarters, commercial fit-outs, and bespoke atelier millwork.',
+      'Premier commercial interior design and turnkey contracting studio in Mumbai. Executive headquarters and commercial fit-outs across India.',
     url: SITE_URL,
     siteName: 'OS Interior',
     locale: 'en_IN',
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Corporate Interior Designers in Mumbai | OS Interior',
     description:
-      'Turnkey corporate & commercial interior design studio in Mumbai. Specialized in office fit-outs, space planning, and bespoke architectural millwork.',
+      'Turnkey corporate & commercial interior design studio in Mumbai. Specializing in office fit-outs and space planning across India.',
     images: ['/images/bombayB1.webp'],
   },
   robots: {

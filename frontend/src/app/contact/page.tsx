@@ -25,7 +25,7 @@ const PROJECT_TYPES = [
   'Restaurant & Dining',
   'Luxury Retail Flagship',
   'Hospitality & Lounge',
-  'Bespoke Joinery & Millwork',
+  'Custom Joinery & Furniture',
   'Turnkey Commercial Fit-Out',
 ];
 
@@ -224,7 +224,7 @@ function ContactContent() {
                   <Building className="h-4 w-4 text-[#8F6E38] shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-[#0F0F12] block font-semibold uppercase tracking-wider text-[11px] mb-0.5">
-                      Dedicated Millwork Atelier
+                      Project Execution Team
                     </strong>
                     Kandivali Fabrication Workshop, Western Mumbai
                   </div>
@@ -444,7 +444,7 @@ function ContactContent() {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Outline your timeline, desired hand-over date, key deliverables (e.g. civil, MEP, custom millwork), and current site condition (bare-shell, warm-shell, renovation)..."
+                      placeholder="Outline your timeline, desired hand-over date, key deliverables (e.g. civil, MEP, interiors), and current site condition (bare-shell, warm-shell, renovation)..."
                       className="w-full rounded-xl bg-stone-50 border border-stone-200 px-4 py-3 text-sm text-[#0F0F12] placeholder-stone-400 focus:border-[#8F6E38] focus:bg-white focus:outline-none transition-colors"
                     />
                   </div>

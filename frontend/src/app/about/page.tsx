@@ -43,7 +43,7 @@ export default function AboutPage() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-base sm:text-lg text-stone-600 font-light leading-relaxed max-w-3xl"
           >
-            Headquartered in Kandivali, Mumbai, OS Interior was founded with a singular conviction: fine architecture should never be compromised by multi-vendor fragmentation. We unite spatial planning, MEP engineering, and in-house factory millwork under unified master contractor accountability.
+            Headquartered in Kandivali, Mumbai, OS Interior was founded with a singular conviction: fine architecture should never be compromised by multi-vendor fragmentation. We unite spatial planning, MEP engineering, and on-site execution under unified master contractor accountability.
           </motion.p>
         </div>
 
@@ -121,7 +121,7 @@ export default function AboutPage() {
             <div className="pt-4 border-t border-stone-200 grid grid-cols-2 gap-4">
               <div>
                 <h4 className="text-xs uppercase tracking-[0.2em] font-medium text-[#8F6E38] mb-1">
-                  In-House Millwork
+                  Turnkey Execution
                 </h4>
                 <p className="text-xs text-stone-600 font-light">
                   12,000 sq ft manufacturing atelier handling precision joinery, stone carving &amp; metal craft.

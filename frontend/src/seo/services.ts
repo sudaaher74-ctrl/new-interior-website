@@ -282,7 +282,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
         items: ['VRF/VRV and ducted HVAC design and balancing', 'LT electrical panels, raceways, and server wiring', 'Plumbing lines, wet areas, and sanitary fixtures', 'Fire fighting, sprinkler systems, and smoke alarms'],
       },
       {
-        title: 'Factory-Direct Millwork & Finishing',
+        title: 'Interior Finishes & Furniture',
         description: 'Prefabricated architectural elements made in our atelier.',
         items: ['Bespoke reception desks, credenzas, and storage', 'Specialty ceiling designs (wooden louvers, grid, acoustic)', 'High-grade commercial painting & textured finishes', 'Final deep cleaning and turnkey handover'],
       },
@@ -484,7 +484,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
       },
       {
         title: 'Atelier Joinery & Handover',
-        description: 'In-house factory millwork with zero middleman markups.',
+        description: 'Carefully coordinated interior finishes and custom furniture.',
         items: ['Custom veneer boardroom tables & executive desks', 'Acoustic fluted wall paneling & glass demising partitions', 'Pre-commissioning air balance & electrical megger testing', 'Defect liability guarantee & formal handover'],
       },
     ],
@@ -503,7 +503,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
       },
       {
         question: 'How does OS Interior prevent design quality compromises during construction?',
-        answer: 'Unlike general contractors who sub-contract design, our in-house architects work directly alongside our site engineers and millwork craftsmen. Design integrity is maintained because the same studio is accountable from concept to ribbon-cutting.',
+        answer: 'Unlike general contractors who sub-contract design, our in-house architects work directly alongside our site engineers and project teams. Design integrity is maintained because the same studio is accountable from concept to ribbon-cutting.',
       },
     ],
   },

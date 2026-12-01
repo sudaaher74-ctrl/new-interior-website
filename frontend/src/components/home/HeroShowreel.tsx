@@ -62,7 +62,7 @@ export default function HeroShowreel() {
         >
           <span className="text-[#E8CD9B] text-xs">✦</span>
           <span className="text-[11px] sm:text-xs uppercase tracking-[0.3em] font-medium text-[#E8CD9B]">
-            Corporate Fit-Out &bull; Turnkey Contracting &bull; In-House Millwork
+            Corporate Fit-Out &bull; Turnkey Contracting
           </span>
           <span className="text-[#E8CD9B] text-xs">✦</span>
         </motion.div>

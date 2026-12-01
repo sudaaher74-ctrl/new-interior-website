@@ -108,7 +108,7 @@ export default function EditorialCTA() {
           transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           className="text-sm sm:text-base md:text-lg text-stone-600 font-light max-w-xl mx-auto leading-relaxed mb-12"
         >
-          Whether expanding corporate headquarters, launching a flagship dining establishment, or commissioning custom architectural millwork—our leadership responds within 24 hours.
+          Whether expanding corporate headquarters or launching a flagship dining establishment, our leadership responds within 24 hours.
         </motion.p>
 
         {/* Consultation Form or Direct Actions */}

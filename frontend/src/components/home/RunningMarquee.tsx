@@ -94,7 +94,7 @@ export default function RunningMarquee() {
             className="flex flex-col items-start lg:items-end gap-3"
           >
             <p className="text-sm text-stone-600 max-w-md font-light leading-relaxed text-left lg:text-right">
-              Explore our portfolio of corporate campuses, luxury dining venues, flagship retail spaces, and bespoke atelier millwork delivered across metropolitan hubs.
+              Explore our portfolio of corporate campuses, luxury dining venues, and flagship retail spaces delivered across India.
             </p>
             <Link
               href="/projects"

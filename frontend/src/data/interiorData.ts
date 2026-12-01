@@ -81,7 +81,7 @@ export const ALL_PROJECTS: ProjectItem[] = [
     slug: 'bombay-barbeque',
     gallery: ['/images/bombayB1.webp', '/images/bombayB2.webp'],
     scope: 'Turnkey Hospitality',
-    deliverables: ['Civil Works', 'MEP & HVAC', 'Custom Millwork', 'Acoustic Ceilings', 'Lighting'],
+    deliverables: ['Civil Works', 'MEP & HVAC', 'Custom Furniture', 'Acoustic Ceilings', 'Lighting'],
     description:
       'A turnkey 6,500 sq.ft full-service dining venue. Optimized kitchen circulation, warm smoked oak veneers, fluted paneling, and custom banquet seating executed under single-contract accountability.',
   },
@@ -117,7 +117,7 @@ export const ALL_PROJECTS: ProjectItem[] = [
     slug: 'juice-crush',
     gallery: ['/images/juice1.webp', '/images/juice2.webp', '/images/juice3.webp'],
     scope: 'Turnkey Retail',
-    deliverables: ['Joinery & Millwork', 'Food Grade Solid Surfaces', 'Illuminated Fascia', 'Civil Works'],
+    deliverables: ['Joinery & Furniture', 'Food Grade Solid Surfaces', 'Illuminated Fascia', 'Civil Works'],
     description:
       'Vibrant retail flagship design optimized for customer ordering flow, rapid preparation cycles, and striking brand visual identity.',
   },
@@ -159,7 +159,7 @@ export const ALL_PROJECTS: ProjectItem[] = [
       '/images/china-airlines-5.webp',
     ],
     scope: 'Aviation Commercial Fit-Out',
-    deliverables: ['Modular Workstations', 'Acoustic Glass Partitions', 'Pantry & Storage Millwork', 'Executive Meeting Pods', 'Civil & MEP'],
+    deliverables: ['Modular Workstations', 'Acoustic Glass Partitions', 'Pantry & Storage Units', 'Executive Meeting Pods', 'Civil & MEP'],
     description:
       'Turnkey administrative and cargo operations headquarters for China Airlines at Navi Mumbai International Cargo Airport. Features high-density ergonomic modular workstations, acoustic glass conference cabins, precision cabinetry, and full MEP coordination.',
   },
@@ -219,12 +219,12 @@ export const SERVICES_TOTEM: ServiceItem[] = [
   {
     num: '04',
     phase: 'Phase 04',
-    title: 'BESPOKE JOINERY & ARTIFACT FABRICATION',
-    subtitle: 'Handcrafted Millwork & Integrated Elements',
+    title: 'CUSTOM INTERIOR DETAILS & FURNITURE',
+    subtitle: 'Thoughtful Details, Made for Your Space',
     description:
       'Mass production has no place in fine architecture. In our dedicated fabrication atelier, master joiners build custom fluted reception counters, book-matched veneer paneling, acoustic slatted partitions, and architectural furniture that cannot be bought off a shelf.',
     deliverables: [
-      'Bespoke architectural woodwork & millwork',
+      'Custom architectural joinery and furniture',
       'Champagne brass & metalwork fabrication',
       'Acoustic wall paneling & fluted partitions',
       'Factory-assembled precision installation',
@@ -246,10 +246,10 @@ export const CLIENT_ADVANTAGES: AdvantageItem[] = [
   {
     id: 'factory-direct',
     shape: 'diamond',
-    title: 'Factory-Direct Prefabrication',
+    title: 'Coordinated Site Execution',
     highlight: 'Concurrent Speed & Quality',
     description:
-      'While civil works happen on-site, millwork and custom furniture are built concurrently in our factory, accelerating delivery by 35%.',
+      'Civil works, services, and interior finishing are carefully coordinated to keep the project moving and meet agreed timelines.',
   },
   {
     id: 'material-integrity',
@@ -324,7 +324,7 @@ export const FAQS: FAQItem[] = [
   {
     question: 'How do you guarantee fast timelines without compromising architectural quality?',
     answer:
-      'We run parallel processing: while on-site civil, MEP, and HVAC infrastructure are being installed, our in-house millwork and joinery teams fabricate all custom furniture, wall panels, and metal elements concurrently at our facility. When the site reaches the finishing stage, installation happens rapidly with millimeter precision.',
+      'We coordinate civil, MEP, and HVAC work with interior finishing so each stage is ready for the next. Regular site reviews help maintain quality, resolve issues early, and keep the project on schedule.',
   },
   {
     question: 'Do you manage execution in-house or outsource to third parties?',

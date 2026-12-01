@@ -49,13 +49,13 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'Eastern Corridors: Powai, Vikhroli, Kanjurmarg, Sakinaka',
     ],
     localCapabilities: [
-      'In-house factory millwork & precision joinery atelier based in Western Mumbai',
+      'In-house design and project coordination team based in Western Mumbai',
       'Direct coordination with BMC (Brihanmumbai Municipal Corporation) for fire & civil compliance',
       'Experienced in Grade-A commercial real estate park protocols (Mindspace, Nesco, Boomerang)',
       'Overnight and weekend silent-execution capability for operational business parks',
     ],
     verifiedLocalProjects: ['bombay-barbeque', '99-wok-street', 'juice-crush', 'caravan-lounge', 'radhakrishna-cuisine'],
-    logisticsHub: 'Headquartered in Kandivali West, Mumbai with dedicated in-house millwork facility.',
+    logisticsHub: 'Headquartered in Kandivali West, Mumbai with dedicated project teams.',
     faqs: [
       {
         question: 'Which areas of Mumbai does OS Interior cover?',
@@ -63,7 +63,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       },
       {
         question: 'Where is your primary studio and workshop located?',
-        answer: 'Our core business headquarters and dedicated in-house millwork fabrication atelier are located in Kandivali, Mumbai.',
+        answer: 'Our core business headquarters and project coordination team are based in Kandivali, Mumbai.',
       },
       {
         question: 'Do you execute commercial projects on a turnkey basis in Mumbai?',
@@ -78,7 +78,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
     h1: 'Corporate & Commercial Interior Designers in Kandivali, Mumbai',
     metaTitle: 'Corporate Interior Designers in Kandivali | OS Interior',
     metaDescription:
-      'Leading corporate and commercial interior designers in Kandivali, Mumbai. Turnkey office fit-outs, commercial renovations & factory-direct millwork across Kandivali East & West.',
+      'Leading corporate and commercial interior designers in Kandivali, Mumbai. Turnkey office fit-outs and commercial renovations across Kandivali East & West.',
     primaryKeyword: 'corporate interior designers Kandivali',
     secondaryKeywords: [
       'commercial interior designers Kandivali',
@@ -105,7 +105,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
     faqs: [
       {
         question: 'Why choose OS Interior for commercial projects in Kandivali?',
-        answer: 'Because Kandivali is our core operational base. Clients benefit from immediate site availability, zero mobilization lag, direct factory access to our millwork atelier, and proven local commercial project track records.',
+        answer: 'Because Kandivali is our core operational base. Clients benefit from prompt site visits, responsive project coordination, and a strong track record across local commercial projects.',
       },
       {
         question: 'Do you also serve Borivali and Malad from your Kandivali facility?',

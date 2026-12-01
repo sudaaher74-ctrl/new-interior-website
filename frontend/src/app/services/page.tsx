@@ -8,7 +8,7 @@ import { SERVICES_CATALOG } from '@/seo';
 export const metadata: Metadata = {
   title: 'Commercial & Corporate Interior Services Mumbai | OS Interior',
   description:
-    'Comprehensive corporate and commercial interior design & turnkey contracting services in Mumbai. Office fit-outs, space planning, MEP, civil execution & factory millwork.',
+    'Comprehensive corporate and commercial interior design & turnkey contracting services in Mumbai. Office fit-outs, space planning, MEP, and civil execution across India.',
   alternates: {
     canonical: '/services',
   },
@@ -45,7 +45,7 @@ export default function ServicesIndexPage() {
             </span>
           </h1>
           <p className="mt-5 text-sm sm:text-base text-stone-600 font-light max-w-2xl leading-relaxed">
-            From preliminary floorplate circulation modeling to heavy civil engineering, licensed MEP coordination, and factory-direct millwork fabrication, OS Interior provides single-contract execution across Mumbai, Navi Mumbai, and pan-India.
+            From preliminary floorplate planning to civil engineering, licensed MEP coordination, and detailed interior finishing, OS Interior provides single-contract execution across Mumbai, Navi Mumbai, and pan-India.
           </p>
         </div>
       </div>

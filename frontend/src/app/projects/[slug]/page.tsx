@@ -187,7 +187,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               </h2>
               <p className="text-sm sm:text-base text-stone-600 font-light leading-relaxed">
                 {project.description ||
-                  `A complete turnkey interior fit-out executed under single-contract master accountability by OS Interior. The project combined space planning, licensed civil works, MEP engineering, and custom factory-manufactured millwork.`}
+                  `A complete turnkey interior fit-out executed under single-contract master accountability by OS Interior. The project combined space planning, licensed civil works, MEP engineering, and detailed interior finishing.`}
               </p>
             </div>
 
