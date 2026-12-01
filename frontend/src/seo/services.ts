@@ -308,24 +308,24 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
   },
   {
     slug: 'office-fit-out',
-    title: 'Office Fit-Out Solutions',
-    shortTitle: 'Office Fit-Out',
-    primaryKeyword: 'office fit out company Mumbai',
+    title: 'Corporate Fit-Out Solutions',
+    shortTitle: 'Corporate Fit-Out',
+    primaryKeyword: 'corporate fit out company Mumbai',
     secondaryKeywords: [
       'commercial fit out contractors Mumbai',
-      'category A and B office fit out',
-      'office interior fit out Mumbai',
-      'bare shell office fit out Mumbai',
+      'category A and B corporate fit out',
+      'corporate interior fit out Mumbai',
+      'bare shell corporate fit out Mumbai',
       'commercial interior fit out company',
     ],
-    h1: 'Office Fit-Out Company in Mumbai — Category A & B Fit-Outs',
-    metaTitle: 'Office Fit Out Company Mumbai | OS Interior',
+    h1: 'Corporate Fit-Out Company in Mumbai — Category A & B Fit-Outs',
+    metaTitle: 'Corporate Fit Out Company Mumbai | OS Interior',
     metaDescription:
-      'Premier office fit-out company in Mumbai. Specializing in Category A & Category B commercial fit-outs, MEP installation, acoustic ceilings & turnkey handover across Mumbai.',
+      'Premier corporate fit-out company in Mumbai. Specializing in Category A & Category B commercial fit-outs, MEP installation, acoustic ceilings & turnkey handover across Mumbai.',
     excerpt:
       'Transforming raw bare-shell commercial properties into high-performance, fully functioning business offices with Category A and Category B fit-out expertise.',
     intro:
-      'Whether taking possession of a raw concrete bare-shell floorplate in BKC or upgrading a warm-shell unit in Andheri, OS Interior delivers specialized commercial office fit-outs that maximize usable square footage and ensure flawless MEP and life-safety integration.',
+      'Whether taking possession of a raw concrete bare-shell floorplate in BKC or upgrading a warm-shell unit in Andheri, OS Interior delivers corporate fit-outs for commercial spaces that maximize usable square footage and ensure flawless MEP and life-safety integration.',
     problemsSolved: [
       'Navigating complex base-building landlord requirements and shared riser constraints.',
       'Unbalanced air conditioning distribution leading to hot spots in conference rooms.',
@@ -364,7 +364,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     relatedProjectSlugs: ['netwin-ventures', 'china-airlines'],
     faqs: [
       {
-        question: 'What is the difference between a Cat A and Cat B office fit-out?',
+        question: 'What is the difference between a Cat A and Cat B corporate fit-out?',
         answer: 'Category A fit-outs provide the essential operational envelope (raised floors, basic ceilings, primary HVAC, life-safety) for landlords. Category B fit-outs customize the space for the tenant with private cabins, meeting rooms, furniture, brand aesthetic, and specialized tech infrastructure.',
       },
       {

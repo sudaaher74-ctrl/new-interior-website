@@ -37,7 +37,7 @@ export const projects = [
     delivered: ['Civil', 'MEP', 'Joinery', 'Furniture', 'Lighting'],
     gallery: ['/images/BelapurC3.webp', '/images/IMG_2701.webp', '/images/IMG_2697.webp', '/images/IMG_2706.webp'],
     galleryWide: '/images/IMG_2702.webp',
-    altText: 'Premium corporate office fit-out for NETWIN Ventures in CBD Belapur featuring modern workstations',
+    altText: 'Premium corporate fit-out for NETWIN Ventures in CBD Belapur featuring modern workstations',
   },
   {
     slug: '99-wok-street',
@@ -102,7 +102,7 @@ export const projects = [
       '/images/china-airlines-5.webp',
     ],
     galleryWide: '/images/china-airlines-1.webp',
-    altText: 'Turnkey commercial office fit-out for China Airlines at Navi Mumbai International Cargo Airport',
+    altText: 'Turnkey corporate fit-out for China Airlines at Navi Mumbai International Cargo Airport',
   },
 ];
 

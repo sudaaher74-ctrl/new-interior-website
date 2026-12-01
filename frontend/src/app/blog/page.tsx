@@ -46,7 +46,7 @@ export default function BlogIndexPage() {
             </span>
           </h1>
           <p className="mt-5 text-sm sm:text-base text-stone-600 font-light max-w-2xl leading-relaxed">
-            Data-backed architectural guides for CEOs, founders, facility managers, and commercial procurement heads navigating corporate office fit-outs and turnkey contracting in Mumbai.
+            Data-backed architectural guides for CEOs, founders, facility managers, and commercial procurement heads navigating corporate fit-outs and turnkey contracting in Mumbai.
           </p>
         </div>
       </div>

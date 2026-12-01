@@ -15,7 +15,7 @@ export const COMMERCIAL_KEYWORD_STRATEGY = {
     'commercial interior company Mumbai',
     'office interior company Mumbai',
     'turnkey interior contractors Mumbai',
-    'office fit out company Mumbai',
+    'corporate fit out company Mumbai',
     'office interior contractors Mumbai',
     'corporate office interior Mumbai',
     'commercial interior contractors Mumbai',

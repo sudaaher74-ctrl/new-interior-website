@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     template: '%s | OS Interior',
   },
   description:
-    'Corporate and commercial interior designers in Mumbai. Turnkey office fit-outs, executive headquarters, space planning & commercial renovations across Mumbai, Navi Mumbai & Pan-India.',
+    'Corporate and commercial interior designers in Mumbai. Turnkey corporate fit-outs, executive headquarters, space planning & commercial renovations across Mumbai, Navi Mumbai & Pan-India.',
   keywords: [
     'corporate interior designers Mumbai',
     'commercial interior designers Mumbai',
     'office interior designers Mumbai',
     'corporate interior company Mumbai',
     'turnkey interior contractors Mumbai',
-    'office fit out company Mumbai',
+    'corporate fit out company Mumbai',
     'office interior contractors Mumbai',
     'corporate office interior Mumbai',
     'workspace interior designers Mumbai',
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Corporate Interior Designers in Mumbai | OS Interior',
     description:
-      'Turnkey corporate & commercial interior design studio in Mumbai. Specializing in office fit-outs and space planning across India.',
+      'Turnkey corporate & commercial interior design studio in Mumbai. Specializing in corporate fit-outs and space planning across India.',
     images: ['/images/bombayB1.webp'],
   },
   robots: {

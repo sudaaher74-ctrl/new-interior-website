@@ -56,14 +56,14 @@ export function getOrganizationSchema() {
       'Corporate Interior Design',
       'Commercial Interior Design',
       'Turnkey Interior Contracting',
-      'Office Fit-Out (Category A & B)',
+      'Corporate Fit-Out (Category A & B)',
       'Office Renovation & Refurbishment',
       'Workspace Spatial Planning',
       'Mechanical, Electrical & Plumbing (MEP) Engineering',
       'HVAC Systems & Acoustics',
       'Custom Joinery & Furniture',
       'Airport Commercial Interior Design',
-      'Aviation Office & Lounge Fit-Outs',
+      'Corporate Office & Lounge Fit-Outs',
     ],
   };
 }

@@ -8,7 +8,7 @@ import { SERVICES_CATALOG } from '@/seo';
 export const metadata: Metadata = {
   title: 'Commercial & Corporate Interior Services Mumbai | OS Interior',
   description:
-    'Comprehensive corporate and commercial interior design & turnkey contracting services in Mumbai. Office fit-outs, space planning, MEP, and civil execution across India.',
+    'Comprehensive corporate and commercial interior design & turnkey contracting services in Mumbai. Corporate fit-outs, space planning, MEP, and civil execution across India.',
   alternates: {
     canonical: '/services',
   },

@@ -19,7 +19,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Corporate Interior Designers in Mumbai | OS Interior',
   description:
-    'Award-winning corporate and commercial interior designers in Mumbai. Turnkey office fit-outs, space planning, MEP & executive boardrooms across Mumbai, BKC & Navi Mumbai.',
+    'Award-winning corporate and commercial interior designers in Mumbai. Turnkey corporate fit-outs, space planning, MEP & executive boardrooms across Mumbai, BKC & Navi Mumbai.',
   alternates: {
     canonical: '/',
   },

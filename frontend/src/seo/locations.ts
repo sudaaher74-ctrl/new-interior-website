@@ -31,13 +31,13 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
     h1: 'Corporate & Commercial Interior Designers in Mumbai',
     metaTitle: 'Corporate Interior Designers in Mumbai | OS Interior',
     metaDescription:
-      'Premier corporate and commercial interior designers in Mumbai. Delivering turnkey office fit-outs, executive headquarters & commercial renovations across Mumbai & Western suburbs.',
+      'Premier corporate and commercial interior designers in Mumbai. Delivering turnkey corporate fit-outs, executive headquarters & commercial renovations across Mumbai & Western suburbs.',
     primaryKeyword: 'corporate interior designers Mumbai',
     secondaryKeywords: [
       'commercial interior designers Mumbai',
       'office interior designers Mumbai',
       'turnkey interior contractors Mumbai',
-      'office fit out company Mumbai',
+      'corporate fit out company Mumbai',
       'corporate office interior Mumbai',
     ],
     coverageSummary:
@@ -78,7 +78,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
     h1: 'Corporate & Commercial Interior Designers in Kandivali, Mumbai',
     metaTitle: 'Corporate Interior Designers in Kandivali | OS Interior',
     metaDescription:
-      'Leading corporate and commercial interior designers in Kandivali, Mumbai. Turnkey office fit-outs and commercial renovations across Kandivali East & West.',
+      'Leading corporate and commercial interior designers in Kandivali, Mumbai. Turnkey corporate fit-outs and commercial renovations across Kandivali East & West.',
     primaryKeyword: 'corporate interior designers Kandivali',
     secondaryKeywords: [
       'commercial interior designers Kandivali',
@@ -126,7 +126,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'corporate interior designers Navi Mumbai',
       'commercial interior designers Navi Mumbai',
       'turnkey interior contractors Navi Mumbai',
-      'office fit out company Navi Mumbai',
+      'corporate fit out company Navi Mumbai',
       'office interior contractors CBD Belapur',
       'best airport interior designers Navi Mumbai',
       'airport interior contractors Navi Mumbai',
@@ -181,7 +181,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
     secondaryKeywords: [
       'corporate interior designers Andheri',
       'commercial interior designers Andheri East',
-      'office fit out contractors Andheri',
+      'corporate fit out contractors Andheri',
       'turnkey interior contractors Sakinaka',
       'interior designers MIDC Andheri',
     ],
