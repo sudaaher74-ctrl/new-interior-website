@@ -35,7 +35,7 @@ export default function EditorialManifesto() {
           <span className="text-[#8F6E38] font-serif not-italic mr-2 text-3xl sm:text-5xl lg:text-6xl select-none">
             &ldquo;
           </span>
-          Invest the space. Understand human circulation, anticipate enterprise longevity, and commit unconditionally to micro-tolerance architectural precision.
+          Good design starts with understanding how people work. We plan every space for comfort, collaboration and the needs of a growing business, then bring it to life with care and precision.
           <span className="text-[#8F6E38] font-serif not-italic ml-2 text-3xl sm:text-5xl lg:text-6xl select-none">
             &rdquo;
           </span>
@@ -49,25 +49,8 @@ export default function EditorialManifesto() {
           transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="mt-10 max-w-2xl mx-auto text-sm sm:text-base text-stone-600 font-light leading-relaxed"
         >
-          At OS Interiors, we refuse the disposable nature of standard office fit-outs. Every elevation, acoustic baffle, and book-matched walnut veneer is engineered as a generational architectural asset.
+          From the first site visit to the final handover, our team works closely with you to create practical, welcoming spaces that serve your people and your business for years to come.
         </motion.p>
-
-        {/* Fine signature line */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true, margin: '-50px' }}
-          transition={{ duration: 0.6, delay: 0.45, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-12 flex flex-col items-center gap-1.5"
-        >
-          <span className="h-[1px] w-12 bg-[#8F6E38]/60 mb-2" />
-          <span className="font-display font-medium text-xs tracking-[0.2em] uppercase text-[#0F0F12]">
-            Studio Direction &bull; OS Interiors
-          </span>
-          <span className="font-serif italic text-xs text-[#8F6E38]">
-            Mumbai &bull; Indore &bull; Pan-India
-          </span>
-        </motion.div>
       </div>
     </section>
   );

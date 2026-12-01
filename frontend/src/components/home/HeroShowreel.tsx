@@ -1,22 +1,13 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Volume2, VolumeX, ArrowDown } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 
 export default function HeroShowreel() {
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [isMuted, setIsMuted] = useState(true);
   const [videoLoaded, setVideoLoaded] = useState(false);
-
-  const toggleMute = () => {
-    if (videoRef.current) {
-      videoRef.current.muted = !isMuted;
-    }
-    setIsMuted(!isMuted);
-  };
 
   return (
     <section id="home" className="relative h-screen min-h-[640px] w-full overflow-hidden bg-[#FAFAF9] flex items-center justify-center">
@@ -24,10 +15,9 @@ export default function HeroShowreel() {
       <div className="absolute inset-0 z-0">
         {/* Architectural Background Media */}
         <video
-          ref={videoRef}
           autoPlay
           loop
-          muted={isMuted}
+          muted
           playsInline
           preload="auto"
           onLoadedData={() => setVideoLoaded(true)}
@@ -88,7 +78,7 @@ export default function HeroShowreel() {
             Corporate &amp; Commercial
           </span>
           <span className="font-serif italic font-normal text-[36px] sm:text-[56px] md:text-[72px] lg:text-[88px] text-[#E8CD9B] block -mt-1 sm:-mt-2">
-            Interior Designers in Mumbai
+            Interior Designers Across India
           </span>
         </motion.h1>
 
@@ -99,7 +89,7 @@ export default function HeroShowreel() {
           transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6 max-w-2xl text-sm sm:text-base text-stone-200 font-light leading-relaxed drop-shadow"
         >
-          Single-point turnkey interior contracting for enterprise headquarters, executive boardrooms, and high-performance commercial spaces across Mumbai, Navi Mumbai, and pan-India.
+          From offices and headquarters to hospitality and retail spaces, we plan and deliver turnkey interiors across India—from the first design discussion to final handover.
         </motion.p>
 
         {/* Hero Action Buttons */}
@@ -125,20 +115,8 @@ export default function HeroShowreel() {
       </div>
 
       {/* Floating Bottom HUD Bar */}
-      <div className="absolute bottom-6 sm:bottom-10 inset-x-0 z-20 container-px flex items-center justify-between pointer-events-none">
-        {/* Left: Status Pill with Pulsing Gold Dot */}
-        <div className="pointer-events-auto flex items-center gap-3 px-4 py-2 rounded-full bg-white/90 backdrop-blur-md border border-stone-200/90 shadow-xl text-[#0F0F12]">
-          <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#8F6E38] opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#8F6E38]" />
-          </span>
-          <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] font-semibold text-[#0F0F12]">
-            Live Showreel <span className="text-stone-500 font-normal hidden sm:inline">&bull; Interior Portfolio</span>
-          </span>
-        </div>
-
-        {/* Center: Bounce Scroll Prompt */}
-        <div className="hidden md:flex flex-col items-center gap-1 text-center pointer-events-auto">
+      <div className="absolute bottom-6 sm:bottom-10 inset-x-0 z-20 container-px flex items-center justify-center pointer-events-none">
+        <div className="hidden md:flex flex-col items-center gap-1 text-center">
           <span className="text-[10px] uppercase tracking-[0.3em] text-stone-600 font-medium">
             Scroll
           </span>
@@ -150,16 +128,6 @@ export default function HeroShowreel() {
           </motion.div>
         </div>
 
-        {/* Right: Frosted Circular Audio Toggle */}
-        <button
-          type="button"
-          onClick={toggleMute}
-          className="pointer-events-auto flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-white/90 backdrop-blur-md border border-stone-200/90 text-[#0F0F12] hover:text-[#8F6E38] hover:border-[#8F6E38]/60 transition-all duration-300 shadow-xl focus:outline-none"
-          aria-label={isMuted ? 'Unmute Showreel Audio' : 'Mute Showreel Audio'}
-          title={isMuted ? 'Unmute Audio' : 'Mute Audio'}
-        >
-          {isMuted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
-        </button>
       </div>
     </section>
   );
