@@ -58,7 +58,7 @@ export const METRICS: MetricItem[] = [
   {
     value: '12+',
     label: 'Years of Craft',
-    sub: 'Proven track record in architecture, site engineering & bespoke millwork.',
+    sub: 'Proven track record in architecture, site engineering & custom joinery.',
   },
   {
     value: '50+',

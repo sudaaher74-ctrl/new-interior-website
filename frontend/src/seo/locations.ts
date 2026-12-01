@@ -88,7 +88,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'commercial interior designers Malad',
     ],
     coverageSummary:
-      'Kandivali is OS Interior\'s foundational business home. From our Kandivali headquarters, our studio directors and master craftsmen engineer corporate offices, commercial establishments, and bespoke millwork across Kandivali East, Kandivali West, and neighboring Borivali and Malad corridors.',
+      'Kandivali is OS Interior\'s foundational business home. From our Kandivali headquarters, our studio directors and master craftsmen engineer corporate offices, commercial establishments, and custom joinery across Kandivali East, Kandivali West, and neighboring Borivali and Malad corridors.',
     keyBusinessZones: [
       'Kandivali West: Link Road commercial developments, S.V. Road corporate corridors, Mahavir Nagar',
       'Kandivali East: Akurli Road, Lokhandwala Township, Samata Nagar commercial hubs',

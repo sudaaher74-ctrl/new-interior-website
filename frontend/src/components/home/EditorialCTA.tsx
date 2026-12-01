@@ -197,7 +197,7 @@ export default function EditorialCTA() {
                     <option value="Commercial Fit-Out">Turnkey Commercial Fit-Out</option>
                     <option value="Architecture & Interior">Architecture &amp; Interior Design</option>
                     <option value="Luxury Hospitality & F&B">Luxury Hospitality &amp; Dining</option>
-                    <option value="Bespoke Joinery & Millwork">Bespoke Millwork &amp; Furniture</option>
+                    <option value="Custom Joinery & Furniture">Custom Joinery &amp; Furniture</option>
                     <option value="Luxury Residential">Private Luxury Residence</option>
                   </select>
                 </div>
