@@ -62,13 +62,13 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 transition-all duration-500 pointer-events-none">
       <div
         className={`w-full transition-all duration-500 ${
-          scrolled ? 'py-1 sm:py-2' : 'py-2 sm:py-3'
+          scrolled ? 'py-0.5 sm:py-1' : 'py-1 sm:py-1.5'
         }`}
       >
         <div className="container-px">
           <div className="relative flex items-center justify-between">
             {/* Floating Glass Pill Container */}
-            <div className="pointer-events-auto flex w-full items-center justify-between rounded-full bg-white/90 backdrop-blur-md border border-stone-200/90 px-4 sm:px-6 py-1.5 sm:py-2 shadow-[0_4px_24px_rgba(0,0,0,0.06)] transition-all duration-300">
+            <div className="pointer-events-auto flex w-full items-center justify-between rounded-full bg-white/90 backdrop-blur-md border border-stone-200/90 px-4 sm:px-6 py-1 shadow-[0_4px_24px_rgba(0,0,0,0.06)] transition-all duration-300">
               {/* Studio Logo */}
               <Link href="/" aria-label="OS Interiors home" className="flex shrink-0 items-center">
                 <Image
@@ -77,7 +77,7 @@ export default function Navbar() {
                   width={120}
                   height={101}
                   priority
-                  className="h-[44px] w-[52px] sm:h-[50px] sm:w-[60px] object-contain"
+                  className="h-[36px] w-[42px] sm:h-[40px] sm:w-[48px] object-contain"
                 />
               </Link>
 
