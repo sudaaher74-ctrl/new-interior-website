@@ -357,7 +357,7 @@ export default async function BlogPostDetailPage({ params }: BlogPostPageProps) 
                 Need Verified BOQ Pricing for Your Mumbai Space?
               </h2>
               <p className="text-xs sm:text-sm text-stone-600 font-light max-w-xl mx-auto mb-6 leading-relaxed">
-                OS Interior engineers turnkey corporate offices, executive suites, and dining venues across Mumbai, Kandivali, Andheri, and Navi Mumbai. Contact our principal directors for an itemized feasibility budget.
+                OS Interior designs and builds offices, restaurants, and other business spaces. Contact our team to discuss your project and get an estimate.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link

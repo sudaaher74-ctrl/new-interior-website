@@ -107,7 +107,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
         <div className="max-w-4xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-stone-200 text-xs uppercase tracking-widest text-[#8F6E38] shadow-sm mb-4">
             <MapPin className="h-3 w-3" />
-            <span>Serving {location.name} Commercial Corridors</span>
+            <span>Interior Projects in {location.name}</span>
           </div>
 
           <h1 className="font-display font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.08]">
@@ -123,7 +123,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
               href={`/contact?location=${encodeURIComponent(location.name)}`}
               className="inline-flex items-center gap-2 rounded-full bg-[#0F0F12] text-white px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#8F6E38] transition-all shadow-md"
             >
-              <span>Request {location.name} Site Visit</span>
+            <span>Arrange a Site Visit</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
             <a
@@ -142,7 +142,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
         <div className="rounded-[24px] bg-white border border-stone-200/90 p-8 sm:p-12 shadow-sm">
           <div className="max-w-3xl mb-8">
             <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-2">
-              Geographic Coverage
+              Areas We Cover
             </span>
             <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
               Commercial &amp; Corporate Districts Served in {location.name}
@@ -166,7 +166,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
           <div className="mt-8 pt-6 border-t border-stone-100 flex items-center gap-3 text-xs text-stone-500 font-light">
             <MapPin className="h-4 w-4 text-[#8F6E38] shrink-0" />
             <span>
-              Logistics Base: {location.logisticsHub}
+              Our Base: {location.logisticsHub}
             </span>
           </div>
         </div>
@@ -179,7 +179,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
             ✦ LOCAL PROJECT ADVANTAGES ✦
           </span>
           <h2 className="font-display font-light text-3xl sm:text-4xl text-[#0F0F12] uppercase tracking-tight">
-            Why Commercial Clients in {location.name} Trust OS Interior
+              Why Businesses in {location.name} Work with OS Interior
           </h2>
         </div>
 
@@ -208,10 +208,10 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-1">
-                Local Track Record
+                Our Local Projects
               </span>
               <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
-                Projects Executed in &amp; around {location.name}
+                Projects Completed in and around {location.name}
               </h2>
             </div>
             <Link
@@ -263,7 +263,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
         <div className="rounded-[24px] bg-[#F5F3EE] border border-stone-200/90 p-8 sm:p-12 shadow-sm">
           <div className="max-w-2xl mb-8">
             <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-2">
-              Turnkey Contracting Scope
+              Services We Offer
             </span>
             <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
               Interior Services Available in {location.name}
@@ -331,7 +331,7 @@ export default async function LocationHubPage({ params }: LocationPageProps) {
               SCHEDULE A SITE VISIT IN {location.name.toUpperCase()}
             </h3>
             <p className="mt-2 text-sm text-stone-600 font-light">
-              Our site engineers and studio directors are available for prompt technical inspections across {location.name} business districts.
+              Our team can arrange a site visit and discuss your project in {location.name}.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 shrink-0">

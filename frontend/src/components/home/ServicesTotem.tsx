@@ -20,7 +20,7 @@ export default function ServicesTotem() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-3"
           >
-            ✦ INTEGRATED DISCIPLINES ✦
+            ✦ OUR PROCESS ✦
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -29,10 +29,10 @@ export default function ServicesTotem() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           >
             <span className="font-display font-light text-[36px] sm:text-[48px] md:text-[60px] tracking-tight uppercase text-[#0F0F12] block leading-[1.05]">
-              OUR END-TO-END
+              FROM PLAN TO HANDOVER
             </span>
             <span className="font-serif italic font-normal text-[36px] sm:text-[48px] md:text-[60px] text-[#8F6E38]">
-              Accompaniment.
+              One Team for the Whole Project.
             </span>
           </motion.h2>
           <motion.p
@@ -42,7 +42,7 @@ export default function ServicesTotem() {
             transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-sm sm:text-base text-stone-600 font-light leading-relaxed"
           >
-            A cohesive four-stage architectural journey from preliminary density audits to bespoke atelier joinery, all unified under a single prime contract.
+            We plan your space, design the interiors, manage the work, and hand over a finished space under one contract.
           </motion.p>
         </div>
 

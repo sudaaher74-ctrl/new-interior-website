@@ -13,7 +13,7 @@ export default function EditorialCTA() {
     name: '',
     phone: '',
     projectType: 'Commercial Fit-Out',
-    city: 'Mumbai',
+    city: '',
     message: '',
   });
 
@@ -45,7 +45,7 @@ export default function EditorialCTA() {
     } catch (err: any) {
       console.error('Lead error:', err);
       setErrorMessage(
-        err.message || 'Submission encountered an issue. You can call or WhatsApp our Studio Director directly.'
+        err.message || 'We could not send your message. Please call or WhatsApp our team.'
       );
     } finally {
       setIsSubmitting(false);
@@ -53,7 +53,7 @@ export default function EditorialCTA() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello OS Interiors Studio. I would like to discuss an architectural interior project.\nName: ${
+    `Hello OS Interiors. I would like to discuss an interior project.\nName: ${
       formData.name || 'Client'
     }\nPhone: ${formData.phone}\nType: ${formData.projectType}\nLocation: ${formData.city}`
   );
@@ -108,7 +108,7 @@ export default function EditorialCTA() {
           transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           className="text-sm sm:text-base md:text-lg text-stone-600 font-light max-w-xl mx-auto leading-relaxed mb-12"
         >
-          Whether expanding corporate headquarters or launching a flagship dining establishment, our leadership responds within 24 hours.
+          Planning a new office, restaurant, shop, or other business space? Tell us what you need and our team will get back to you within 24 hours.
         </motion.p>
 
         {/* Consultation Form or Direct Actions */}
@@ -123,10 +123,10 @@ export default function EditorialCTA() {
             <div className="py-12 text-center flex flex-col items-center">
               <CheckCircle2 className="h-12 w-12 text-[#8F6E38] mb-4" />
               <h3 className="font-display font-light text-2xl uppercase tracking-wider text-[#0F0F12]">
-                Inquiry Received
+                We Received Your Message
               </h3>
               <p className="mt-2 text-sm text-stone-600 max-w-md font-light mb-6">
-                Thank you, <span className="font-semibold text-[#0F0F12]">{formData.name}</span>. Our Principal Project Director has received your inquiry and will reach out within 24 hours.
+                Thank you, <span className="font-semibold text-[#0F0F12]">{formData.name}</span>. Our team will contact you within 24 hours.
               </p>
               <a
                 href={`https://wa.me/917700965189?text=${whatsappMessage}`}
@@ -134,7 +134,7 @@ export default function EditorialCTA() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-emerald-600 text-white px-6 py-3 text-xs uppercase tracking-[0.14em] font-semibold hover:bg-emerald-700 transition-all shadow-md"
               >
-                <span>Continue on WhatsApp Immediately</span>
+                <span>Message Us on WhatsApp</span>
               </a>
             </div>
           ) : (
@@ -209,7 +209,7 @@ export default function EditorialCTA() {
                     type="text"
                     value={formData.city}
                     onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                    placeholder="Mumbai / Delhi / Bengaluru / Indore"
+                    placeholder="Enter your city"
                     className="w-full rounded-xl bg-stone-50 border border-stone-200 px-4 py-3 text-sm text-[#0F0F12] placeholder:text-stone-400 focus:border-[#8F6E38] focus:bg-white focus:outline-none transition-colors"
                   />
                 </div>

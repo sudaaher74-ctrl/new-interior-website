@@ -5,7 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ALL_PROJECTS, ProjectItem } from '@/data/interiorData';
-import { MapPin, ArrowUpRight, X, CheckCircle2, Layers } from 'lucide-react';
+import { ArrowUpRight, X, CheckCircle2, Layers } from 'lucide-react';
 
 const CATEGORIES = [
   'All Projects',
@@ -67,7 +67,7 @@ export default function RunningMarquee() {
           className="flex items-center gap-2 text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] mb-3"
         >
           <span>✦</span>
-          <span>ARCHITECTURAL REALIZATIONS</span>
+          <span>OUR COMPLETED PROJECTS</span>
           <span>✦</span>
         </motion.div>
 
@@ -79,10 +79,10 @@ export default function RunningMarquee() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           >
             <span className="font-display font-light text-[32px] sm:text-[46px] md:text-[56px] tracking-tight uppercase text-[#0F0F12] block leading-[1.05]">
-              CURATED PROJECTS
+              PROJECTS WE&apos;VE COMPLETED
             </span>
             <span className="font-serif italic font-normal text-[32px] sm:text-[46px] md:text-[56px] text-[#8F6E38]">
-              built to endure.
+              from start to finish.
             </span>
           </motion.h2>
 
@@ -94,13 +94,13 @@ export default function RunningMarquee() {
             className="flex flex-col items-start lg:items-end gap-3"
           >
             <p className="text-sm text-stone-600 max-w-md font-light leading-relaxed text-left lg:text-right">
-              Explore our portfolio of corporate campuses, luxury dining venues, and flagship retail spaces delivered across India.
+              See offices, restaurants, shops, and hospitality spaces our team has completed.
             </p>
             <Link
               href="/projects"
               className="inline-flex items-center gap-2 rounded-full bg-[#0F0F12] text-white hover:bg-[#8F6E38] hover:text-white px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] transition-all shadow-md"
             >
-              <span>Explore All 12+ Projects</span>
+              <span>See All Projects</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </Link>
           </motion.div>
@@ -196,10 +196,6 @@ export default function RunningMarquee() {
 
                   {/* Card Info */}
                   <div className="mt-4 px-1">
-                    <div className="flex items-center gap-1.5 text-xs text-stone-500 font-light mb-1">
-                      <MapPin className="w-3 h-3 text-[#8F6E38]" />
-                      <span>{project.location}</span>
-                    </div>
                     <h3 className="font-display font-medium text-lg sm:text-xl text-[#0F0F12] uppercase tracking-wide group-hover:text-[#8F6E38] transition-colors leading-tight">
                       {project.name}
                     </h3>
@@ -249,9 +245,6 @@ export default function RunningMarquee() {
               <span className="w-2 h-2 rounded-full bg-[#8F6E38]" />
               <span className="font-display text-xs uppercase tracking-wider text-[#0F0F12] font-medium group-hover:text-[#8F6E38] transition-colors">
                 {p.name}
-              </span>
-              <span className="text-[10px] text-stone-500 font-light uppercase tracking-wider">
-                ({p.location})
               </span>
             </div>
           ))}
@@ -332,11 +325,8 @@ export default function RunningMarquee() {
                     <h3 className="font-display font-medium text-2xl sm:text-3xl text-[#0F0F12] uppercase tracking-wide">
                       {selectedProject.name}
                     </h3>
-                    <div className="flex items-center gap-2 mt-1 text-sm text-stone-500">
-                      <MapPin className="w-4 h-4 text-[#8F6E38]" />
-                      <span>{selectedProject.location}</span>
-                      <span>&bull;</span>
-                      <span className="text-[#8F6E38] font-medium">{selectedProject.scope || 'Turnkey Execution'}</span>
+                    <div className="mt-1 text-sm text-[#8F6E38] font-medium">
+                      {selectedProject.scope || 'Interior design and construction'}
                     </div>
                   </div>
                   <span className="text-xs uppercase tracking-[0.16em] px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-medium self-start sm:self-auto">

@@ -7,16 +7,16 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import { BLOG_POSTS, SITE_URL } from '@/seo';
 
 export const metadata: Metadata = {
-  title: 'Commercial Interior Insights & Guides | OS Interior Mumbai',
+  title: 'Interior Design and Cost Guides | OS Interior',
   description:
-    'Expert B2B commercial interior guides for Mumbai business leaders. Commercial office cost per sq ft, Cat A vs B fit-outs, contractor selection & workspace planning.',
+    'Helpful guides on office design costs, planning a workspace, choosing a contractor, and renovating a business space.',
   alternates: {
     canonical: '/blog',
   },
   openGraph: {
-    title: 'Commercial Interior Insights & Guides | OS Interior Mumbai',
+    title: 'Interior Design and Cost Guides | OS Interior',
     description:
-      'Executive guides on office interior costs, turnkey contracting due diligence, and workspace density planning in Mumbai.',
+      'Read our guides on project costs, office layouts, and interior design and construction.',
     url: `${SITE_URL}/blog`,
   },
 };
@@ -37,16 +37,16 @@ export default function BlogIndexPage() {
 
         <div className="max-w-4xl">
           <span className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-3">
-            ✦ B2B COMMERCIAL INTELLIGENCE ✦
+            ✦ PLANNING YOUR SPACE ✦
           </span>
           <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.05]">
-            OFFICE INTERIOR <br />
+            BUSINESS INTERIOR <br />
             <span className="font-serif italic font-normal text-[#8F6E38]">
-              COSTS, STRATEGY &amp; DUE DILIGENCE
+              COSTS, IDEAS &amp; ADVICE
             </span>
           </h1>
           <p className="mt-5 text-sm sm:text-base text-stone-600 font-light max-w-2xl leading-relaxed">
-            Data-backed architectural guides for CEOs, founders, facility managers, and commercial procurement heads navigating corporate fit-outs and turnkey contracting in Mumbai.
+            Clear, useful information to help you plan an office, restaurant, shop, or other business space.
           </p>
         </div>
       </div>
@@ -115,27 +115,27 @@ export default function BlogIndexPage() {
       <div className="container-px relative z-10">
         <div className="rounded-[32px] bg-[#F5F3EE] border border-stone-200/90 p-8 sm:p-14 text-center max-w-4xl mx-auto shadow-sm">
           <span className="text-xs uppercase tracking-[0.25em] font-medium text-[#8F6E38] block mb-3">
-            ✦ PLANNING A NEW MUMBAI OFFICE? ✦
+            ✦ PLANNING A NEW SPACE? ✦
           </span>
           <h2 className="font-display font-light text-3xl sm:text-4xl uppercase tracking-tight text-[#0F0F12] mb-4">
-            Request an Architectural Test-Fit &amp; Budget Review
+            Ask for a Layout and Cost Estimate
           </h2>
           <p className="text-xs sm:text-sm text-stone-600 font-light max-w-xl mx-auto mb-8 leading-relaxed">
-            Send us your commercial floorplate or prospective address in Mumbai or Navi Mumbai. Our senior project directors will conduct a spatial density audit and prepare an itemized feasibility BOQ within 48 hours.
+            Share your floor plan or the address of a space you are considering. Our team will review it and prepare a cost estimate within 48 hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/contact"
               className="w-full sm:w-auto inline-flex items-center justify-center rounded-full px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] bg-[#0F0F12] text-white hover:bg-[#8F6E38] transition-all duration-300 shadow-md"
             >
-              Discuss Your Commercial Project
+              Talk to Our Team
               <ArrowRight className="h-4 w-4 ml-2" />
             </Link>
             <Link
               href="/services"
               className="w-full sm:w-auto inline-flex items-center justify-center rounded-full px-8 py-3.5 text-xs font-medium uppercase tracking-[0.16em] bg-white text-[#0F0F12] hover:border-[#8F6E38] hover:text-[#8F6E38] border border-stone-300 transition-colors shadow-sm"
             >
-              Explore Turnkey Services
+              See Our Services
             </Link>
           </div>
         </div>

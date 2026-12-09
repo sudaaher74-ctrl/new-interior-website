@@ -29,11 +29,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Corporate Interior Designers in Mumbai | OS Interior',
+    default: 'Business Interior Designers Across India | OS Interior',
     template: '%s | OS Interior',
   },
   description:
-    'Corporate and commercial interior designers in Mumbai. Turnkey corporate fit-outs, executive headquarters, space planning & commercial renovations across Mumbai, Navi Mumbai & Pan-India.',
+    'We design and build offices, restaurants, shops, and other business spaces across India, from planning through construction and handover.',
   keywords: [
     'corporate interior designers Mumbai',
     'commercial interior designers Mumbai',
@@ -60,9 +60,9 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'Corporate Interior Designers in Mumbai | OS Interior',
+    title: 'Business Interior Designers Across India | OS Interior',
     description:
-      'Premier commercial interior design and turnkey contracting studio in Mumbai. Executive headquarters and commercial fit-outs across India.',
+      'We design and build offices, restaurants, shops, and other business spaces across India, from planning to handover.',
     url: SITE_URL,
     siteName: 'OS Interior',
     locale: 'en_IN',
@@ -72,15 +72,15 @@ export const metadata: Metadata = {
         url: '/images/bombayB1.webp',
         width: 1200,
         height: 630,
-        alt: 'OS Interior — Corporate & Commercial Interior Design Studio Mumbai',
+        alt: 'OS Interiors logo',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Corporate Interior Designers in Mumbai | OS Interior',
+    title: 'Business Interior Designers Across India | OS Interior',
     description:
-      'Turnkey corporate & commercial interior design studio in Mumbai. Specializing in corporate fit-outs and space planning across India.',
+      'We design and build offices, restaurants, shops, and other business spaces across India.',
     images: ['/images/bombayB1.webp'],
   },
   robots: {

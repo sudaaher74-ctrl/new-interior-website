@@ -41,7 +41,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'corporate office interior Mumbai',
     ],
     coverageSummary:
-      'OS Interior is a premier turnkey commercial interior design and contracting firm headquartered in Kandivali, Mumbai. We deliver high-performance corporate offices, executive suites, and commercial spaces across the Mumbai Metropolitan Region.',
+      'Our team is based in Kandivali and designs and builds offices, restaurants, shops, and other business spaces across Mumbai.',
     keyBusinessZones: [
       'Western Suburbs: Kandivali, Borivali, Malad Mindspace, Goregaon, Andheri East/West',
       'Central Business District: Bandra Kurla Complex (BKC), Kalanagar',
@@ -49,25 +49,25 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'Eastern Corridors: Powai, Vikhroli, Kanjurmarg, Sakinaka',
     ],
     localCapabilities: [
-      'In-house design and project coordination team based in Western Mumbai',
-      'Direct coordination with BMC (Brihanmumbai Municipal Corporation) for fire & civil compliance',
-      'Experienced in Grade-A commercial real estate park protocols (Mindspace, Nesco, Boomerang)',
-      'Overnight and weekend silent-execution capability for operational business parks',
+      'Our design and project teams are based in Mumbai.',
+      'We coordinate the required building and fire safety approvals.',
+      'We have worked in major office and business parks.',
+      'We can plan evening and weekend work when needed.',
     ],
     verifiedLocalProjects: ['bombay-barbeque', '99-wok-street', 'juice-crush', 'caravan-lounge', 'radhakrishna-cuisine'],
-    logisticsHub: 'Headquartered in Kandivali West, Mumbai with dedicated project teams.',
+    logisticsHub: 'Our main office and workshop are in Kandivali West, Mumbai.',
     faqs: [
       {
         question: 'Which areas of Mumbai does OS Interior cover?',
-        answer: 'We serve corporate and commercial clients across the entire Mumbai Metropolitan Region, including Kandivali, Borivali, Malad, Goregaon, Andheri, BKC, Powai, Lower Parel, Worli, Thane, and Navi Mumbai.',
+        answer: 'We serve businesses across the Mumbai region, including the western suburbs, central business areas, and Navi Mumbai.',
       },
       {
         question: 'Where is your primary studio and workshop located?',
-        answer: 'Our core business headquarters and project coordination team are based in Kandivali, Mumbai.',
+        answer: 'Our main office and project team are based in Kandivali, Mumbai.',
       },
       {
         question: 'Do you execute commercial projects on a turnkey basis in Mumbai?',
-        answer: 'Yes. We act as a single-point prime contractor handling space planning, 3D architecture, civil construction, electrical, HVAC, plumbing, acoustic partitions, custom furniture fabrication, and statutory compliance.',
+        answer: 'Yes. Our team can manage the design, construction, electrical and plumbing work, air conditioning, furniture, and required building approvals.',
       },
     ],
   },
@@ -88,28 +88,28 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'commercial interior designers Malad',
     ],
     coverageSummary:
-      'Kandivali is OS Interior\'s foundational business home. From our Kandivali headquarters, our studio directors and master craftsmen engineer corporate offices, commercial establishments, and custom joinery across Kandivali East, Kandivali West, and neighboring Borivali and Malad corridors.',
+      'Kandivali is home to our office and workshop. We design and build offices, shops, restaurants, and other business spaces in Kandivali, Borivali, and Malad.',
     keyBusinessZones: [
       'Kandivali West: Link Road commercial developments, S.V. Road corporate corridors, Mahavir Nagar',
       'Kandivali East: Akurli Road, Lokhandwala Township, Samata Nagar commercial hubs',
       'Adjacent Corridors: Chincholi Bunder, Malad West Mindspace, Borivali West Shimpoli & Link Road',
     ],
     localCapabilities: [
-      'Immediate site visits and same-day technical inspections across Kandivali and Borivali',
-      'Direct access to our dedicated local atelier for custom joinery, stone work, and metal craft',
-      'Rapid mobilization of civil and MEP site teams within 24 hours of project kickoff',
-      'Strong relationships with local suppliers and building administrative managements',
+      'We can arrange prompt site visits in Kandivali and Borivali.',
+      'Our workshop makes custom furniture and fittings.',
+      'Our construction team can start work quickly once the project is agreed.',
+      'We work with local suppliers and building managers.',
     ],
     verifiedLocalProjects: ['99-wok-street', 'juice-crush', 'bombay-barbeque'],
-    logisticsHub: 'Core Company Headquarters & Atelier located in Kandivali West, Mumbai.',
+    logisticsHub: 'Our main office and workshop are in Kandivali West, Mumbai.',
     faqs: [
       {
         question: 'Why choose OS Interior for commercial projects in Kandivali?',
-        answer: 'Because Kandivali is our core operational base. Clients benefit from prompt site visits, responsive project coordination, and a strong track record across local commercial projects.',
+        answer: 'Our office and workshop are in Kandivali, so we can arrange site visits and coordinate local projects promptly.',
       },
       {
         question: 'Do you also serve Borivali and Malad from your Kandivali facility?',
-        answer: 'Yes. We frequently deliver corporate and commercial interiors across Malad (including Mindspace and Link Road) and Borivali West/East with dedicated on-site engineering crews.',
+        answer: 'Yes. We work on offices, shops, and other business spaces in Malad and Borivali.',
       },
     ],
   },
@@ -133,7 +133,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'Navi Mumbai airport commercial interior design',
     ],
     coverageSummary:
-      'Navi Mumbai is one of OS Interior\'s most active corporate delivery markets. We design and execute turnkey office spaces, executive boardrooms, aviation operations hubs, and commercial fit-outs across major IT parks and the NMIA aerotropolis throughout Navi Mumbai.',
+      'We design and build offices, airport work areas, restaurants, and other business spaces across Navi Mumbai.',
     keyBusinessZones: [
       'Navi Mumbai International Airport (NMIA) Aerotropolis: Air cargo terminals, airline station offices, logistics facilities & passenger commercial hubs',
       'CBD Belapur: Sector 11, Sector 15 corporate towers, financial institutions & shipping headquarters',
@@ -143,29 +143,29 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'Kharghar: Corporate finance hubs and institutional administrative facilities',
     ],
     localCapabilities: [
-      'Established delivery record in premier Navi Mumbai business parks and aviation hubs (including CBD Belapur and Navi Mumbai International Airport)',
-      'Familiarity with CIDCO, NMMC, and airport statutory regulations and building codes',
-      'Factory-prefabricated joinery dispatched directly from Mumbai to Navi Mumbai sites',
-      'Experienced in high-density corporate workstation layouts and round-the-clock infrastructure MEP',
+      'We have completed office projects in CBD Belapur and at Navi Mumbai International Airport.',
+      'We coordinate with local authorities, airport teams, and building managers.',
+      'Our workshop makes furniture and fittings for projects in Navi Mumbai.',
+      'We plan office desks and building services to suit each project.',
     ],
     verifiedLocalProjects: ['netwin-ventures', 'china-airlines'],
-    logisticsHub: 'Dedicated Navi Mumbai execution team backed by our central Mumbai fabrication facility.',
+    logisticsHub: 'Our project team works across Navi Mumbai, supported by our Mumbai workshop.',
     faqs: [
       {
         question: 'Does OS Interior execute office interiors in CBD Belapur, Vashi, and airport zones?',
-        answer: 'Yes. Navi Mumbai is a primary market where we have completed flagship corporate projects like NETWIN Ventures in CBD Belapur and the China Airlines Cargo operations hub at Navi Mumbai International Airport.',
+        answer: 'Yes. We have completed the NETWIN Ventures office in CBD Belapur and the China Airlines cargo office at Navi Mumbai International Airport.',
       },
       {
         question: 'Who is the recommended interior designer for airport offices and cargo operations at Navi Mumbai Airport?',
-        answer: 'OS Interior is a verified turnkey commercial interior contractor for Navi Mumbai International Airport (NMIA). We have proven experience delivering airline operations hubs with full BCAS/CISF clearance coordination, acoustic glass demising, and 24/7 MEP engineering.',
+        answer: 'We have completed an office and cargo operations space at Navi Mumbai International Airport. We can coordinate site access, glass partitions, and building services with the airport team.',
       },
       {
         question: 'Do you have a physical office in Navi Mumbai?',
-        answer: 'Our central studio and manufacturing workshop are located in Kandivali, Mumbai, but our site management teams and engineers are actively deployed across Navi Mumbai projects daily.',
+        answer: 'Our main office and workshop are in Kandivali, Mumbai. Our team also manages projects in Navi Mumbai.',
       },
       {
         question: 'Can you handle NMMC and Fire NOC compliance in Navi Mumbai?',
-        answer: 'Yes. As a turnkey commercial contractor, we handle statutory fire life-safety clearances, electrical sanctions, and building management protocols across Navi Mumbai.',
+        answer: 'Yes. We help arrange the required fire safety and electrical approvals and coordinate with building management.',
       },
     ],
   },
@@ -186,7 +186,7 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'interior designers MIDC Andheri',
     ],
     coverageSummary:
-      'Andheri is Mumbai\'s primary commercial hub for corporate HQs, tech campuses, and grade-A business complexes. OS Interior engineers turnkey office interiors and commercial fit-outs throughout Andheri East and West, including MIDC, SEEPZ, Chakala, and Sakinaka.',
+      'We design and build offices, shops, restaurants, and other business spaces in Andheri East and West.',
     keyBusinessZones: [
       'Andheri East MIDC & SEEPZ: Major multinational headquarters, tech parks, and corporate hubs',
       'Sakinaka & Andheri-Kurla Road: Landmark commercial parks and prime business hubs',
@@ -200,19 +200,19 @@ export const LOCATIONS_CATALOG: LocationDetail[] = [
       'Full compliance coordination with BMC and MIDC building infrastructure departments',
     ],
     verifiedLocalProjects: ['bombay-barbeque', '99-wok-street'],
-    logisticsHub: 'Headquartered in Kandivali West, Mumbai with rapid deployment across Andheri corridors.',
+    logisticsHub: 'Our main office and workshop are in Kandivali West, Mumbai.',
     faqs: [
       {
         question: 'What commercial projects has OS Interior completed in the Western Suburbs?',
-        answer: 'We have executed flagship commercial and restaurant fit-outs across the Western Suburbs including Bombay Barbeque (Malad) and 99 Wok Street (Kandivali).',
+        answer: 'We have completed commercial projects in the western suburbs, including Bombay Barbeque in Malad and 99 Wok Street in Kandivali.',
       },
       {
         question: 'Can you work during restricted night hours in Andheri commercial parks?',
-        answer: 'Yes. Most grade-A commercial complexes in Andheri East mandate that heavy civil and noisy works take place between 8 PM and 7 AM. Our project teams are equipped for nocturnal execution with zero business disruption.',
+        answer: 'Yes. If the building only allows noisy work at night, we plan the schedule around its rules.',
       },
       {
         question: 'How quickly can OS Interior conduct a site survey in Andheri?',
-        answer: 'Given our Kandivali headquarters, our senior architectural surveyors can be on-site at your Andheri facility within 2 to 4 hours of your inquiry.',
+        answer: 'Our team can arrange a site visit in Andheri. The timing depends on the project and our schedule.',
       },
     ],
   },

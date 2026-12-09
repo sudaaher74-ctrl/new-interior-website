@@ -45,7 +45,7 @@ export default function VerifiedReviews() {
             transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="text-sm sm:text-base text-stone-600 max-w-md font-light leading-relaxed"
           >
-            Direct testimonials from founders, managing directors, and facility directors who have lived through our turnkey process.
+            Hear from business owners and managers who have worked with our team from design to handover.
           </motion.p>
         </div>
 
@@ -82,9 +82,6 @@ export default function VerifiedReviews() {
                 </p>
                 <p className="text-xs text-[#8F6E38] mt-1 font-light">
                   {rev.role} &bull; <span className="text-stone-700 font-normal">{rev.brand}</span>
-                </p>
-                <p className="text-[11px] text-stone-500 mt-1 uppercase tracking-wider font-light">
-                  {rev.city}, India
                 </p>
               </div>
             </motion.div>

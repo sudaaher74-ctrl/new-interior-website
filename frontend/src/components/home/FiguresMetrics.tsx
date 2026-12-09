@@ -42,7 +42,7 @@ export default function FiguresMetrics() {
             transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="text-sm sm:text-base text-stone-600 max-w-md font-light leading-relaxed"
           >
-            Measurable velocity, uncompromised craftsmanship, and unwavering budgetary adherence have earned our studio the trust of market pioneers.
+            We finish work on time, use good materials, and stay within the agreed budget. Businesses trust our team.
           </motion.p>
         </div>
 

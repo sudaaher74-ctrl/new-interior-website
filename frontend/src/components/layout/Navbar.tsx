@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
@@ -69,14 +70,15 @@ export default function Navbar() {
             {/* Floating Glass Pill Container */}
             <div className="pointer-events-auto flex w-full items-center justify-between rounded-full bg-white/90 backdrop-blur-md border border-stone-200/90 px-4 sm:px-6 py-2.5 sm:py-3 shadow-[0_4px_24px_rgba(0,0,0,0.06)] transition-all duration-300">
               {/* Studio Logo */}
-              <Link href="/" className="flex items-center gap-2 group">
-                <span className="font-display font-medium text-sm sm:text-base tracking-[0.2em] uppercase text-[#0F0F12] group-hover:text-[#8F6E38] transition-colors">
-                  OS <span className="text-[#8F6E38]">INTERIORS</span>
-                </span>
-                <span className="hidden lg:inline-block w-1.5 h-1.5 rounded-full bg-[#8F6E38]/70" />
-                <span className="hidden lg:inline-block text-[10px] uppercase tracking-[0.25em] text-[#71717A] font-light">
-                  Architecture &amp; Build
-                </span>
+              <Link href="/" aria-label="OS Interiors home" className="flex shrink-0 items-center">
+                <Image
+                  src="/images/os-interiors-logo.png"
+                  alt="OS Interiors"
+                  width={120}
+                  height={101}
+                  priority
+                  className="h-[82px] w-[98px] sm:h-[102px] sm:w-[120px] object-contain"
+                />
               </Link>
 
               {/* Desktop Nav Links */}

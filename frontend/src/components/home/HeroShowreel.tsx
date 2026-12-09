@@ -37,7 +37,7 @@ export default function HeroShowreel() {
         >
           <Image
             src="/images/bombayB1.webp"
-            alt="OS Interiors architectural showreel"
+            alt="OS Interior business project video"
             fill
             priority
             sizes="100vw"
@@ -62,7 +62,7 @@ export default function HeroShowreel() {
         >
           <span className="text-[#E8CD9B] text-xs">✦</span>
           <span className="text-[11px] sm:text-xs uppercase tracking-[0.3em] font-medium text-[#E8CD9B]">
-            Corporate Fit-Out &bull; Turnkey Contracting
+            Business Interior Design & Construction
           </span>
           <span className="text-[#E8CD9B] text-xs">✦</span>
         </motion.div>
@@ -75,7 +75,7 @@ export default function HeroShowreel() {
           className="max-w-5xl"
         >
           <span className="font-display font-light text-[32px] sm:text-[50px] md:text-[66px] lg:text-[78px] tracking-tight uppercase text-white block leading-[1.05]">
-            Corporate &amp; Commercial
+            Office and Business
           </span>
           <span className="font-serif italic font-normal text-[36px] sm:text-[56px] md:text-[72px] lg:text-[88px] text-[#E8CD9B] block -mt-1 sm:-mt-2">
             Interior Designers Across India
@@ -89,7 +89,7 @@ export default function HeroShowreel() {
           transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6 max-w-2xl text-sm sm:text-base text-stone-200 font-light leading-relaxed drop-shadow"
         >
-          From offices and headquarters to hospitality and retail spaces, we plan and deliver turnkey interiors across India—from the first design discussion to final handover.
+          We design and build offices, restaurants, shops, and hospitality spaces across India. Our team manages the work from the first discussion to handover.
         </motion.p>
 
         {/* Hero Action Buttons */}

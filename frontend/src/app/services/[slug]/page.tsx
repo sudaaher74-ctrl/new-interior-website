@@ -108,7 +108,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <div className="max-w-4xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-stone-200 text-xs uppercase tracking-widest text-[#8F6E38] shadow-sm mb-4">
             <span>✦</span>
-            <span>Commercial Interior Specialization</span>
+            <span>Interior Services for Businesses</span>
           </div>
 
           <h1 className="font-display font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.08]">
@@ -143,7 +143,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <div className="rounded-[24px] bg-white border border-stone-200/90 p-8 sm:p-12 shadow-sm">
           <div className="max-w-3xl mb-8">
             <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-2">
-              Industry Pitfalls Solved
+              Common Problems We Solve
             </span>
             <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
               Challenges We Eliminate in {service.title}
@@ -174,13 +174,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <section className="container-px relative z-10 mb-20 sm:mb-28">
         <div className="text-center max-w-3xl mx-auto mb-14">
           <span className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-2">
-            ✦ ENGINEERING DELIVERABLES ✦
+              ✦ WHAT’S INCLUDED ✦
           </span>
           <h2 className="font-display font-light text-3xl sm:text-4xl text-[#0F0F12] uppercase tracking-tight">
-            Comprehensive Scope of Work
+            What We Can Do for You
           </h2>
           <p className="mt-3 text-sm text-stone-600 font-light">
-            Every technical discipline is managed in-house to protect your project budget and completion schedule.
+            We coordinate the work and keep you updated on the budget and schedule.
           </p>
         </div>
 
@@ -192,7 +192,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             >
               <div>
                 <span className="text-xs font-semibold uppercase tracking-wider text-[#8F6E38] block mb-2">
-                  Scope Discipline 0{idx + 1}
+                    Service Area 0{idx + 1}
                 </span>
                 <h3 className="font-display text-xl uppercase tracking-tight text-[#0F0F12] mb-2">
                   {scope.title}
@@ -222,10 +222,10 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <div className="rounded-[24px] bg-[#F5F3EE] border border-stone-200/90 p-8 sm:p-12 shadow-sm">
           <div className="max-w-2xl mb-12">
             <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-2">
-              Structured Execution
+              How the Project Works
             </span>
             <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
-              The 4-Stage Turnkey Methodology
+              Four Steps from Start to Finish
             </h2>
           </div>
 
@@ -253,7 +253,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-1">
-                Verified Realizations
+                Completed Projects
               </span>
               <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
                 Featured {service.shortTitle} Projects
@@ -307,13 +307,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <section className="container-px relative z-10 mb-20">
         <div className="rounded-2xl bg-white border border-stone-200/90 p-8 sm:p-10 shadow-sm">
           <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-2">
-            Regional Service Delivery
+            Where We Work
           </span>
           <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight text-[#0F0F12] mb-4">
             Where We Deliver {service.title}
           </h2>
           <p className="text-xs sm:text-sm text-stone-600 font-light leading-relaxed max-w-3xl mb-6">
-            From our core headquarters in Kandivali, we deploy dedicated turnkey site management crews across key commercial clusters:
+            Our studio is in Kandivali, Mumbai. We also manage projects in these areas:
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -346,7 +346,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             Frequently Asked Questions
           </span>
           <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12]">
-            Common Inquiries on {service.shortTitle}
+            Questions About {service.shortTitle}
           </h2>
         </div>
 
@@ -372,13 +372,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         <div className="rounded-[24px] bg-[#F5F3EE] border border-stone-200/90 p-8 sm:p-12 text-center lg:text-left flex flex-col lg:flex-row items-center justify-between gap-8 shadow-sm">
           <div className="max-w-2xl">
             <span className="text-xs uppercase tracking-[0.25em] font-medium text-[#8F6E38] mb-2 block">
-              Direct Spatial Consultation
+              Talk to Our Team
             </span>
             <h3 className="font-display font-light text-2xl sm:text-3xl text-[#0F0F12] uppercase tracking-tight">
-              DISCUSS YOUR UPCOMING {service.title.toUpperCase()} PROJECT
+            LET’S DISCUSS YOUR {service.title.toUpperCase()} PROJECT
             </h3>
             <p className="mt-2 text-sm text-stone-600 font-light">
-              Submit your floorplate dimensions or schedule a direct site audit with our principal project directors in Mumbai.
+              Tell us about your space and what you need. We can arrange a site visit with our team.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 shrink-0">
@@ -386,7 +386,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               href={`/contact?service=${encodeURIComponent(service.title)}`}
               className="inline-flex items-center gap-2 rounded-full bg-[#0F0F12] text-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#8F6E38] transition-all shadow-md"
             >
-              <span>Schedule Technical Consultation</span>
+              <span>Talk to Our Team</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>

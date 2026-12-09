@@ -36,16 +36,16 @@ export default function ServicesIndexPage() {
 
         <div className="max-w-4xl">
           <span className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-3">
-            ✦ SINGLE-SOURCE PRIME CONTRACTOR ✦
+            ✦ ONE TEAM FOR THE WHOLE PROJECT ✦
           </span>
           <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.05]">
-            COMMERCIAL &amp; CORPORATE <br />
+            BUSINESS INTERIOR <br />
             <span className="font-serif italic font-normal text-[#8F6E38]">
-              INTERIOR SERVICES IN MUMBAI
+              DESIGN AND BUILD SERVICES
             </span>
           </h1>
           <p className="mt-5 text-sm sm:text-base text-stone-600 font-light max-w-2xl leading-relaxed">
-            From preliminary floorplate planning to civil engineering, licensed MEP coordination, and detailed interior finishing, OS Interior provides single-contract execution across Mumbai, Navi Mumbai, and pan-India.
+            From planning and design to construction and finishing, our team manages your business interior project under one contract across India.
           </p>
         </div>
       </div>
@@ -61,7 +61,7 @@ export default function ServicesIndexPage() {
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <span className="text-xs font-semibold uppercase tracking-widest text-[#8F6E38]">
-                    Specialization 0{idx + 1}
+                    Service 0{idx + 1}
                   </span>
                   <Building2 className="h-5 w-5 text-stone-400 group-hover:text-[#8F6E38] transition-colors" />
                 </div>
@@ -78,7 +78,7 @@ export default function ServicesIndexPage() {
 
                 <div className="pt-4 border-t border-stone-100 space-y-2 mb-6">
                   <span className="text-[10px] uppercase tracking-wider text-stone-500 font-medium block">
-                    Core Scope Highlights:
+                    What We Do:
                   </span>
                   <ul className="space-y-1.5 text-xs text-stone-700 font-light">
                     {service.scopeOfWork.slice(0, 3).map((scope, sIdx) => (
@@ -96,7 +96,7 @@ export default function ServicesIndexPage() {
                   href={`/services/${service.slug}`}
                   className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.15em] font-semibold text-[#8F6E38] group-hover:text-[#0F0F12] transition-colors"
                 >
-                  <span>Explore Technical Scope</span>
+                  <span>Learn More</span>
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
@@ -114,10 +114,10 @@ export default function ServicesIndexPage() {
                 The OS Interior Advantage
               </span>
               <h3 className="font-display font-light text-2xl sm:text-3xl text-[#0F0F12] uppercase tracking-tight">
-                ELIMINATE 100% OF MULTI-VENDOR DELAYS &amp; BUDGET DISPUTES
+                One Team. One Clear Plan.
               </h3>
               <p className="mt-3 text-sm text-stone-600 font-light leading-relaxed max-w-2xl">
-                Traditional commercial fit-outs suffer when independent designers, civil contractors, HVAC teams, and carpenters blame one another for mistakes. OS Interior acts as your single prime contractor—designing, engineering, manufacturing, and handing over under penalty-backed timelines.
+                Instead of coordinating separate designers, builders, electricians, and carpenters, you work with one team. We manage the work, budget, and schedule through handover.
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4">

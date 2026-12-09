@@ -6,7 +6,7 @@ export default function NotFound() {
     <div className="min-h-screen bg-[#FAFAF9] text-[#0F0F12] flex items-center justify-center px-5">
       <div className="max-w-md text-center">
         <span className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-4">
-          ✦ 404 &bull; SPATIAL EXCEPTION ✦
+          ✦ PAGE NOT FOUND ✦
         </span>
         <h1 className="font-display font-light text-4xl sm:text-5xl uppercase tracking-tight text-[#0F0F12] mb-2">
           Page Not Located
@@ -15,7 +15,7 @@ export default function NotFound() {
           The requested coordinate does not exist.
         </p>
         <p className="text-sm text-stone-600 font-light leading-relaxed mb-8">
-          The page or architectural portfolio piece you are looking for has been relocated or archived.
+          We can’t find the page you’re looking for. Check the address or go back to the home page.
         </p>
         <Link
           href="/"

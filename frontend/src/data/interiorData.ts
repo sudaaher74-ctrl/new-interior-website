@@ -53,22 +53,22 @@ export const METRICS: MetricItem[] = [
   {
     value: '120+',
     label: 'Projects Delivered',
-    sub: 'Offices, luxury dining & high-end commercial spaces executed turnkey.',
+    sub: 'We have completed offices, restaurants, shops, and other business spaces.',
   },
   {
     value: '12+',
-    label: 'Years of Craft',
-    sub: 'Proven track record in architecture, site engineering & custom joinery.',
+    label: 'Years of Experience',
+    sub: 'Our team brings over 12 years of experience in design and construction.',
   },
   {
     value: '50+',
     label: 'Enterprise Clients',
-    sub: 'Trusted by luxury brands, tech corporations & visionary restaurateurs.',
+    sub: 'Businesses across different industries have trusted us with their spaces.',
   },
   {
-    value: 'Pan-India',
-    label: 'Execution Reach',
-    sub: 'Active projects in Mumbai, Delhi NCR, Bengaluru, Hyderabad & Indore.',
+    value: 'Across India',
+    label: 'Project Coverage',
+    sub: 'We design and build offices, shops, restaurants, and other business spaces across India.',
   },
 ];
 
@@ -79,11 +79,11 @@ export const ALL_PROJECTS: ProjectItem[] = [
     category: 'Restaurants & Dining',
     image: '/images/bombayB1.webp',
     slug: 'bombay-barbeque',
-    gallery: ['/images/bombayB1.webp', '/images/bombayB2.webp'],
+    gallery: ['/images/bombayB1.webp'],
     scope: 'Turnkey Hospitality',
     deliverables: ['Civil Works', 'MEP & HVAC', 'Custom Furniture', 'Acoustic Ceilings', 'Lighting'],
     description:
-      'A turnkey 6,500 sq.ft full-service dining venue. Optimized kitchen circulation, warm smoked oak veneers, fluted paneling, and custom banquet seating executed under single-contract accountability.',
+      'We built this 6,500 sq. ft. restaurant from start to finish. The work included a practical kitchen layout, wood finishes, wall panels, and custom dining seats.',
   },
   {
     name: 'NETWIN VENTURES',
@@ -95,7 +95,7 @@ export const ALL_PROJECTS: ProjectItem[] = [
     scope: 'Turnkey Commercial',
     deliverables: ['Executive Boardrooms', 'Open Workstations', 'Acoustic Partitions', 'Civil & MEP'],
     description:
-      'High-performance corporate headquarters designed for agile collaboration and focused deep work. Features clean architectural lines, circadian LED fixtures, and integrated power infrastructure.',
+      'We designed this head office for both teamwork and quiet, focused work. It includes a simple, clean look, comfortable lighting, and power points planned into the layout.',
   },
   {
     name: '99 WOK STREET',
@@ -103,11 +103,11 @@ export const ALL_PROJECTS: ProjectItem[] = [
     category: 'Restaurants & Dining',
     image: '/images/Kandivali!.webp',
     slug: '99-wok-street',
-    gallery: ['/images/Kandivali!.webp', '/images/caffe.webp'],
+    gallery: ['/images/Kandivali!.webp'],
     scope: 'Turnkey F&B Fit-Out',
     deliverables: ['Kitchen MEP & Exhaust', 'Custom Banquet Seating', 'Signage & Facade', 'Designer Tile Flooring'],
     description:
-      'High-throughput urban culinary concept featuring dramatic architectural contrasts, custom stainless kitchen extractors, and bespoke banquet seating.',
+      'This busy restaurant pairs bold finishes with a custom kitchen exhaust system and made-to-fit dining seats.',
   },
   {
     name: 'JUICE CRUSH FLAGSHIP',
@@ -119,7 +119,7 @@ export const ALL_PROJECTS: ProjectItem[] = [
     scope: 'Turnkey Retail',
     deliverables: ['Joinery & Furniture', 'Food Grade Solid Surfaces', 'Illuminated Fascia', 'Civil Works'],
     description:
-      'Vibrant retail flagship design optimized for customer ordering flow, rapid preparation cycles, and striking brand visual identity.',
+      'This bright shop makes it easy for customers to order and collect their drinks. Its design also puts the brand front and centre.',
   },
   {
     name: 'CARAVAN LOUNGE',
@@ -131,7 +131,7 @@ export const ALL_PROJECTS: ProjectItem[] = [
     scope: 'Turnkey Hospitality',
     deliverables: ['Curved Bar Joinery', 'Mood & Scene Lighting', 'Acoustic Baffles', 'Civil & HVAC'],
     description:
-      'Sophisticated nightspot featuring curved brass bar counters, textured concrete walls, and bespoke velvet seating modules.',
+      'This lounge features a curved brass bar, textured walls, and custom velvet seats.',
   },
   {
     name: 'RADHAKRISHNA CUISINE',
@@ -141,9 +141,9 @@ export const ALL_PROJECTS: ProjectItem[] = [
     slug: 'radhakrishna-cuisine',
     gallery: ['/images/caffe.webp'],
     scope: 'Turnkey Dining Interior',
-    deliverables: ['Civil Works', 'MEP & Plumbing', 'Bespoke Joinery', 'Architectural Lighting'],
+    deliverables: ['Construction', 'Electrical & Plumbing', 'Custom Furniture', 'Lighting'],
     description:
-      'Warm heritage tones fused with contemporary architectural brutalism. Hand-crafted acoustic wood paneling and intimate dining booths.',
+      'This restaurant combines warm, traditional colours with a modern look. It includes wood wall panels and comfortable dining booths.',
   },
   {
     name: 'CHINA AIRLINES CARGO HUB',
@@ -152,16 +152,13 @@ export const ALL_PROJECTS: ProjectItem[] = [
     image: '/images/china-airlines-1.webp',
     slug: 'china-airlines',
     gallery: [
-      '/images/china-airlines-1.webp',
       '/images/china-airlines-2.webp',
       '/images/china-airlines-3.webp',
-      '/images/china-airlines-4.webp',
-      '/images/china-airlines-5.webp',
     ],
     scope: 'Aviation Commercial Fit-Out',
     deliverables: ['Modular Workstations', 'Acoustic Glass Partitions', 'Pantry & Storage Units', 'Executive Meeting Pods', 'Civil & MEP'],
     description:
-      'Turnkey administrative and cargo operations headquarters for China Airlines at Navi Mumbai International Cargo Airport. Features high-density ergonomic modular workstations, acoustic glass conference cabins, precision cabinetry, and full MEP coordination.',
+      'We completed the China Airlines office and cargo operations space at Navi Mumbai International Airport. It includes workstations, glass meeting rooms, storage, and coordinated electrical, plumbing, and air-conditioning work.',
   },
 ];
 
@@ -171,15 +168,15 @@ export const SERVICES_TOTEM: ServiceItem[] = [
   {
     num: '01',
     phase: 'Phase 01',
-    title: 'STRATEGY & SPATIAL MASTERPLANNING',
-    subtitle: 'Data-Backed Circulation & Usage Analysis',
+    title: 'SPACE PLANNING',
+    subtitle: 'A layout that works for your team',
     description:
-      'Before laying down physical lines, we rigorously evaluate your organizational rituals and human circulation. We model daylight exposure, acoustic density, and long-term operational scale to construct an intelligent spatial framework.',
+      'We learn how your team works and what the space needs to do. Then we plan the layout, movement, lighting, and quiet areas before work begins.',
     deliverables: [
-      'Spatial circulation & density audit',
-      'Zoning & acoustic boundary mapping',
-      'Budget allocation & milestone roadmap',
-      'Statutory & structural feasibility checks',
+      'Space and seating plan',
+      'Areas for meetings and quiet work',
+      'Project budget and schedule',
+      'Site and building checks',
     ],
     image: '/images/BelapurC2.webp',
     href: '#contact',
@@ -188,14 +185,14 @@ export const SERVICES_TOTEM: ServiceItem[] = [
     num: '02',
     phase: 'Phase 02',
     title: 'ARCHITECTURE & INTERIOR DESIGN',
-    subtitle: 'Visceral Elegance & Functional Precision',
+    subtitle: 'A good-looking space that works well',
     description:
-      'A great interior is a tailored instrument. We sculpt volumes with tactile material palettes—fluted stone, smoked oak, brushed champagne brass, and circadian lighting fixtures tailored specifically to enhance focus and mood.',
+      'We create a design to suit your business, with the right colours, materials, furniture, and lighting for the way you use the space.',
     deliverables: [
-      'Photorealistic 3D architectural renders',
-      'Curated tactile finishes & sample boards',
-      'Detailed MEP, HVAC & technical schematics',
-      'Custom lighting & acoustic design specs',
+      '3D views of the proposed design',
+      'Material and colour samples',
+      'Electrical, plumbing, and air-conditioning plans',
+      'Lighting and sound-control plans',
     ],
     image: '/images/bombayB1.webp',
     href: '#contact',
@@ -203,15 +200,15 @@ export const SERVICES_TOTEM: ServiceItem[] = [
   {
     num: '03',
     phase: 'Phase 03',
-    title: 'TURNKEY FIT-OUT & CIVIL EXECUTION',
-    subtitle: 'Single-Point Master Contractor Accountability',
+    title: 'CONSTRUCTION & FIT-OUT',
+    subtitle: 'One team manages the work',
     description:
-      'From raw concrete slab to ribbon-cutting, we direct the entire site orchestra. Our licensed engineers manage demolition, structural steel, electrical panels, fire-suppression, acoustic ceilings, and micro-tolerance architectural finishes.',
+      'From an empty site to a finished space, we manage construction, electrical and plumbing work, fire safety, ceilings, and finishing.',
     deliverables: [
-      'Single-source prime contractor accountability',
-      'Strict fire-life-safety & code adherence',
-      'Live digital site log & weekly client briefs',
-      'Guaranteed milestone delivery contract',
+      'One team responsible for the work',
+      'Fire safety and building rules followed',
+      'Regular progress updates',
+      'Clear project dates and milestones',
     ],
     image: '/images/IMG_2706.webp',
     href: '#contact',
@@ -219,15 +216,15 @@ export const SERVICES_TOTEM: ServiceItem[] = [
   {
     num: '04',
     phase: 'Phase 04',
-    title: 'CUSTOM INTERIOR DETAILS & FURNITURE',
+    title: 'CUSTOM FURNITURE & FINISHES',
     subtitle: 'Thoughtful Details, Made for Your Space',
     description:
-      'Mass production has no place in fine architecture. In our dedicated fabrication atelier, master joiners build custom fluted reception counters, book-matched veneer paneling, acoustic slatted partitions, and architectural furniture that cannot be bought off a shelf.',
+      'We make furniture and details to fit your space, including reception counters, wall panels, partitions, and storage that are not available ready-made.',
     deliverables: [
-      'Custom architectural joinery and furniture',
-      'Champagne brass & metalwork fabrication',
-      'Acoustic wall paneling & fluted partitions',
-      'Factory-assembled precision installation',
+      'Made-to-fit furniture and woodwork',
+      'Custom metal details',
+      'Wall panels and partitions',
+      'Furniture made in our workshop and fitted on site',
     ],
     image: '/images/IMG_2695.webp',
     href: '#contact',
@@ -238,50 +235,50 @@ export const CLIENT_ADVANTAGES: AdvantageItem[] = [
   {
     id: 'single-point',
     shape: 'square',
-    title: 'Single-Point Accountability',
-    highlight: 'Zero Contractor Friction',
+    title: 'One Team from Start to Finish',
+    highlight: 'One Point of Contact',
     description:
-      'One unified studio oversees design, engineering, procurement, and handover. No finger-pointing between architects and vendors.',
+      'One team handles the design, materials, construction, and handover. You have one point of contact throughout the project.',
   },
   {
     id: 'factory-direct',
     shape: 'diamond',
-    title: 'Coordinated Site Execution',
-    highlight: 'Concurrent Speed & Quality',
+    title: 'Coordinated Project Work',
+    highlight: 'Work Planned Together',
     description:
       'Civil works, services, and interior finishing are carefully coordinated to keep the project moving and meet agreed timelines.',
   },
   {
     id: 'material-integrity',
     shape: 'triangle',
-    title: 'Genuine Material Integrity',
-    highlight: 'Raw Travertine & Smoked Oak',
+    title: 'Good Materials',
+    highlight: 'Quality Checked',
     description:
-      'Direct sourcing of verified Italian marbles, solid architectural hardwoods, and custom brass alloys tested for longevity.',
+      'We choose and check materials for quality and everyday use, including stone, wood, and metal finishes.',
   },
   {
     id: 'strict-deadlines',
     shape: 'circle',
-    title: 'Penalty-Backed Timelines',
-    highlight: 'Strict Delivery Certainty',
+    title: 'Clear Project Dates',
+    highlight: 'Agreed Delivery Dates',
     description:
-      'Clear contractual milestone schedules. We understand commercial rent burn and protect your launch deadlines at all costs.',
+      'We agree on project dates and key steps with you, so you can plan your move or opening.',
   },
   {
     id: 'acoustic-lighting',
     shape: 'polygon',
-    title: 'Acoustic & Circadian Tuning',
-    highlight: 'Sensory Comfort by Design',
+    title: 'Comfortable Spaces',
+    highlight: 'Better Light & Sound',
     description:
-      'Engineered decibel reduction and warm 2700K–3500K lighting layers that prevent fatigue and elevate visitor mood.',
+      'We plan lighting and sound control to make the space more comfortable for staff and visitors.',
   },
   {
     id: 'statutory-safety',
     shape: 'hexagon',
-    title: 'Statutory & Fire NOC Compliance',
-    highlight: 'Flawless Legal Handover',
+    title: 'Help with Safety Approvals',
+    highlight: 'Fire & Building Rules',
     description:
-      'End-to-end management of municipal permissions, fire-fighting clearances, and building management compliance.',
+      'We help arrange the required building permissions and fire safety clearances for the project.',
   },
 ];
 
@@ -319,7 +316,7 @@ export const FAQS: FAQItem[] = [
   {
     question: 'What types of spaces does OS Interiors specialize in?',
     answer:
-      'We specialize in turnkey commercial fit-outs and ultra-luxury residential spaces. This includes corporate headquarters, boutique financial offices, fine dining restaurants, luxury retail showrooms, and bespoke high-end residences. From bare-shell civil work to bespoke joinery and final handover, we oversee every square foot.',
+      'We design and build offices, restaurants, shops, hospitality spaces, and luxury homes. We can manage the work from the first plans through construction and final handover.',
   },
   {
     question: 'How do you guarantee fast timelines without compromising architectural quality?',
@@ -329,16 +326,16 @@ export const FAQS: FAQItem[] = [
   {
     question: 'Do you manage execution in-house or outsource to third parties?',
     answer:
-      'Our core strength is single-point accountability. We retain our own architectural planners, dedicated on-site civil engineers, MEP consultants, and an in-house fabrication workshop. You sign one contract and communicate with one dedicated Project Director throughout.',
+      'We manage the design and construction under one contract. You work with one project manager, who keeps you updated and coordinates the teams on site and in our workshop.',
   },
   {
     question: 'Can you work alongside external brand architects or global design manuals?',
     answer:
-      'Absolutely. We frequently collaborate with international design studios, brand guidelines, and external design firms as their local executive architects and turnkey general contractors, ensuring global aesthetic benchmarks are matched with local statutory compliance.',
+      'Yes. We can work with your architect or follow your brand’s design guide. Our team will coordinate the work on site and follow the required local building rules.',
   },
   {
-    question: 'What is the procedure for an initial spatial consultation and proposal?',
+    question: 'What happens at the first meeting?',
     answer:
-      'We begin with a site visit or floorplan review to understand your circulation needs, operational requirements, and target timeline. Within 48 hours, we present a spatial layout concept, material palette, and an itemized transparent budget estimate.',
+      'We start with a site visit or review of your floor plan. We discuss how you will use the space, your budget, and your schedule, then share a suggested layout and cost estimate.',
   },
 ];

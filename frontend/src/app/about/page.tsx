@@ -31,9 +31,9 @@ export default function AboutPage() {
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             className="font-display font-light text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.05]"
           >
-            COMMERCIAL &amp; CORPORATE <br />
+            BUSINESS INTERIORS <br />
             <span className="font-serif italic font-normal text-[#8F6E38]">
-              TURNKEY INTERIOR CONTRACTING
+              From Design to Handover
             </span>
           </motion.h1>
 
@@ -43,7 +43,7 @@ export default function AboutPage() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-base sm:text-lg text-stone-600 font-light leading-relaxed max-w-3xl"
           >
-            Headquartered in Kandivali, Mumbai, OS Interior was founded with a singular conviction: fine architecture should never be compromised by multi-vendor fragmentation. We unite spatial planning, MEP engineering, and on-site execution under unified master contractor accountability.
+            Based in Kandivali, Mumbai, OS Interior designs and builds offices, shops, restaurants, and other business spaces. We manage the design, construction, electrical and plumbing work, and final handover under one contract.
           </motion.p>
         </div>
 
@@ -64,10 +64,10 @@ export default function AboutPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20" />
           <div className="absolute bottom-6 left-6 sm:bottom-10 sm:left-10 z-10 max-w-xl">
             <span className="text-[11px] uppercase tracking-[0.25em] text-[#E8CD9B] font-semibold block mb-1">
-              Design Philosophy
+              How We Work
             </span>
             <p className="font-display text-lg sm:text-2xl uppercase tracking-tight text-white font-light">
-              &ldquo;Space is not an empty volume to be decorated; it is a tactile instrument calibrated for human achievement.&rdquo;
+              &ldquo;A well-planned space helps people work, serve customers, and feel welcome.&rdquo;
             </p>
           </div>
         </motion.div>
@@ -101,38 +101,38 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* The Atelier Story & Manifesto */}
+      {/* Our Approach */}
       <section className="container-px relative z-10 mb-20 sm:mb-32">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <div className="flex items-center gap-2 text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38]">
               <span>✦</span>
-              <span>THE STUDIO ETHOS</span>
+              <span>OUR APPROACH</span>
             </div>
             <h2 className="font-display font-light text-3xl sm:text-4xl text-[#0F0F12] uppercase tracking-tight leading-tight">
-              ARCHITECTURAL RIGOR &amp; TACTILE PERMANENCE
+              Well-Built Spaces That Last
             </h2>
             <p className="text-sm sm:text-base text-stone-600 font-light leading-relaxed">
-              Standard corporate and commercial spaces in India suffer from sterile, interchangeable finishes—white drywall, harsh fluorescent overheads, and paper-thin laminated cabinetry that begins degrading within months.
+              Many business spaces look alike and wear out quickly. Poor lighting, thin partitions, and low-quality cabinets can make them uncomfortable and hard to maintain.
             </p>
             <p className="text-sm sm:text-base text-stone-600 font-light leading-relaxed">
-              At OS Interiors, we reject this ephemeral mediocrity. We sculpt environments grounded in permanence: heavy fluted travertine, European oak, brushed antique bronze, and micro-tolerance architectural joinery. Every finish is selected for its ability to age gracefully under heavy commercial usage.
+              We choose strong, practical materials and finishes that suit each space and can handle daily use. Our team plans the details carefully, from lighting and storage to counters and furniture.
             </p>
             <div className="pt-4 border-t border-stone-200 grid grid-cols-2 gap-4">
               <div>
                 <h4 className="text-xs uppercase tracking-[0.2em] font-medium text-[#8F6E38] mb-1">
-                  Turnkey Execution
+                  Project Management
                 </h4>
                 <p className="text-xs text-stone-600 font-light">
-                  12,000 sq ft manufacturing atelier handling precision joinery, stone carving &amp; metal craft.
+                  Our 12,000 sq. ft. workshop makes custom furniture and details for projects.
                 </p>
               </div>
               <div>
                 <h4 className="text-xs uppercase tracking-[0.2em] font-medium text-[#8F6E38] mb-1">
-                  Penalty Guarantees
+                  Clear Project Dates
                 </h4>
                 <p className="text-xs text-stone-600 font-light">
-                  Liquidated damages clauses backing our completion schedules to protect commercial lease burn.
+                  Our project schedules include clear milestone dates to help you plan your opening or move.
                 </p>
               </div>
             </div>
@@ -148,10 +148,10 @@ export default function AboutPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-white/95 backdrop-blur-md border border-stone-200 shadow-md">
               <span className="text-[10px] uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-1">
-                Featured Realization
+                Featured Project
               </span>
               <p className="text-xs sm:text-sm text-[#0F0F12] font-semibold">
-                Bombay Barbeque Flagship &bull; 6,500 Sq Ft Turnkey Handover in 30 Days
+                Bombay Barbeque &bull; 6,500 Sq. Ft. completed in 30 days
               </p>
             </div>
           </div>
@@ -162,13 +162,13 @@ export default function AboutPage() {
       <section className="container-px relative z-10 mb-20 sm:mb-32">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-2">
-            The Turnkey Method
+            How We Work
           </span>
           <h2 className="font-display font-light text-3xl sm:text-4xl text-[#0F0F12] uppercase tracking-tight">
-            FOUR PILLARS OF SPATIAL MASTERY
+            Four Steps from Plan to Handover
           </h2>
           <p className="mt-3 text-sm text-stone-600 font-light">
-            How we eliminate 100% of vendor friction and guarantee seamless architectural handovers.
+            Here is how we take your project from the first site visit to the final handover.
           </p>
         </div>
 
@@ -198,7 +198,7 @@ export default function AboutPage() {
 
               <div className="pt-4 border-t border-stone-100">
                 <div className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#0F0F12] mb-2">
-                  Key Scope:
+                  Included in This Step:
                 </div>
                 <ul className="space-y-1.5 text-xs text-stone-600 font-light">
                   {service.deliverables.map((item) => (
@@ -218,13 +218,13 @@ export default function AboutPage() {
       <section className="container-px relative z-10 mb-20 sm:mb-32">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-2">
-            Contractor Benchmark
+            Why Work with Us
           </span>
           <h2 className="font-display font-light text-3xl sm:text-4xl text-[#0F0F12] uppercase tracking-tight">
             WHY CLIENTS CHOOSE OS INTERIORS
           </h2>
           <p className="mt-3 text-sm text-stone-600 font-light">
-            Engineered advantages designed to safeguard your capital and execution schedule.
+            Our team works to keep the project on schedule, within budget, and well built.
           </p>
         </div>
 
@@ -255,7 +255,7 @@ export default function AboutPage() {
         <div className="rounded-[24px] bg-white border border-stone-200/90 p-8 sm:p-12 shadow-sm">
           <div className="flex items-center gap-2 text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] mb-6">
             <span>✦</span>
-            <span>EXECUTIVE ENDORSEMENTS</span>
+            <span>WHAT CLIENTS SAY</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -283,13 +283,13 @@ export default function AboutPage() {
         <div className="rounded-[24px] bg-[#F5F3EE] border border-stone-200 p-8 sm:p-12 text-center lg:text-left flex flex-col lg:flex-row items-center justify-between gap-8 shadow-sm">
           <div className="max-w-2xl">
             <span className="text-xs uppercase tracking-[0.25em] font-medium text-[#8F6E38] mb-2 block">
-              Start The Dialogue
+              Get in Touch
             </span>
             <h3 className="font-display font-light text-2xl sm:text-3xl text-[#0F0F12] uppercase tracking-tight">
-              DISCUSS YOUR UPCOMING PROJECT WITH OUR PRINCIPALS
+              LET’S TALK ABOUT YOUR PROJECT
             </h3>
             <p className="mt-2 text-sm text-stone-600 font-light">
-              Direct access to our studio directors and technical leads in Mumbai and Navi Mumbai.
+              Work directly with our project and design teams from planning to handover.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 shrink-0">
@@ -297,14 +297,14 @@ export default function AboutPage() {
               href="/contact"
               className="inline-flex items-center gap-2 rounded-full bg-[#0F0F12] text-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#8F6E38] transition-all shadow-md"
             >
-              <span>Initiate Project Consultation</span>
+              <span>Contact Our Team</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
             <Link
               href="/projects"
               className="inline-flex items-center gap-2 rounded-full border border-stone-300 px-8 py-4 text-xs uppercase tracking-[0.16em] font-medium text-[#0F0F12] hover:border-[#8F6E38] hover:text-[#8F6E38] bg-white transition-all"
             >
-              <span>Explore Realizations</span>
+              <span>See Our Projects</span>
             </Link>
           </div>
         </div>

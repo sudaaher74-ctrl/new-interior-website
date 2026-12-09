@@ -1,16 +1,16 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About OS Interior | Commercial & Turnkey Interior Contractors Mumbai',
+  title: 'About OS Interior | Business Interior Design and Construction',
   description:
-    'Learn about OS Interior — premier commercial and corporate interior contracting studio headquartered in Kandivali, Mumbai. Uniting spatial design, civil and MEP engineering, and turnkey execution.',
+    'Learn about OS Interior, based in Kandivali, Mumbai. Our team designs and builds offices, shops, restaurants, and other business spaces across India.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
-    title: 'About OS Interior | Turnkey Interior Contractors Mumbai',
+    title: 'About OS Interior | Business Interior Design and Construction',
     description:
-      'Single-point master contractor accountability for corporate headquarters and commercial establishments across Mumbai, Navi Mumbai, and pan-India.',
+      'One team manages the design, construction, and handover of business interiors across India.',
     url: 'https://osinterior.in/about',
   },
 };

@@ -1,16 +1,16 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Contact OS Interior | Request Commercial Interior Consultation Mumbai',
+  title: 'Contact OS Interior | Discuss Your Interior Project',
   description:
-    'Contact OS Interior in Kandivali, Mumbai. Discuss corporate office interiors, commercial turnkey fit-outs, site feasibility audits, and BOQ estimates across Mumbai & Navi Mumbai.',
+    'Contact OS Interior to discuss an office, restaurant, shop, or other business interior project. Our team can help with design and construction across India.',
   alternates: {
     canonical: '/contact',
   },
   openGraph: {
-    title: 'Contact OS Interior | Commercial Interior Consultation Mumbai',
+    title: 'Contact OS Interior | Discuss Your Interior Project',
     description:
-      'Schedule a spatial feasibility review or request a turnkey interior estimate with OS Interior studio directors.',
+      'Tell us about your interior project and request a design or construction estimate from OS Interior.',
     url: 'https://osinterior.in/contact',
   },
 };

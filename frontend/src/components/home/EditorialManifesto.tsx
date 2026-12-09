@@ -20,7 +20,7 @@ export default function EditorialManifesto() {
           className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] mb-8"
         >
           <span>✦</span>
-          <span>OUR SIGNATURE</span>
+          <span>OUR APPROACH</span>
           <span>✦</span>
         </motion.div>
 

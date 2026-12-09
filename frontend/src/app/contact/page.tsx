@@ -25,7 +25,7 @@ const PROJECT_TYPES = [
   'Restaurant & Dining',
   'Luxury Retail Flagship',
   'Hospitality & Lounge',
-  'Custom Joinery & Furniture',
+  'Custom Furniture',
   'Turnkey Commercial Fit-Out',
 ];
 
@@ -59,7 +59,7 @@ function ContactContent() {
     if (requestedProject) {
       setFormData((prev) => ({
         ...prev,
-        message: `Inquiring about project reference: ${requestedProject}. Please advise on feasibility, budget benchmarks, and preliminary timelines.`,
+        message: `I would like to know more about the ${requestedProject} project. Please share the expected cost and schedule.`,
       }));
     }
   }, [requestedProject]);
@@ -103,7 +103,7 @@ function ContactContent() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello OS Interiors Studio. I would like to inquire about an architectural interior commission.\nName: ${
+    `Hello OS Interiors. I would like to ask about an interior project.\nName: ${
       formData.name || 'Client'
     }\nType: ${formData.projectType}\nLocation: ${formData.location}`
   );
@@ -119,18 +119,18 @@ function ContactContent() {
         <div className="flex items-center gap-2 text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] mb-4">
           <Link href="/" className="hover:text-[#0F0F12] transition-colors">Home</Link>
           <ChevronRight className="h-3 w-3 text-stone-400" />
-          <span className="text-stone-600">Studio</span>
+          <span className="text-stone-600">Contact</span>
           <ChevronRight className="h-3 w-3 text-stone-400" />
-          <span className="text-[#0F0F12] font-semibold">Contact &amp; Commission</span>
+          <span className="text-[#0F0F12] font-semibold">Contact Us</span>
         </div>
 
         <div className="max-w-4xl">
           <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.05]">
-            INITIATE A <br />
-            <span className="font-serif italic font-normal text-[#8F6E38]">COMMISSION</span>
+            LET&apos;S TALK ABOUT <br />
+            <span className="font-serif italic font-normal text-[#8F6E38]">YOUR PROJECT</span>
           </h1>
           <p className="mt-4 text-sm sm:text-base text-stone-600 font-light max-w-2xl leading-relaxed">
-            Our studio directors and principal architects provide spatial feasibility reviews, circulation blueprints, and transparent turnkey budgets within 24 hours.
+            Tell us about your space, what you need, and your budget. Our team will get back to you within 24 hours.
           </p>
         </div>
       </div>
@@ -138,12 +138,12 @@ function ContactContent() {
       {/* Main Grid: Left Details & Right Form */}
       <div className="container-px relative z-10 mb-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Left Column: Direct Studio Coordinates (5 cols) */}
+          {/* Left Column: Contact Details (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Quick Action Buttons */}
             <div className="rounded-[20px] bg-white border border-stone-200/90 p-6 sm:p-8 space-y-5 shadow-sm">
               <span className="text-xs uppercase tracking-[0.25em] font-semibold text-[#8F6E38] block">
-                Direct Contact Lines
+                Contact Us
               </span>
 
               <div className="space-y-4">
@@ -177,7 +177,7 @@ function ContactContent() {
                     </div>
                     <div>
                       <div className="text-[10px] uppercase tracking-wider text-emerald-700 font-semibold">WhatsApp Direct</div>
-                      <div className="text-sm font-medium text-emerald-950">Instant Consultation Chat</div>
+                      <div className="text-sm font-medium text-emerald-950">Chat with Our Team</div>
                     </div>
                   </div>
                   <ArrowUpRight className="h-4 w-4 text-emerald-600" />
@@ -192,7 +192,7 @@ function ContactContent() {
                       <Mail className="h-5 w-5" />
                     </div>
                     <div>
-                      <div className="text-[10px] uppercase tracking-wider text-stone-500 font-medium">Email Atelier</div>
+                      <div className="text-[10px] uppercase tracking-wider text-stone-500 font-medium">Email</div>
                       <div className="text-sm font-semibold text-[#0F0F12] group-hover:text-[#8F6E38] transition-colors">
                         contact@osinteriors.in
                       </div>
@@ -206,7 +206,7 @@ function ContactContent() {
             {/* Physical Locations Card */}
             <div className="rounded-[20px] bg-white border border-stone-200/90 p-6 sm:p-8 space-y-6 shadow-sm">
               <span className="text-xs uppercase tracking-[0.25em] font-semibold text-[#8F6E38] block">
-                Studio &amp; Workshop Coordinates
+                Our Office and Workshop
               </span>
 
               <div className="space-y-5 text-xs text-stone-600 font-light">
@@ -214,7 +214,7 @@ function ContactContent() {
                   <MapPin className="h-4 w-4 text-[#8F6E38] shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-[#0F0F12] block font-semibold uppercase tracking-wider text-[11px] mb-0.5">
-                      Mumbai Headquarters &amp; Atelier
+                      Mumbai Office
                     </strong>
                     Kandivali West, Mumbai, Maharashtra 400067
                   </div>
@@ -226,7 +226,7 @@ function ContactContent() {
                     <strong className="text-[#0F0F12] block font-semibold uppercase tracking-wider text-[11px] mb-0.5">
                       Project Execution Team
                     </strong>
-                    Kandivali Fabrication Workshop, Western Mumbai
+                    Kandivali workshop, Mumbai
                   </div>
                 </div>
 
@@ -234,7 +234,7 @@ function ContactContent() {
                   <MapPin className="h-4 w-4 text-[#8F6E38] shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-[#0F0F12] block font-semibold uppercase tracking-wider text-[11px] mb-0.5">
-                      Key Project Service Corridors
+                      Areas We Serve
                     </strong>
                     Serving businesses across Kandivali, Borivali, Malad, Goregaon, Andheri, BKC, Powai, Lower Parel, Thane &amp; Navi Mumbai (CBD Belapur, Vashi, Airoli).
                   </div>
@@ -257,10 +257,10 @@ function ContactContent() {
               <ShieldCheck className="h-8 w-8 text-[#8F6E38] shrink-0" />
               <div>
                 <div className="text-xs font-semibold text-[#0F0F12] uppercase tracking-wider">
-                  24-Hour Spatial Feasibility SLA
+                  Get a Reply Within 24 Hours
                 </div>
                 <div className="text-[11px] text-stone-600 font-light mt-0.5">
-                  Share floorplans or site dimensions to receive preliminary layout options and budget projections.
+                  Share your floor plan or site details. We will discuss a possible layout and estimated cost.
                 </div>
               </div>
             </div>
@@ -280,10 +280,10 @@ function ContactContent() {
                   </div>
                   <div>
                     <h3 className="font-display font-medium text-2xl uppercase tracking-tight text-[#0F0F12]">
-                      COMMISSION INQUIRY RECEIVED
+                      MESSAGE RECEIVED
                     </h3>
                     <p className="mt-2 text-sm text-stone-600 font-light max-w-md mx-auto leading-relaxed">
-                      Thank you, <span className="text-[#0F0F12] font-semibold">{formData.name}</span>. Our Studio Director has received your project parameters and will reach out within 24 hours.
+                      Thank you, <span className="text-[#0F0F12] font-semibold">{formData.name}</span>. We have received your message and will contact you within 24 hours.
                     </p>
                   </div>
 
@@ -310,7 +310,7 @@ function ContactContent() {
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <span className="text-xs uppercase tracking-[0.25em] font-semibold text-[#8F6E38] block mb-1">
-                      Project Dossier
+                      Your Project
                     </span>
                     <h3 className="font-display font-light text-2xl text-[#0F0F12] uppercase tracking-tight">
                       TELL US ABOUT YOUR SPACE
@@ -320,7 +320,7 @@ function ContactContent() {
                   {/* Typology Selector */}
                   <div>
                     <label className="block text-xs uppercase tracking-[0.18em] text-stone-700 mb-2 font-semibold">
-                      Project Typology
+                      Type of Project
                     </label>
                     <div className="flex flex-wrap gap-2">
                       {PROJECT_TYPES.map((type) => (
@@ -389,14 +389,14 @@ function ContactContent() {
 
                     <div>
                       <label className="block text-xs uppercase tracking-[0.18em] text-stone-700 mb-1.5 font-semibold">
-                        City / Metro *
+                        City or Town *
                       </label>
                       <input
                         type="text"
                         required
                         value={formData.location}
                         onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                        placeholder="e.g. Mumbai, Navi Mumbai, Pune"
+                        placeholder="Enter your city or town"
                         className="w-full rounded-xl bg-stone-50 border border-stone-200 px-4 py-3 text-sm text-[#0F0F12] placeholder-stone-400 focus:border-[#8F6E38] focus:bg-white focus:outline-none transition-colors"
                       />
                     </div>
@@ -419,7 +419,7 @@ function ContactContent() {
 
                     <div>
                       <label className="block text-xs uppercase tracking-[0.18em] text-stone-700 mb-1.5 font-semibold">
-                        Target Budget Range
+                        Your Budget
                       </label>
                       <select
                         value={formData.budget}
@@ -438,13 +438,13 @@ function ContactContent() {
                   {/* Scope / Notes */}
                   <div>
                     <label className="block text-xs uppercase tracking-[0.18em] text-stone-700 mb-1.5 font-semibold">
-                      Project Vision &amp; Requirements
+                      Tell Us About Your Project
                     </label>
                     <textarea
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Outline your timeline, desired hand-over date, key deliverables (e.g. civil, MEP, interiors), and current site condition (bare-shell, warm-shell, renovation)..."
+                      placeholder="Tell us what kind of space you need, your preferred schedule, and any details we should know."
                       className="w-full rounded-xl bg-stone-50 border border-stone-200 px-4 py-3 text-sm text-[#0F0F12] placeholder-stone-400 focus:border-[#8F6E38] focus:bg-white focus:outline-none transition-colors"
                     />
                   </div>
@@ -455,7 +455,7 @@ function ContactContent() {
                       <div>
                         <p className="font-semibold">{errorMessage}</p>
                         <p className="mt-1 text-amber-700">
-                          You can also reach our Studio Director directly on WhatsApp at{' '}
+                          You can also reach our team on WhatsApp at{' '}
                           <a
                             href={`https://wa.me/917700965189?text=${whatsappMessage}`}
                             target="_blank"
@@ -476,17 +476,17 @@ function ContactContent() {
                     className="flex w-full items-center justify-center gap-2 rounded-full bg-[#0F0F12] text-white py-4 text-xs font-semibold uppercase tracking-[0.18em] hover:bg-[#8F6E38] transition-all shadow-md disabled:opacity-50"
                   >
                     {submitting ? (
-                      <span>Transmitting Dossier...</span>
+                      <span>Sending Your Message...</span>
                     ) : (
                       <>
-                        <span>Submit Architectural Inquiry</span>
+                        <span>Send Message</span>
                         <Send className="h-4 w-4" />
                       </>
                     )}
                   </button>
 
                   <p className="text-[11px] text-center text-stone-500 font-light">
-                    Direct confidential review by Principal Directors &bull; No third-party spam.
+                    Your details will be used to reply to your project enquiry.
                   </p>
                 </form>
               )}
@@ -503,7 +503,7 @@ function ContactContent() {
               Common Questions
             </span>
             <h2 className="font-display font-light text-2xl sm:text-3xl text-[#0F0F12] uppercase tracking-tight">
-              SPATIAL CONSULTATION &amp; MOBILIZATION FAQ
+              QUESTIONS ABOUT YOUR PROJECT
             </h2>
           </div>
 

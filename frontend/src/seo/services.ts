@@ -51,42 +51,42 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Award-winning corporate interior designers in Mumbai. End-to-end design & build for enterprise headquarters, executive suites & boardrooms across Mumbai, BKC & Navi Mumbai.',
     excerpt:
-      'Tailored architectural corporate workspaces, C-suite executive suites, and collaborative floorplates engineered for enterprise focus, brand stature, and high acoustic performance.',
+      'Office design and construction for growing teams, with practical work areas, meeting rooms, and private offices.',
     intro:
-      'OS Interior engineers world-class corporate workplaces across Mumbai, BKC, and Navi Mumbai. We align spatial geometry, circadian lighting, and advanced acoustic isolation to project institutional authority while maximizing employee engagement.',
+      'We design and build offices for companies across Mumbai and nearby areas. Our team plans work areas, meeting rooms, lighting, and sound control to suit your staff and day-to-day work.',
     problemsSolved: [
-      'Fragmented contractor coordination and finger-pointing between architects and vendors.',
-      'Acoustic bleed between executive boardrooms, confidential meeting spaces, and open work bays.',
-      'Inefficient floorplate zoning causing traffic friction and team disconnect.',
-      'Premature wear-and-tear caused by commercial-grade material compromises.',
+      'Too many contractors to manage and unclear responsibility when problems come up.',
+      'Noise travelling between meeting rooms and open work areas.',
+      'Poor layouts that make it harder for people to move around and work together.',
+      'Finishes and furniture that wear out too quickly.',
     ],
     scopeOfWork: [
       {
         title: 'Spatial Zoning & Masterplanning',
-        description: 'Data-driven circulation flow and density optimization for enterprise headquarters.',
+        description: 'A clear layout for teams, meetings, and shared areas.',
         items: ['Executive boardroom planning', 'Collaborative town-hall spaces', 'Quiet deep-work focus pods', 'Ergonomic workstation layouts'],
       },
       {
         title: 'Architectural & Acoustic Design',
-        description: 'Multi-layered sensory comfort tailored for productivity and privacy.',
+        description: 'Materials, lighting, and partitions that make the office comfortable and private.',
         items: ['Engineered acoustic wall paneling', 'Double-glazed demising partitions', 'Circadian 2700K–4000K LED automation', 'Custom reception monoliths'],
       },
       {
         title: 'Turnkey Civil & MEP Engineering',
-        description: 'Licensed infrastructure execution under unified single-point accountability.',
+        description: 'One team coordinates construction, electricity, plumbing, and air conditioning.',
         items: ['HVAC zoning & VRF climate integration', 'UPS power redundancy & structured cabling', 'Fire NOC compliance & sprinkler layout', 'Access control & CCTV infrastructure'],
       },
       {
-        title: 'Atelier Joinery & Executive Furniture',
-        description: 'In-house factory prefabrication delivering millimeter-tolerance craftsmanship.',
-        items: ['Custom veneer conference tables', 'Acoustic baffle ceilings', 'Bespoke storage credenzas', 'Commercial grade architectural hardware'],
+        title: 'Custom Furniture and Storage',
+        description: 'Furniture and storage made to fit your office.',
+        items: ['Custom veneer conference tables', 'Acoustic baffle ceilings', 'Custom storage cabinets', 'Commercial grade architectural hardware'],
       },
     ],
     processSteps: [
-      { step: '01', title: 'Workplace Density Audit', desc: 'Analyzing headcount growth, team adjacencies, and executive spatial privacy needs.' },
-      { step: '02', title: 'Photorealistic 3D Schematics', desc: 'Visualizing exact material palettes, custom lighting layers, and MEP coordination blueprints.' },
-      { step: '03', title: 'Concurrent Off-Site Fabrication', desc: 'Manufacturing bespoke woodwork in our factory while civil and MEP site preparation is underway.' },
-      { step: '04', title: 'Quality Audits & Commissioning', desc: 'Pre-handover statutory testing, air balancing, acoustic decibel verification, and formal handover.' },
+      { step: '01', title: 'Plan the Office Layout', desc: 'We discuss your team size, work style, and the rooms you need.' },
+      { step: '02', title: 'Review the Design', desc: 'We share 3D views, materials, lighting, and building service plans.' },
+      { step: '03', title: 'Build the Office', desc: 'Our team handles the site work and makes furniture for the space.' },
+      { step: '04', title: 'Check and Handover', desc: 'We check the finished work and hand the office over to you.' },
     ],
     relevantIndustries: ['Banking & Financial Services', 'Corporate Headquarters', 'Tech & IT Campuses', 'Legal & Consulting Firms', 'Conglomerates & MNCs', 'Aviation & Logistics Hubs'],
     relatedProjectSlugs: ['netwin-ventures', 'china-airlines'],
@@ -97,11 +97,11 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
       },
       {
         question: 'Do you handle municipal approvals and Fire NOC compliance in Mumbai?',
-        answer: 'Yes. As a turnkey commercial contractor, OS Interior oversees statutory compliance including local building management guidelines, fire-fighting NOC, electrical load sanctions, and emergency egress planning across BMC and NMMC jurisdictions.',
+        answer: 'Yes. We coordinate with building management and help arrange required fire safety, electrical, and building approvals.',
       },
       {
         question: 'Can you execute corporate interiors outside Mumbai?',
-        answer: 'Yes. While headquartered in Kandivali, Mumbai, OS Interior maintains pan-India execution teams and has successfully delivered corporate facilities across Navi Mumbai, Pune, Bengaluru, Hyderabad, and Delhi NCR.',
+        answer: 'Yes. Our main office is in Mumbai, and our team takes on office projects across India.',
       },
     ],
   },
@@ -122,53 +122,53 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Premier commercial interior designers in Mumbai. Turnkey commercial fit-outs for retail flagships, luxury dining, hospitality, and commercial centers across Mumbai & Navi Mumbai.',
     excerpt:
-      'Turnkey commercial fit-outs and architectural spaces designed for high footfall, customer visual impact, durable material performance, and maximum operational efficiency.',
+      'Interior design and construction for shops, restaurants, and other public spaces. Planned for customers, staff, and daily use.',
     intro:
-      'Commercial interiors demand a synthesis of striking aesthetic appeal and robust engineering that withstands intense daily usage. OS Interior delivers turnkey commercial environments for retail flagships, hospitality spaces, dining venues, and experience centers throughout Mumbai and Maharashtra.',
+      'We design and build shops, restaurants, lounges, and other spaces that welcome customers and work well for staff. Our team manages the design, construction, and finishing.',
     problemsSolved: [
-      'High daily commercial wear causing surface degradation within months.',
-      'Disjointed customer pathways causing checkout or dining bottlenecks.',
-      'Stringent commercial landlord guidelines and restricted execution night shifts.',
-      'Complex exhaust, ventilation, and power loads requiring specialized MEP contracting.',
+      'Surfaces wearing out quickly in busy spaces.',
+      'Layouts that create queues or make it hard for customers to move around.',
+      'Building rules that limit when construction can take place.',
+      'Restaurants that need special kitchen ventilation and electrical work.',
     ],
     scopeOfWork: [
       {
         title: 'Customer Experience & Footfall Optimization',
-        description: 'Circulation pathways engineered to drive engagement and operational throughput.',
+        description: 'A layout that helps customers move around and staff serve them.',
         items: ['Sightline & merchandise zoning', 'Customer checkout & counter ergonomics', 'High-impact illuminated storefront fascia', 'Integrated acoustic soundscapes'],
       },
       {
         title: 'Specialized Commercial MEP & Ventilation',
-        description: 'Engineered infrastructure for high-density public occupancy.',
+        description: 'Electrical, plumbing, and ventilation suited to busy public spaces.',
         items: ['Commercial kitchen extraction & fresh air ducting', 'Heavy-duty commercial electrical distribution', 'Wet services & drainage grease traps', 'Fire sprinkler and smoke detection grids'],
       },
       {
         title: 'Robust Commercial Material Specifications',
-        description: 'High-traffic finishes selected for structural longevity.',
+        description: 'Strong finishes chosen for places that get a lot of daily use.',
         items: ['Vitrified industrial floor tiles & natural granites', 'Anti-microbial solid surfaces', 'Hardwood joinery with PU & scratch-resistant coatings', 'Heavy-duty commercial glass & metalwork'],
       },
       {
         title: 'Turnkey Contract Execution',
-        description: 'Full statutory adherence and penalty-backed handover schedules.',
+        description: 'We follow building rules and agree on clear project dates.',
         items: ['Mall & landlord work-permit coordination', 'Overnight silent execution capability', 'Defect liability warranty & handover audits', 'As-built MEP CAD documentation'],
       },
     ],
     processSteps: [
-      { step: '01', title: 'Brand & Circulation Discovery', desc: 'Understanding customer behavior, daily transactional volumes, and brand design guidelines.' },
-      { step: '02', title: 'MEP & Structural Feasibility', desc: 'Verifying electrical connected load, HVAC tonnage, plumbing drops, and structural load constraints.' },
-      { step: '03', title: 'Precision Fabrication & Fit-Out', desc: 'Simultaneous factory joinery production and on-site civil works under a dedicated project manager.' },
-      { step: '04', title: 'Turnkey Handover & Launch', desc: 'Testing all MEP systems, life-safety equipment, and handing over a snag-free commercial space ready for launch.' },
+      { step: '01', title: 'Understand Your Business', desc: 'We learn about your customers, staff, and brand.' },
+      { step: '02', title: 'Plan the Site', desc: 'We check the space, power, water, and ventilation needs.' },
+      { step: '03', title: 'Build and Fit the Space', desc: 'Our team manages construction and makes the furniture and fittings.' },
+      { step: '04', title: 'Check and Handover', desc: 'We test the services and hand over the finished space.' },
     ],
     relevantIndustries: ['Retail Flagships & Showrooms', 'Fine Dining & Quick Service Restaurants', 'Boutique Hospitality & Lounges', 'Commercial Experience Centers', 'Aviation Hubs & Airport Commercial'],
     relatedProjectSlugs: ['bombay-barbeque', '99-wok-street', 'juice-crush', 'caravan-lounge', 'radhakrishna-cuisine', 'china-airlines'],
     faqs: [
       {
         question: 'How do you handle restricted night shifts in commercial malls or complexes?',
-        answer: 'OS Interior is experienced in executing projects within grade-A commercial complexes and retail centers where civil works must occur during after-hours night shifts. We plan pre-fabricated modular assemblies to minimize on-site noise and dust.',
+        answer: 'Yes. If the building only allows work at certain times, we plan the schedule around its rules. We can prepare some items in our workshop to reduce work on site.',
       },
       {
         question: 'Do you provide turnkey contracting for restaurants and retail chains?',
-        answer: 'Yes. We have executed flagship locations for brands like Bombay Barbeque, Juice Crush, and 99 Wok Street, handling commercial kitchen MEP, exhaust ducting, dining woodwork, and illuminated facades under a single contract.',
+        answer: 'Yes. We have completed projects for Bombay Barbeque, Juice Crush, and 99 Wok Street. We can manage the kitchen, ventilation, dining area, signs, and construction under one contract.',
       },
     ],
   },
@@ -189,29 +189,29 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Leading office interior designers in Mumbai. Designing agile, productive workspaces, executive cabins, boardrooms & collaborative offices across Mumbai, Andheri & Navi Mumbai.',
     excerpt:
-      'Human-centric office designs combining ergonomic workstations, acoustic privacy, and adaptable collaboration zones engineered for hybrid workforce productivity.',
+      'Office layouts with comfortable workstations, quiet areas, and places for teams to meet.',
     intro:
-      'Modern workplace strategy requires balancing open collaboration with acoustic privacy and ergonomic wellbeing. OS Interior crafts modern office spaces across Mumbai that inspire talent, reflect corporate culture, and adapt smoothly to organizational expansion.',
+      'We plan offices for the way your staff work, with comfortable desks, meeting rooms, quiet areas, and space for teams to grow.',
     problemsSolved: [
-      'Overly loud open-plan offices that destroy concentration and cause cognitive fatigue.',
-      'Inflexible desk layouts that cannot accommodate team reorganizations.',
-      'Inadequate cable management and power connectivity at team clusters.',
-      'Depressing fluorescent lighting creating eye strain and low afternoon energy.',
+      'Open offices that are too noisy for focused work.',
+      'Desk layouts that are hard to change as the team grows.',
+      'Too few power points or untidy cables around desks.',
+      'Harsh lighting that makes it uncomfortable to work.',
     ],
     scopeOfWork: [
       {
         title: 'Ergonomic Space Planning & Workstations',
-        description: 'Optimized desk ratios, breakout zones, and executive cabins.',
+        description: 'Desk areas, meeting rooms, break areas, and private offices.',
         items: ['Modular workstation clusters with wire management', 'Sit-stand desk integration', 'Private phone booths & Zoom pods', 'Casual pantry & cafeteria recreation areas'],
       },
       {
         title: 'Acoustic Comfort Engineering',
-        description: 'Decibel-dampened partitions and ceiling treatments.',
+        description: 'Partitions and ceiling panels that help reduce noise.',
         items: ['Felt & fabric wrapped acoustic panels', 'Sound-rated modular demising partitions (STC 45+)', 'Baffle ceiling acoustic grids', 'Acoustically isolated executive cabins'],
       },
       {
         title: 'Intelligent Lighting & Biophilic Design',
-        description: 'Lighting layers engineered to elevate mood and focus.',
+        description: 'Lighting and plants that make the office more comfortable.',
         items: ['Glare-free UGR<19 LED task lighting', 'Circadian rhythm automation for focus zones', 'Indoor biophilic planters and green walls', 'Natural daylight optimization'],
       },
       {
@@ -221,21 +221,21 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
       },
     ],
     processSteps: [
-      { step: '01', title: 'Workstyle & Headcount Audit', desc: 'Evaluating departmental workflows, meeting room ratios, and hybrid desk utilization.' },
-      { step: '02', title: '3D Concept & Material Board', desc: 'Presenting photorealistic views of reception, workstations, cabins, and breakout zones.' },
-      { step: '03', title: 'Turnkey Fit-Out Execution', desc: 'Structured on-site engineering led by full-time site supervisors and licensed MEP engineers.' },
-      { step: '04', title: 'Ergonomic Testing & Handover', desc: 'Final cleaning, acoustic balance testing, furniture placement, and snag-free client sign-off.' },
+      { step: '01', title: 'Plan for Your Team', desc: 'We discuss how many people use the office and how they work.' },
+      { step: '02', title: 'Review the Design', desc: 'We show you the proposed layout, furniture, and materials.' },
+      { step: '03', title: 'Build the Office', desc: 'Our team manages the construction and fitting work.' },
+      { step: '04', title: 'Final Checks and Handover', desc: 'We place the furniture, check the work, and hand over the office.' },
     ],
     relevantIndustries: ['Technology & Software Firms', 'Financial & Investment Offices', 'Consulting & Advisory Practices', 'Creative & Media Agencies', 'Co-working & Enterprise Incubators', 'Aviation & Cargo Facilities'],
     relatedProjectSlugs: ['netwin-ventures', 'china-airlines'],
     faqs: [
       {
         question: 'What is the average cost per square foot for an office interior in Mumbai?',
-        answer: 'Commercial office interiors in Mumbai typically range from ₹1,600 to ₹3,500+ per sq ft depending on fit-out grade (Standard, Premium, or Grade-A C-Suite), MEP complexity, acoustic partition specifications, and imported vs. indigenous finishes.',
+        answer: 'Office costs in Mumbai usually range from ₹1,600 to ₹3,500 or more per sq. ft. The final cost depends on the size, materials, air-conditioning, electrical work, and furniture you choose.',
       },
       {
         question: 'How do you address noise control in open office floorplans?',
-        answer: 'We deploy an integrated acoustic strategy: ceiling-mounted acoustic baffles, high NRC carpet flooring, sound-absorbing desk dividers, and dedicated phone booths for confidential calls.',
+        answer: 'We can add ceiling panels, carpets, desk dividers, and private phone rooms to help reduce noise.',
       },
     ],
   },
@@ -256,19 +256,19 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Expert turnkey interior contractors in Mumbai. Single-point design & build accountability managing 3D design, civil, MEP, HVAC, joinery & handover on penalty-backed timelines.',
     excerpt:
-      'Single-contract design & build execution from raw bare-shell to ribbon-cutting. Zero vendor friction, transparent cost control, and penalty-backed completion schedules.',
+      'One team manages your project from the first design to construction and handover, under one contract.',
     intro:
-      'Managing multiple individual contractors—civil, electrical, HVAC, carpenters, painters—frequently results in cost blowouts, finger-pointing, and missed deadlines. OS Interior provides complete turnkey design & build contracting where one team assumes 100% legal, financial, and execution accountability.',
+      'Hiring separate designers, builders, electricians, and carpenters can make a project harder to manage. With our design and build service, one team plans the work, manages the budget and schedule, and hands over the finished space.',
     problemsSolved: [
-      'Multi-vendor friction and delayed milestones where no contractor accepts responsibility.',
-      'Budget escalations due to uncoordinated drawings and unexpected site change orders.',
-      'Substandard finishing resulting from unsupervised sub-contractors on site.',
-      'Protracted handover schedules causing commercial lease burn for business owners.',
+      'Delays caused by coordinating several contractors.',
+      'Extra costs when plans and construction are not coordinated.',
+      'Poor finishing when site work is not checked properly.',
+      'Late handover that delays your move or opening.',
     ],
     scopeOfWork: [
       {
-        title: 'Single-Contract Master Accountability',
-        description: 'Complete contractual responsibility under one certified firm.',
+        title: 'One Contract and One Team',
+        description: 'One company manages the full project.',
         items: ['Architectural design & 3D visualizations', 'Itemized transparent Bill of Quantities (BOQ)', 'Fixed-price milestone contracts', 'Statutory approvals & municipal permissions'],
       },
       {
@@ -277,32 +277,32 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
         items: ['Demolition, debris disposal, and structural steel reinforcement', 'Gypsum and glass partition systems', 'Screeding, leveling, and high-performance flooring', 'Acoustic drywall assemblies'],
       },
       {
-        title: 'Complete MEP & HVAC Engineering',
-        description: 'Integrated mechanical, electrical, and plumbing infrastructure.',
+        title: 'Electrical, Plumbing, and Air Conditioning',
+        description: 'We coordinate the services your space needs.',
         items: ['VRF/VRV and ducted HVAC design and balancing', 'LT electrical panels, raceways, and server wiring', 'Plumbing lines, wet areas, and sanitary fixtures', 'Fire fighting, sprinkler systems, and smoke alarms'],
       },
       {
         title: 'Interior Finishes & Furniture',
-        description: 'Prefabricated architectural elements made in our atelier.',
-        items: ['Bespoke reception desks, credenzas, and storage', 'Specialty ceiling designs (wooden louvers, grid, acoustic)', 'High-grade commercial painting & textured finishes', 'Final deep cleaning and turnkey handover'],
+        description: 'Custom-made interior features produced in our workshop.',
+        items: ['Custom reception desks, cabinets, and storage', 'Specialty ceiling designs (wooden louvers, grid, acoustic)', 'High-grade commercial painting & textured finishes', 'Final deep cleaning and turnkey handover'],
       },
     ],
     processSteps: [
-      { step: '01', title: 'Turnkey Feasibility & BOQ', desc: 'Reviewing site conditions, preparing transparent milestone BOQ with verified specifications.' },
-      { step: '02', title: 'Contract & Milestone Lock', desc: 'Signing unified design & build agreement with clear liquidated damages delivery clauses.' },
-      { step: '03', title: 'Unified Site & Factory Works', desc: 'Parallel execution: site engineering runs while joinery is built concurrently in our factory.' },
-      { step: '04', title: 'Testing, Commissioning & Handover', desc: 'Air balancing, load testing, acoustic audits, client walk-through, and key handover.' },
+      { step: '01', title: 'Visit the Site and Plan Costs', desc: 'We review the site, discuss what you need, and prepare an itemised estimate.' },
+      { step: '02', title: 'Agree on the Work and Dates', desc: 'We confirm the work, budget, and schedule before construction starts.' },
+      { step: '03', title: 'Build the Space', desc: 'Our site team manages construction while the workshop makes furniture.' },
+      { step: '04', title: 'Check and Handover', desc: 'We check the work with you and hand over the finished space.' },
     ],
     relevantIndustries: ['Corporate Headquarters', 'Commercial Complexes', 'Large-Scale Retail Chains', 'Dining & Hospitality Venues', 'Healthcare Centers'],
     relatedProjectSlugs: ['bombay-barbeque', 'netwin-ventures', '99-wok-street', 'caravan-lounge', 'radhakrishna-cuisine', 'china-airlines'],
     faqs: [
       {
         question: 'What are the main advantages of a turnkey contract versus general contracting?',
-        answer: 'With turnkey design & build, OS Interior assumes total accountability for both design accuracy and site execution. There are no disputes between the designer and contractor, the budget is locked upfront, and project timelines are significantly faster.',
+        answer: 'One team handles both the design and construction. This makes it easier to coordinate the work, budget, and schedule.',
       },
       {
         question: 'Do you offer milestone guarantees against timeline delays?',
-        answer: 'Yes. Our turnkey commercial contracts include penalty-backed milestone schedules to guarantee your commercial space launches on the agreed date.',
+        answer: 'We agree on project dates and key steps with you before work starts, then keep you updated as the project moves forward.',
       },
     ],
   },
@@ -323,24 +323,24 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Premier corporate fit-out company in Mumbai. Specializing in Category A & Category B commercial fit-outs, MEP installation, acoustic ceilings & turnkey handover across Mumbai.',
     excerpt:
-      'Transforming raw bare-shell commercial properties into high-performance, fully functioning business offices with Category A and Category B fit-out expertise.',
+      'We prepare empty office spaces for businesses, from basic building services to the finished interior.',
     intro:
-      'Whether taking possession of a raw concrete bare-shell floorplate in BKC or upgrading a warm-shell unit in Andheri, OS Interior delivers corporate fit-outs for commercial spaces that maximize usable square footage and ensure flawless MEP and life-safety integration.',
+      'Whether your new office is empty or partly finished, we can complete the construction, electrical and plumbing work, air conditioning, partitions, and furniture so it is ready to use.',
     problemsSolved: [
-      'Navigating complex base-building landlord requirements and shared riser constraints.',
-      'Unbalanced air conditioning distribution leading to hot spots in conference rooms.',
-      'Electrical load mismanagement causing breaker trips under full server and PC usage.',
-      'Poorly fitted ceiling grids and uneven subfloors causing visible partition gaps.',
+      'Understanding building rules and arranging the required approvals.',
+      'Rooms that are too hot or cold because air conditioning is poorly planned.',
+      'Not enough electrical capacity for computers and other equipment.',
+      'Uneven floors or poorly fitted ceilings and partitions.',
     ],
     scopeOfWork: [
       {
-        title: 'Category A Fit-Outs (Landlord / Base Build)',
-        description: 'Creating the foundational architectural and MEP base.',
+        title: 'Basic Building Work',
+        description: 'The essential work needed before the interior is added.',
         items: ['Raised access flooring & perimeter trunking', 'Base mechanical & electrical distribution', 'Primary HVAC duct routing & diffusers', 'Basic fire life-safety systems & emergency exits'],
       },
       {
-        title: 'Category B Fit-Outs (Occupier / Tenant)',
-        description: 'Crafting the fully tailored interior environment for staff.',
+        title: 'Your Office Interior',
+        description: 'The rooms, furniture, and details your team needs.',
         items: ['Private executive cabins, meeting rooms & boardroom suites', 'Custom reception desk & brand experience entryway', 'Fully fitted cafeteria, breakout lounge & kitchenettes', 'Specialized IT server room, UPS backup & biometric access'],
       },
       {
@@ -355,21 +355,21 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
       },
     ],
     processSteps: [
-      { step: '01', title: 'Bare-Shell Site Inspection', desc: 'Surveying structural grid, ceiling slab height, riser locations, and landlord technical handbooks.' },
-      { step: '02', title: 'Engineering Coordination', desc: 'Generating integrated BIM/CAD overlays aligning MEP ductwork, ceiling heights, and partitions.' },
-      { step: '03', title: 'Fit-Out Execution', desc: 'Strict milestone delivery covering civil, partitioning, ceiling grids, cabling, and HVAC balancing.' },
-      { step: '04', title: 'Final Handover & Certification', desc: 'Securing building management clearances, Fire NOC compliance, and seamless tenant move-in.' },
+      { step: '01', title: 'Check the Empty Space', desc: 'We review the site, building rules, and existing services.' },
+      { step: '02', title: 'Plan the Work', desc: 'We plan the floors, ceilings, air conditioning, electricity, and partitions.' },
+      { step: '03', title: 'Build the Office', desc: 'Our team completes the construction, wiring, ceilings, and other work.' },
+      { step: '04', title: 'Final Checks and Handover', desc: 'We complete the checks and help prepare the office for your move.' },
     ],
     relevantIndustries: ['Corporate Floorplates', 'Financial Services', 'IT & Tech Campuses', 'BPO & Call Centers', 'Coworking Space Operators', 'Airport & Logistics Commercial Hubs'],
     relatedProjectSlugs: ['netwin-ventures', 'china-airlines'],
     faqs: [
       {
         question: 'What is the difference between a Cat A and Cat B corporate fit-out?',
-        answer: 'Category A fit-outs provide the essential operational envelope (raised floors, basic ceilings, primary HVAC, life-safety) for landlords. Category B fit-outs customize the space for the tenant with private cabins, meeting rooms, furniture, brand aesthetic, and specialized tech infrastructure.',
+        answer: 'The basic fit-out covers building services such as ceilings, floors, air conditioning, and fire safety. The office fit-out adds the rooms, meeting spaces, furniture, and details your business needs.',
       },
       {
         question: 'Can you work within strict commercial building management rules?',
-        answer: 'Yes. We have worked extensively in major business complexes such as BKC towers, Mindspace, and Belapur IT parks, coordinating closely with building facility teams regarding lift access, noise hours, and debris management.',
+        answer: 'Yes. We coordinate with building managers and follow their rules for working hours, lift use, and removing construction waste.',
       },
     ],
   },
@@ -390,29 +390,29 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Trusted office renovation contractors in Mumbai. Phased workspace modernization, acoustic upgrades, civil refits & zero-downtime remodeling for corporate offices.',
     excerpt:
-      'Modernizing aging workspaces through phased renovations, acoustic enhancements, energy-efficient MEP upgrades, and refreshed corporate brand aesthetics.',
+      'Update an older office with new finishes, improved lighting, and a layout that better suits your team.',
     intro:
-      'An outdated, dingy office repels high-caliber talent and dampens daily team energy. OS Interior specializes in corporate office renovations across Mumbai, providing smart phased execution models that allow your team to remain operational without business disruption.',
+      'We update offices that need a fresh look or better use of space. If your staff need to keep working during construction, we can plan the work in stages to reduce disruption.',
     problemsSolved: [
-      'Renovating an active office without shutting down daily business operations.',
-      'Replacing obsolete, energy-draining HVAC and lighting systems.',
-      'Reconfiguring legacy cubicle mazes into collaborative open workspaces.',
-      'Aging civil surfaces, stained ceilings, and worn flooring damaging client perception.',
+      'Updating the office while staff continue to work there.',
+      'Replacing old air-conditioning and lighting systems.',
+      'Changing cubicles into more open work areas.',
+      'Replacing worn floors, stained ceilings, and old finishes.',
     ],
     scopeOfWork: [
       {
         title: 'Phased & After-Hours Renovation Planning',
-        description: 'Executing civil works with zero interruption to active work.',
+        description: 'Planning the work so your business can continue running.',
         items: ['Floor-by-floor or zone-by-zone phase planning', 'Weekend and overnight heavy demolition scheduling', 'Temporary dust barrier containment & HEPA air scrubbers', 'Smooth transition of staff between temporary swing spaces'],
       },
       {
         title: 'Space Optimization & Reconfiguration',
-        description: 'Maximizing capacity and modern workstyles.',
+        description: 'Making better use of the available space.',
         items: ['Dismantling heavy masonry or plywood cubicles', 'Erecting slimline frameless glass acoustic partitions', 'Creating hot-desking clusters and agile collaboration zones', 'Upgrading executive boardrooms with integrated AV tech'],
       },
       {
         title: 'MEP Infrastructure & Efficiency Overhaul',
-        description: 'Lowering ongoing operational utility expenses.',
+        description: 'Updating building services to help them work better.',
         items: ['Retrofitting high-efficiency inverter VRF HVAC units', 'Replacing obsolete lighting with automated smart LED systems', 'Upgrading structured Cat6A/Cat7 cabling and server racks', 'Modernizing commercial restrooms with water-saving fixtures'],
       },
       {
@@ -422,21 +422,21 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
       },
     ],
     processSteps: [
-      { step: '01', title: 'Workplace Dilapidation Survey', desc: 'Assessing existing structural health, electrical capacities, and acoustic weaknesses.' },
-      { step: '02', title: 'Phasing & Swing Space Strategy', desc: 'Developing a phased construction roadmap to minimize operational downtime.' },
-      { step: '03', title: 'Surgical Civil & MEP Upgrades', desc: 'Carefully removing outdated elements and installing modern systems with minimal dust and noise.' },
-      { step: '04', title: 'Handover & Immediate Occupancy', desc: 'Progressive clean-up and snag-free zone handover, allowing seamless employee migration.' },
+      { step: '01', title: 'Check the Existing Office', desc: 'We review the current layout, electrical work, and areas that need repair.' },
+      { step: '02', title: 'Plan the Work in Stages', desc: 'We agree on the order of work to reduce disruption to your staff.' },
+      { step: '03', title: 'Update the Office', desc: 'Our team replaces old finishes and updates the building services.' },
+      { step: '04', title: 'Clean and Handover', desc: 'We clean each area and return it to your team when it is ready.' },
     ],
     relevantIndustries: ['Established Corporate HQs', 'Financial & Stockbroking Firms', 'MNC Regional Offices', 'Healthcare Institutions', 'Educational Administrative Wings'],
     relatedProjectSlugs: ['netwin-ventures', 'caravan-lounge'],
     faqs: [
       {
         question: 'Can you renovate our office while our employees are still working in the building?',
-        answer: 'Yes. We routinely execute phased corporate renovations by zoning off specific wings with acoustic dust barriers or by conducting noisy civil works exclusively during evenings and weekends.',
+        answer: 'Yes. We can work in stages, use temporary barriers, and schedule noisy work outside your normal business hours.',
       },
       {
         question: 'How do you prevent cost overruns during an office renovation?',
-        answer: 'We conduct a thorough pre-construction dilapidation survey to identify hidden electrical, plumbing, or structural issues before signing the contract. We then lock a transparent, fixed-price BOQ.',
+        answer: 'We inspect the office before work starts and list the work and costs in an itemised estimate.',
       },
     ],
   },
@@ -457,53 +457,53 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     metaDescription:
       'Leading design and build interior company in Mumbai. Seamless integration of architecture, 3D design, MEP engineering & site execution under unified responsibility.',
     excerpt:
-      'A unified single-source procurement model bridging award-winning spatial design with heavy site contracting and precision joinery.',
+      'One team manages the design, construction, furniture, and finishing for your business space.',
     intro:
-      'Traditional design-bid-build workflows create costly friction between architects and contractors. OS Interior operates as a premier design & build company in Mumbai, unifying architectural planning, engineering schematics, off-site joinery fabrication, and turnkey handover under a single contract with guaranteed delivery timelines.',
+      'When design and construction are handled by separate companies, plans can be delayed or costs can change. We manage both under one contract, from the first design to the final handover.',
     problemsSolved: [
-      'Discrepancies between 3D design vision and site constructability.',
-      'Budget revisions and scope disputes between independent architects and contractors.',
-      'Extended project lead times caused by sequential bidding phases.',
-      'Uncoordinated MEP drawings causing ceiling clashes and delayed occupancy approvals.',
+      'Design plans that do not match what can be built on site.',
+      'Extra costs or disagreements between separate designers and builders.',
+      'Delays while the design and construction work are arranged separately.',
+      'Clashes between ceilings, wiring, plumbing, and air conditioning.',
     ],
     scopeOfWork: [
       {
-        title: 'Integrated Architectural & 3D Design',
-        description: 'Design engineered from day one for seamless on-site constructability.',
+        title: 'Design and 3D Views',
+        description: 'We plan the design with construction in mind from the start.',
         items: ['Conceptual zoning & circulation studies', 'Photorealistic 3D renders with real material swatches', 'Coordinated MEP, HVAC & structural BIM overlays', 'Statutory code and fire compliance planning'],
       },
       {
-        title: 'Pre-Construction Value Engineering',
-        description: 'Locking guaranteed budgets before breaking ground on site.',
+        title: 'Plan Costs Before Work Starts',
+        description: 'We review the costs and materials with you before construction.',
         items: ['Itemized transparent Bill of Quantities (BOQ)', 'Alternative material lifecycle analysis', 'Long-lead equipment procurement planning', 'Contractually locked delivery milestones'],
       },
       {
-        title: 'Single-Source Civil & MEP Contracting',
-        description: 'Direct execution by licensed engineers under unified responsibility.',
+        title: 'Construction and Building Services',
+        description: 'Our team coordinates the building work, electrical, plumbing, and air conditioning.',
         items: ['Complete demolition & structural adaptations', 'LT electrical panels & structured data cabling', 'VRF/VRV central HVAC installation & balancing', 'Drywall partitions, acoustic ceiling grids & luxury flooring'],
       },
       {
-        title: 'Atelier Joinery & Handover',
-        description: 'Carefully coordinated interior finishes and custom furniture.',
+        title: 'Custom Furniture and Handover',
+        description: 'We make furniture to fit the space, then check and hand over the completed project.',
         items: ['Custom veneer boardroom tables & executive desks', 'Acoustic fluted wall paneling & glass demising partitions', 'Pre-commissioning air balance & electrical megger testing', 'Defect liability guarantee & formal handover'],
       },
     ],
     processSteps: [
-      { step: '01', title: 'Spatial Discovery & Feasibility', desc: 'Analyzing headcount growth, building MEP constraints, and operational business workflows.' },
-      { step: '02', title: 'Design Synthesis & Guaranteed BOQ', desc: 'Developing photorealistic renders alongside an itemized, non-escalating fixed budget.' },
-      { step: '03', title: 'Unified Execution & Prefabrication', desc: 'Simultaneous on-site civil works and in-house factory joinery fabrication.' },
-      { step: '04', title: 'Commissioning & Seamless Handover', desc: 'Fire life-safety testing, acoustic decibel audits, and snag-free key handover.' },
+      { step: '01', title: 'Visit and Plan', desc: 'We discuss your team, site, needs, and budget.' },
+      { step: '02', title: 'Review Design and Costs', desc: 'We show you the design and share an itemised estimate.' },
+      { step: '03', title: 'Build the Space', desc: 'Our team manages work on site and makes furniture in our workshop.' },
+      { step: '04', title: 'Check and Handover', desc: 'We check the work with you and hand over the finished space.' },
     ],
     relevantIndustries: ['Corporate Headquarters', 'Financial & Investment Firms', 'Technology & IT Campuses', 'Healthcare & Life Sciences', 'Commercial Experience Centers'],
     relatedProjectSlugs: ['netwin-ventures', 'bombay-barbeque', '99-wok-street'],
     faqs: [
       {
         question: 'What are the cost and timeline advantages of a design & build contract?',
-        answer: 'By eliminating the separate contractor bidding phase and resolving design-MEP clashes before site work begins, design & build projects are typically delivered 30% faster with zero change-order cost inflation.',
+        answer: 'Planning the design and construction together can reduce delays and help avoid unexpected changes during the work.',
       },
       {
         question: 'How does OS Interior prevent design quality compromises during construction?',
-        answer: 'Unlike general contractors who sub-contract design, our in-house architects work directly alongside our site engineers and project teams. Design integrity is maintained because the same studio is accountable from concept to ribbon-cutting.',
+        answer: 'The same team follows the project from design through construction, so the plan is checked as the work progresses.',
       },
     ],
   },
@@ -522,55 +522,55 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
     h1: 'Workspace Planning & Interior Designers in Mumbai',
     metaTitle: 'Workspace Planning & Interior Designers Mumbai | OS Interior',
     metaDescription:
-      'Strategic workspace planning & office interior designers in Mumbai. Space density audits, agile layout planning, acoustic zoning & test-fit modeling for corporate offices.',
+      'We help businesses plan office layouts in Mumbai. We plan desk areas, meeting rooms, quiet spaces, and walkways to make good use of the available space.',
     excerpt:
-      'Data-backed spatial planning engineered to optimize square footage utilization, collaboration flow, acoustic comfort, and hybrid team productivity.',
+      'Make better use of your office space with a clear plan for desks, meeting rooms, and shared areas.',
     intro:
-      'Commercial real estate in Mumbai carries a premium cost per square foot. Ineffective desk layouts and uncalibrated meeting spaces lead to wasted lease expenditures. OS Interior delivers strategic workspace planning and interior architecture across Mumbai, aligning physical floorplates with team workflows, headcount projections, and modern collaboration patterns.',
+      'A good office layout helps your team use the space well. We plan desks, meeting rooms, quiet areas, and shared spaces to fit the way your business works.',
     problemsSolved: [
-      'Underutilized floor space resulting in unnecessary commercial rental expenditure.',
-      'Lack of acoustic zoning causing noise fatigue in open-plan work bays.',
-      'Inadequate ratio of private phone booths and collaborative huddle spaces.',
-      'Inefficient circulation corridors causing foot traffic bottlenecks.',
+      'Unused areas that still add to your rent.',
+      'Noisy work areas that make it hard to concentrate.',
+      'Too few quiet rooms and places for small meetings.',
+      'Narrow walkways that make it hard for people to move around.',
     ],
     scopeOfWork: [
       {
         title: 'Headcount & Density Analysis',
-        description: 'Optimizing spatial efficiency based on real utilization patterns.',
+        description: 'Planning desks and shared areas to fit your team.',
         items: ['Departmental seating ratio audits', 'Hybrid desk sharing models', 'Circulation width & egress compliance', 'Future team expansion forecasting'],
       },
       {
         title: 'Acoustic & Departmental Zoning',
-        description: 'Balancing collaborative team hubs with quiet focus retreats.',
+        description: 'Placing busy team areas away from quiet work areas.',
         items: ['Focus zone separation from high-traffic pantries', 'Sound masking & acoustic baffle placement', 'Confidential executive conference room positioning', 'Quick-huddle collaboration pods'],
       },
       {
-        title: 'Architectural Test-Fits & Due Diligence',
-        description: 'Verifying commercial spaces before commercial lease commitments.',
+        title: 'Check a Space Before You Rent It',
+        description: 'We check whether the space can fit the rooms and people you need.',
         items: ['Bare-shell architectural test-fit floorplans', 'Core-to-window daylight penetration studies', 'MEP riser & column grid suitability checks', 'Usable carpet area vs. super built-up efficiency analysis'],
       },
       {
-        title: 'Human-Centric Ergonomics & Biophilia',
-        description: 'Workplace designs that attract and retain top talent.',
+        title: 'Comfortable and Healthy Work Areas',
+        description: 'We plan comfortable desks, lighting, plants, and break areas.',
         items: ['Ergonomic desk clusters with cable management', 'Biophilic living plant walls & natural daylight integration', 'Circadian lighting spectrum design (2700K–4000K)', 'Wellness breakout & mother room integration'],
       },
     ],
     processSteps: [
-      { step: '01', title: 'Workstyle & Department Discovery', desc: 'Interviewing leadership and facility managers to understand collaboration rituals.' },
-      { step: '02', title: 'Test-Fit Zoning Schematics', desc: 'Developing 2D circulation flow options and space allocation matrices.' },
-      { step: '03', title: 'Acoustic & Tech Integration', desc: 'Overlaying sound attenuation treatments, power drop locations, and AV configurations.' },
-      { step: '04', title: 'Final Spatial Blueprint & Execution Pack', desc: 'Delivering millimeter-accurate architectural layouts ready for turnkey site build.' },
+      { step: '01', title: 'Understand How Your Team Works', desc: 'We learn how people use the office and which areas they need.' },
+      { step: '02', title: 'Plan the Layout', desc: 'We prepare options for desks, rooms, and walkways.' },
+      { step: '03', title: 'Plan Sound and Equipment', desc: 'We plan quiet areas, power points, and screens or meeting equipment.' },
+      { step: '04', title: 'Share the Final Plan', desc: 'We give you a clear layout your builders can follow.' },
     ],
     relevantIndustries: ['Technology & Software Firms', 'Banking & Asset Management', 'Consulting & Legal Practices', 'Fast-Growing Startups', 'Corporate Head Offices'],
     relatedProjectSlugs: ['netwin-ventures', 'juice-crush'],
     faqs: [
       {
         question: 'How much square footage is needed per employee in a modern Mumbai office?',
-        answer: 'Modern hybrid corporate offices in Mumbai typically allocate 65 to 100 usable square feet per employee, inclusive of circulation, collaborative huddle pods, meeting rooms, and pantry amenities.',
+        answer: 'Many modern offices plan for about 65 to 100 sq. ft. per person. The space needed depends on the number of desks, meeting rooms, and shared areas.',
       },
       {
         question: 'What is a test-fit and why is it essential before signing a commercial lease in Mumbai?',
-        answer: 'A test-fit is a preliminary architectural layout applied to a candidate floorplate to confirm if your required headcount, executive cabins, boardrooms, and server room physically fit efficiently before you commit to a commercial lease.',
+        answer: 'A test layout shows whether a space can fit the people, rooms, and equipment you need. It can help you check a property before signing a lease.',
       },
     ],
   },

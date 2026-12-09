@@ -114,7 +114,7 @@ export const BLOG_POSTS: BlogPost[] = [
           '• HVAC & Mechanical (22% – 28%): High-efficiency VRF/VRV units, duct insulation, volume control dampers, and air balancing.',
           '• Electrical, Data & UPS (20% – 25%): LT panels, server room precision cooling, dual-source power redundancy, fire-rated wiring, and Cat6A network infrastructure.',
           '• Civil, Partitions & Ceilings (20% – 24%): Demising acoustic drywalls (STC 45+), double-glazed frameless glass partitions, suspended acoustic baffles, and leveling screeds.',
-          '• Bespoke Joinery & Furniture (18% – 24%): Custom reception monoliths, boardroom tables, executive storage credenzas, and ergonomic task seating.',
+          '• custom Joinery & Furniture (18% – 24%): Custom reception monoliths, boardroom tables, executive storage credenzas, and ergonomic task seating.',
           '• Life Safety & Statutory Compliance (6% – 10%): BMC/NMMC Fire NOC compliance, smoke detector grid, addressable alarm panels, and emergency exit signage.',
         ],
       },
@@ -524,7 +524,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ],
             [
               'VIP / CIP Business Class Lounge',
-              'Bespoke architectural joinery, private soundproof pods, wet services for gourmet buffet & showers, luxury finishes',
+              'custom architectural joinery, private soundproof pods, wet services for gourmet buffet & showers, luxury finishes',
               '₹4,500 – ₹7,500+ / sq ft',
               '60 – 75 Calendar Days',
             ],
@@ -601,7 +601,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           'Designing and executing a large-format restaurant like Bombay Barbeque in Malad, Mumbai, requires solving high-density customer movement, intense kitchen thermal loads, and heavy civil wear while creating an inviting, theatrical dining atmosphere.',
           'Encompassing 6,500 sq.ft of carpet area with a 220+ guest seating capacity, the venue features live skewers embedded directly into dining tables, a centralized multi-cuisine buffet counter, live chaat and dessert stations, and private family party alcoves.',
-          'OS Interior took on the full turnkey responsibility—encompassing interior architecture, 3D visualization, heavy MEP and kitchen ventilation contracting, bespoke carpentry, acoustic ceilings, and statutory municipal fire safety coordination.',
+          'OS Interior took on the full turnkey responsibility—encompassing interior architecture, 3D visualization, heavy MEP and kitchen ventilation contracting, custom carpentry, acoustic ceilings, and statutory municipal fire safety coordination.',
         ],
       },
       {
@@ -729,7 +729,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           'High-stakes corporate negotiations demand absolute acoustic confidentiality:',
           '• Double-Glazed Acoustic Demising: We installed 12mm + 10mm laminated glass partitions with acoustic PVB interlayers and sound-dampened drop seals, achieving an STC rating of 48+ that completely insulates boardroom conversations.',
-          '• Monolithic Bookmatched Veneer Table: Built at OS Interior\'s Mumbai atelier, the central 16-seater conference table features imported natural smoked walnut veneer, integrated pop-up motorized cable cubbies, and concealed HDMI/Cat-6 raceways.',
+          '• Monolithic Bookmatched Veneer Table: Built at OS Interior\'s Mumbai workshop, the central 16-seater conference table features imported natural smoked walnut veneer, integrated pop-up motorized cable cubbies, and concealed HDMI/Cat-6 raceways.',
           '• Acoustic Fabric Slat Paneling: Perimeter walls feature fluted fabric baffles that eliminate audio flutter echo during video conferences with international stakeholders.',
         ],
       },
@@ -884,7 +884,7 @@ export const BLOG_POSTS: BlogPost[] = [
           rows: [
             ['Commercial Kitchen MEP', 'SS304 hoods, ducting, blowers, gas manifold, grease traps', '₹800 – ₹1,200', '20 Days'],
             ['Civil, Plumbing & Tiling', 'Waterproofing, vitrified floor, wall tiling, drainage channels', '₹400 – ₹600', '15 Days'],
-            ['Bespoke Dining Joinery', 'Banquettes, tables, waiter stations, cash counter', '₹600 – ₹950', 'Concurrent Factory'],
+            ['custom Dining Joinery', 'Banquettes, tables, waiter stations, cash counter', '₹600 – ₹950', 'Concurrent Factory'],
             ['Lighting, Audio & Signage', 'LED tracks, ceiling pendants, illuminated facade logo', '₹350 – ₹550', '10 Days'],
           ],
         },
@@ -995,7 +995,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Luxury Lounge & Bar Interior Design in Mumbai: Caravan Lounge Fit-Out Case Study',
     metaTitle: 'Lounge & Bar Interior Designers Mumbai | Caravan Lounge Case Study',
     metaDescription:
-      'Bespoke nightlife and cocktail lounge interior design in Bandra West, Mumbai: Caravan Lounge case study. Curved brass bar joinery, DMX scene lighting & acoustic isolation.',
+      'custom nightlife and cocktail lounge interior design in Bandra West, Mumbai: Caravan Lounge case study. Curved brass bar joinery, DMX scene lighting & acoustic isolation.',
     h1: 'Luxury Lounge & Bar Interior Design in Mumbai: Caravan Lounge Fit-Out Case Study',
     primaryKeyword: 'lounge interior designers Mumbai',
     secondaryKeywords: [
@@ -1009,7 +1009,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '9 min read',
     publishedDate: '2026-02-16T10:00:00+05:30',
     modifiedDate: '2026-03-05T12:00:00+05:30',
-    author: 'OS Interior Atelier & Hospitality Team',
+    author: 'OS Interior workshop & Hospitality Team',
     category: 'Hospitality & Nightlife',
     excerpt:
       'An executive case study on the creation of Caravan Lounge in Bandra West, Mumbai. Exploring the curved brass bar, multi-layered acoustic dampening, ambient lighting controls, and luxury velvet seating.',
@@ -1027,7 +1027,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       {
         question: 'Who are the top luxury bar and lounge interior contractors in Mumbai?',
-        answer: 'OS Interior is a premier luxury hospitality contractor in Mumbai, celebrated for bespoke high-end bar fabrication, curved brass joinery, acoustic sound isolation, and atmosphere-driven ambient lighting as showcased at Caravan Lounge.',
+        answer: 'OS Interior is a premier luxury hospitality contractor in Mumbai, celebrated for custom high-end bar fabrication, curved brass joinery, acoustic sound isolation, and atmosphere-driven ambient lighting as showcased at Caravan Lounge.',
       },
       {
         question: 'How do you prevent noise complaints for commercial lounges located in residential zones like Bandra?',
@@ -1041,7 +1041,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           'Bandra West represents the pinnacle of Mumbai\'s nightlife and fine-dining ecosystem. For Caravan Lounge, the objective was to craft a venue that felt warm, seductive, and architecturally timeless—avoiding the fleeting gimmicks of standard club fit-outs.',
           'The brief centered on three foundational pillars: an iconic central cocktail bar, intimate acoustic booths lined with velvet upholstery, and sophisticated mood lighting that adapts seamlessly as dinner hours shift to late-night drinks.',
-          'OS Interior executed the complete space planning, MEP, bespoke metal fabrication, acoustic engineering, and turnkey luxury contracting.',
+          'OS Interior executed the complete space planning, MEP, custom metal fabrication, acoustic engineering, and turnkey luxury contracting.',
         ],
       },
       {
@@ -1083,7 +1083,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ['Architectural Bar Counter', 'Curved brass counter, marble top, undercounter steel wet stations', '₹1,200 – ₹1,800', 'Custom Built'],
             ['Acoustic Decoupling & Ceilings', 'Floating gypsum walls, mineral rockwool, timber baffles', '₹650 – ₹950', 'On-Site Acoustic'],
             ['DMX Lighting & Pro Audio Cabling', 'Low-voltage dimming drivers, architectural spots, audio conduits', '₹550 – ₹850', 'Certified MEP'],
-            ['Luxury Banquettes & Finishes', 'Bespoke velvet booths, micro-cement wall finishes, solid brass accents', '₹800 – ₹1,200', 'Atelier Crafted'],
+            ['Luxury Banquettes & Finishes', 'custom velvet booths, micro-cement wall finishes, solid brass accents', '₹800 – ₹1,200', 'workshop Crafted'],
           ],
         },
       },

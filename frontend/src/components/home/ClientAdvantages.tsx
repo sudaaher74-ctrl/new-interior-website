@@ -74,7 +74,7 @@ export default function ClientAdvantages() {
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-3"
             >
-              ✦ ARCHITECTURAL RIGOR ✦
+              ✦ WHY BUSINESSES CHOOSE US ✦
             </motion.span>
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
@@ -98,7 +98,7 @@ export default function ClientAdvantages() {
             transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="text-sm sm:text-base text-stone-600 max-w-md font-light leading-relaxed"
           >
-            We remove the traditional vulnerabilities of commercial fit-outs: fragmented contracts, schedule slippages, and diluted architectural integrity.
+            One team manages the design and construction, so you have one point of contact and a clear project plan.
           </motion.p>
         </div>
 
@@ -137,7 +137,7 @@ export default function ClientAdvantages() {
 
               {/* Bottom Hairline Highlight */}
               <div className="mt-8 pt-4 border-t border-stone-100 flex items-center justify-between text-[11px] uppercase tracking-wider text-stone-400">
-                <span>Verified Standard</span>
+                <span>Our Commitment</span>
                 <span className="text-[#8F6E38] font-medium">0{idx + 1}</span>
               </div>
             </motion.div>

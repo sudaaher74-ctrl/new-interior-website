@@ -51,5 +51,5 @@ export const BUSINESS_INFO = {
     'Thane',
     'Navi Mumbai (CBD Belapur, Vashi, Airoli, Ghansoli, Turbhe, Kharghar, Nerul)',
   ],
-  nationalReach: 'Pan-India Execution (Projects across Mumbai, Pune, Delhi NCR, Bengaluru, Hyderabad, Indore)',
+  nationalReach: 'Pan-India Execution (Turnkey interior projects for businesses across India)',
 };

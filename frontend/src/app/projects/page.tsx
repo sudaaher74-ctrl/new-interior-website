@@ -74,11 +74,11 @@ function ProjectsContent() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-stone-200">
           <div>
             <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-[#0F0F12] leading-[1.05]">
-              COMMERCIAL INTERIOR <br />
-              <span className="font-serif italic font-normal text-[#8F6E38]">PROJECTS &amp; CASE STUDIES</span>
+              OUR COMPLETED <br />
+              <span className="font-serif italic font-normal text-[#8F6E38]">PROJECTS</span>
             </h1>
             <p className="mt-4 text-sm sm:text-base text-stone-600 font-light max-w-2xl leading-relaxed">
-              Explore our realized turnkey environments—from high-density corporate headquarters and iconic hospitality spaces to bespoke joinery fabrication across Mumbai, Navi Mumbai, and pan-India.
+              Explore offices, restaurants, shops, and hospitality spaces completed by our team across India.
             </p>
           </div>
 
@@ -88,12 +88,12 @@ function ProjectsContent() {
               <div className="text-2xl sm:text-3xl font-display font-medium text-[#8F6E38]">
                 {ALL_PROJECTS.length}+
               </div>
-              <div className="text-[10px] uppercase tracking-[0.2em] text-stone-500 mt-0.5">Projects Realized</div>
+              <div className="text-[10px] uppercase tracking-[0.2em] text-stone-500 mt-0.5">Projects Completed</div>
             </div>
             <div className="h-8 w-[1px] bg-stone-200" />
             <div>
               <div className="text-2xl sm:text-3xl font-display font-medium text-[#0F0F12]">100%</div>
-              <div className="text-[10px] uppercase tracking-[0.2em] text-stone-500 mt-0.5">Turnkey On-Time</div>
+              <div className="text-[10px] uppercase tracking-[0.2em] text-stone-500 mt-0.5">On-Time Handover</div>
             </div>
           </div>
         </div>
@@ -135,7 +135,7 @@ function ProjectsContent() {
           </div>
 
           <div className="text-xs text-stone-500 uppercase tracking-[0.2em]">
-            Showing <span className="text-[#8F6E38] font-semibold">{filteredProjects.length}</span> Spaces
+            Showing <span className="text-[#8F6E38] font-semibold">{filteredProjects.length}</span> Projects
           </div>
         </div>
       </div>
@@ -255,10 +255,10 @@ function ProjectsContent() {
               Have a Specific Space in Mind?
             </span>
             <h3 className="font-display font-light text-2xl sm:text-3xl text-[#0F0F12] uppercase tracking-tight">
-              COMMISSION AN ARCHITECTURAL CONSULTATION
+              TALK TO US ABOUT YOUR PROJECT
             </h3>
             <p className="mt-2 text-sm text-stone-600 font-light leading-relaxed">
-              Our studio directors will evaluate your floorplate, conduct feasibility audits, and formulate a turnkey execution proposal within 48 hours.
+              Our team will review your floor plan, discuss what you need, and share a project proposal within 48 hours.
             </p>
           </div>
           <div className="relative z-10 shrink-0">
@@ -266,7 +266,7 @@ function ProjectsContent() {
               href="/contact"
               className="inline-flex items-center gap-2 rounded-full bg-[#0F0F12] text-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#8F6E38] transition-all duration-300 shadow-md"
             >
-              <span>Initiate Project Consultation</span>
+              <span>Contact Our Team</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>

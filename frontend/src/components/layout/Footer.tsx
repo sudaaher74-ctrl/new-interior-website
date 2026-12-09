@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowUpRight, Mail, Phone, MapPin } from 'lucide-react';
 
 export default function Footer() {
@@ -16,10 +17,10 @@ export default function Footer() {
               </span>
             </div>
             <h3 className="font-display font-light text-2xl sm:text-3xl lg:text-4xl text-[#0F0F12] uppercase tracking-tight">
-              Headquartered in Mumbai &bull; Turnkey Active in 10+ Metros
+              Based in Mumbai &bull; Working Across India
             </h3>
             <p className="text-sm text-[#52525B] font-light mt-3 max-w-2xl leading-relaxed">
-              Serving Mumbai, Navi Mumbai, Delhi NCR, Hyderabad, Bengaluru, Pune, and Indore with full on-site project management teams and dedicated joinery factories.
+              We design and build offices, shops, restaurants, and other business spaces across India.
             </p>
           </div>
 
@@ -43,12 +44,16 @@ export default function Footer() {
 
         {/* Multi-Column Link Layout */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-16 border-b border-stone-200">
-          {/* Col 1: Brand & Atelier Summary (4 cols) */}
+          {/* Col 1: Brand Summary (4 cols) */}
           <div className="lg:col-span-4">
-            <Link href="/" className="inline-block group mb-5">
-              <span className="font-display font-medium text-lg tracking-[0.2em] uppercase text-[#0F0F12] group-hover:text-[#8F6E38] transition-colors">
-                OS <span className="text-[#8F6E38]">INTERIOR</span>
-              </span>
+            <Link href="/" aria-label="OS Interiors home" className="inline-block mb-5">
+              <Image
+                src="/images/os-interiors-logo.png"
+                alt="OS Interiors"
+                width={150}
+                height={127}
+                className="h-[88px] w-[104px] object-contain"
+              />
             </Link>
             <p className="text-sm text-[#52525B] font-light leading-relaxed max-w-sm mb-6">
               Premier commercial and corporate interior design and contracting firm. Delivering high-performance corporate fit-outs, executive boardrooms, and considered interior detailing across India.
@@ -56,7 +61,7 @@ export default function Footer() {
             <div className="flex items-start gap-2.5 text-xs text-[#52525B] font-light">
               <MapPin className="h-4 w-4 text-[#8F6E38] shrink-0 mt-0.5" />
               <span>
-                Headquarters &amp; Atelier: Kandivali West, Mumbai &bull; Serving Mumbai, Navi Mumbai &amp; Pan-India
+                Office and workshop: Kandivali West, Mumbai &bull; Projects across India
               </span>
             </div>
           </div>
@@ -204,7 +209,7 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-light text-stone-500">
           <p>&copy; {new Date().getFullYear()} OS Interiors Studio. All architectural rights reserved.</p>
           <p className="font-serif italic text-sm text-[#8F6E38]">
-            Investir l&apos;espace &bull; Progettare la Materia &bull; Architecture &amp; Craft
+            Thoughtful spaces &bull; Good design &bull; Built to last
           </p>
         </div>
       </div>

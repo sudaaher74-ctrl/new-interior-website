@@ -23,7 +23,7 @@ export default function FAQAccordion() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="text-xs uppercase tracking-[0.3em] font-medium text-[#8F6E38] block mb-3"
           >
-            ✦ CLARITY &amp; DILIGENCE ✦
+              ✦ YOUR QUESTIONS ANSWERED ✦
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -32,7 +32,7 @@ export default function FAQAccordion() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           >
             <span className="font-display font-light text-[36px] sm:text-[48px] md:text-[60px] tracking-tight uppercase text-[#0F0F12] block leading-[1.05]">
-              FREQUENTLY POSED
+              FREQUENTLY ASKED
             </span>
             <span className="font-serif italic font-normal text-[36px] sm:text-[48px] md:text-[60px] text-[#8F6E38]">
               Questions.
@@ -45,7 +45,7 @@ export default function FAQAccordion() {
             transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-sm sm:text-base text-stone-600 font-light leading-relaxed"
           >
-            Answers regarding our turnkey methodology, concurrent prefabrication schedules, and project director protocols.
+            Find out how we plan, build, and hand over your project.
           </motion.p>
         </div>
 

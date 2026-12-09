@@ -20,8 +20,8 @@ export const projects = [
       'A turnkey full-service restaurant project where operational efficiency mattered as much as aesthetic impact. Covers and kitchen flow were planned first, so throughput was resolved before the dining experience was styled.',
       'Warm lighting, natural stone, wood and custom joinery were then brought into a single cohesive environment. Civil, electrical, plumbing, HVAC, fire fighting, acoustics, furniture and signage all ran under one contract, with a dedicated project manager reporting weekly to the client.',
     ],
-    gallery: ['/images/bombayB2.webp'],
-    galleryWide: '/images/IMG_2695.webp',
+    gallery: ['/images/bombayB1.webp'],
+    galleryWide: '/images/bombayB1.webp',
     altText: 'Modern turnkey restaurant interior for Bombay Barbeque in Malad with warm lighting and custom wood joinery',
   },
   {
@@ -50,7 +50,7 @@ export const projects = [
     scope: 'Turnkey',
     status: 'Completed',
     delivered: ['Civil', 'MEP', 'Joinery', 'Furniture', 'Lighting', 'Signage'],
-    gallery: ['/images/caffe.webp'],
+    gallery: ['/images/Kandivali!.webp'],
     galleryWide: '/images/IMG_2705.webp',
     altText: 'Dynamic restaurant interior for 99 Wok Street in Kandivali with custom lighting and seating',
   },
@@ -98,8 +98,6 @@ export const projects = [
     gallery: [
       '/images/china-airlines-2.webp',
       '/images/china-airlines-3.webp',
-      '/images/china-airlines-4.webp',
-      '/images/china-airlines-5.webp',
     ],
     galleryWide: '/images/china-airlines-1.webp',
     altText: 'Turnkey corporate fit-out for China Airlines at Navi Mumbai International Cargo Airport',

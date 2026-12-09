@@ -151,7 +151,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               href={`/contact?project=${encodeURIComponent(project.name)}`}
               className="inline-flex items-center gap-2 rounded-full bg-[#0F0F12] text-white px-7 py-3 text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#8F6E38] transition-all shadow-md"
             >
-              <span>Commission Similar Space</span>
+              <span>Plan a Similar Project</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>
@@ -180,14 +180,14 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           <div className="lg:col-span-8 space-y-10">
             <div>
               <span className="text-xs uppercase tracking-[0.25em] text-[#8F6E38] font-semibold block mb-2">
-                Case Study Overview
+                About This Project
               </span>
               <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#0F0F12] mb-4">
-                Architectural Approach &amp; Scope
+                Design and Work Completed
               </h2>
               <p className="text-sm sm:text-base text-stone-600 font-light leading-relaxed">
                 {project.description ||
-                  `A complete turnkey interior fit-out executed under single-contract master accountability by OS Interior. The project combined space planning, licensed civil works, MEP engineering, and detailed interior finishing.`}
+                  `Our team managed this project from space planning through construction and finishing. We coordinated the building work, electrical, plumbing, air-conditioning, and final handover.`}
               </p>
             </div>
 
@@ -195,7 +195,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             {project.deliverables && project.deliverables.length > 0 && (
               <div className="rounded-2xl bg-white border border-stone-200/90 p-8 shadow-sm">
                 <h3 className="font-display text-lg uppercase tracking-tight text-[#0F0F12] mb-4">
-                  Executed Deliverables &amp; Civil Scope
+                  Work Completed
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-stone-700 font-light">
                   {project.deliverables.map((item) => (
@@ -212,7 +212,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             {project.gallery && project.gallery.length > 0 && (
               <div>
                 <h3 className="font-display text-xl uppercase tracking-tight text-[#0F0F12] mb-6">
-                  Project Gallery &amp; Detail Angles
+                  Project Photos
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {project.gallery.map((imgUrl, idx) => (
@@ -238,13 +238,13 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           <div className="lg:col-span-4 space-y-6">
             <div className="rounded-[24px] bg-white border border-stone-200/90 p-6 sm:p-8 space-y-6 shadow-sm">
               <h3 className="font-display text-lg uppercase tracking-tight text-[#0F0F12] pb-3 border-b border-stone-100">
-                Project Dossier
+                Project Details
               </h3>
 
               <div className="space-y-4 text-xs font-light">
                 <div>
                   <span className="text-[10px] uppercase tracking-wider text-stone-500 block">
-                    Client / Establishment
+                    Client / Business
                   </span>
                   <span className="text-sm font-medium text-[#0F0F12]">{project.name}</span>
                 </div>
