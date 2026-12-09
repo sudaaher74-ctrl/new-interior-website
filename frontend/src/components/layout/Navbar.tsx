@@ -72,12 +72,12 @@ export default function Navbar() {
               {/* Studio Logo */}
               <Link href="/" aria-label="OS Interiors home" className="flex shrink-0 items-center">
                 <Image
-                  src="/images/os-interiors-logo.png"
+                  src="/images/os-interiors-wordmark.png"
                   alt="OS Interiors"
-                  width={120}
-                  height={101}
+                  width={180}
+                  height={72}
                   priority
-                  className="h-[36px] w-[42px] sm:h-[40px] sm:w-[48px] object-contain"
+                  className="h-[38px] w-[96px] sm:h-[44px] sm:w-[110px] object-contain"
                 />
               </Link>
 
