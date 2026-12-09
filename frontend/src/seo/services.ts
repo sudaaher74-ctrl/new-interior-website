@@ -37,7 +37,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
   {
     slug: 'corporate-interiors',
     title: 'Corporate Interior Design',
-    shortTitle: 'Corporate Interiors',
+    shortTitle: 'Corporate Offices',
     primaryKeyword: 'corporate interior designers Mumbai',
     secondaryKeywords: [
       'corporate office interior Mumbai',
@@ -108,7 +108,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
   {
     slug: 'commercial-interiors',
     title: 'Commercial Interior Design',
-    shortTitle: 'Commercial Interiors',
+    shortTitle: 'Restaurants & Dining',
     primaryKeyword: 'commercial interior designers Mumbai',
     secondaryKeywords: [
       'commercial interior company Mumbai',
@@ -175,7 +175,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
   {
     slug: 'office-interiors',
     title: 'Office Interior Design',
-    shortTitle: 'Office Interiors',
+    shortTitle: 'Retail & Showrooms',
     primaryKeyword: 'office interior designers Mumbai',
     secondaryKeywords: [
       'office interior company Mumbai',
@@ -242,7 +242,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
   {
     slug: 'turnkey-interiors',
     title: 'Turnkey Interior Contracting',
-    shortTitle: 'Turnkey Interiors',
+    shortTitle: 'Hospitality & Lounges',
     primaryKeyword: 'turnkey interior contractors Mumbai',
     secondaryKeywords: [
       'turnkey interior company India',
@@ -309,7 +309,7 @@ export const SERVICES_CATALOG: ServiceDetail[] = [
   {
     slug: 'office-fit-out',
     title: 'Corporate Fit-Out Solutions',
-    shortTitle: 'Corporate Fit-Out',
+    shortTitle: 'Office Fit-Out',
     primaryKeyword: 'corporate fit out company Mumbai',
     secondaryKeywords: [
       'commercial fit out contractors Mumbai',
