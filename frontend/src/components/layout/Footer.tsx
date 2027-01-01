@@ -205,12 +205,38 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar: Copyright & Cormorant Garamond Architectural Motto */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-light text-stone-500">
-          <p>&copy; {new Date().getFullYear()} OS Interiors Studio. All architectural rights reserved.</p>
-          <p className="font-serif italic text-sm text-[#8F6E38]">
-            Thoughtful spaces &bull; Good design &bull; Built to last
-          </p>
+        {/* Bottom Bar: Copyright, Digital Partners & Architectural Motto */}
+        <div className="pt-8 flex flex-col gap-4 text-xs font-light text-stone-500">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; {new Date().getFullYear()} OS Interiors Studio. All architectural rights reserved.</p>
+            <p className="font-serif italic text-sm text-[#8F6E38]">
+              Thoughtful spaces &bull; Good design &bull; Built to last
+            </p>
+          </div>
+          <div className="pt-4 border-t border-stone-200/70 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-stone-500">
+            <p>
+              Website Development &amp; SEO Maintenance by{' '}
+              <a
+                href="https://divo.co.in"
+                target="_blank"
+                rel="noopener"
+                className="font-medium text-[#0F0F12] hover:text-[#8F6E38] underline underline-offset-4 transition-colors"
+              >
+                Divo (divo.co.in)
+              </a>
+            </p>
+            <p>
+              SEO Software Powered by{' '}
+              <a
+                href="https://reigel.in"
+                target="_blank"
+                rel="noopener"
+                className="font-medium text-[#0F0F12] hover:text-[#8F6E38] underline underline-offset-4 transition-colors"
+              >
+                Reigel (reigel.in)
+              </a>
+            </p>
+          </div>
         </div>
       </div>
     </footer>

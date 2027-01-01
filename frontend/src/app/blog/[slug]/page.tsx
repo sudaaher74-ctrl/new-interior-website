@@ -11,6 +11,7 @@ import {
   Briefcase,
   AlertCircle,
   HelpCircle,
+  ExternalLink,
 } from 'lucide-react';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import {
@@ -28,6 +29,38 @@ interface BlogPostPageProps {
   params: Promise<{
     slug: string;
   }>;
+}
+
+function renderTextWithLinks(text: string): React.ReactNode {
+  const linkRegex = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
+  const parts: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = linkRegex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index));
+    }
+    const [, anchorText, url] = match;
+    parts.push(
+      <a
+        key={`${url}-${match.index}`}
+        href={url}
+        target="_blank"
+        rel="noopener"
+        className="text-[#8F6E38] font-medium underline underline-offset-4 hover:text-[#0F0F12] transition-colors"
+      >
+        {anchorText}
+      </a>
+    );
+    lastIndex = linkRegex.lastIndex;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+
+  return parts.length > 0 ? parts : text;
 }
 
 export async function generateStaticParams() {
@@ -192,6 +225,30 @@ export default async function BlogPostDetailPage({ params }: BlogPostPageProps) 
                 </nav>
               </div>
 
+              {/* Optional Featured Partner / External Resource */}
+              {post.externalResource && (
+                <div className="rounded-[20px] bg-[#F5F3EE] border border-[#8F6E38]/40 p-6 shadow-sm">
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#8F6E38] mb-2">
+                    <ExternalLink className="h-4 w-4" />
+                    {post.externalResource.badge}
+                  </div>
+                  <h3 className="font-display font-light text-base text-[#0F0F12] mb-2">
+                    {post.externalResource.name}
+                  </h3>
+                  <p className="text-xs text-stone-600 leading-relaxed mb-4">
+                    {post.externalResource.description}
+                  </p>
+                  <a
+                    href={post.externalResource.url}
+                    target="_blank"
+                    rel="noopener"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#8F6E38] hover:text-[#0F0F12] transition-colors"
+                  >
+                    {post.externalResource.ctaText} <ArrowRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              )}
+
               {/* Related Service Cross-Link */}
               {relatedService && (
                 <div className="rounded-[20px] bg-white border border-stone-200/90 p-6 shadow-sm">
@@ -271,7 +328,7 @@ export default async function BlogPostDetailPage({ params }: BlogPostPageProps) 
                 <div className="space-y-4 text-sm sm:text-base text-stone-700 font-light leading-relaxed">
                   {section.content.map((paragraph, pIdx) => (
                     <p key={pIdx} className="whitespace-pre-line">
-                      {paragraph}
+                      {renderTextWithLinks(paragraph)}
                     </p>
                   ))}
                 </div>
@@ -313,7 +370,7 @@ export default async function BlogPostDetailPage({ params }: BlogPostPageProps) 
                         {section.callout.title}
                       </h3>
                       <p className="text-xs text-stone-700 leading-relaxed">
-                        {section.callout.text}
+                        {renderTextWithLinks(section.callout.text)}
                       </p>
                     </div>
                   </div>
@@ -340,7 +397,7 @@ export default async function BlogPostDetailPage({ params }: BlogPostPageProps) 
                         {faq.question}
                       </h3>
                       <p className="text-xs sm:text-sm text-stone-600 font-light leading-relaxed">
-                        {faq.answer}
+                        {renderTextWithLinks(faq.answer)}
                       </p>
                     </div>
                   ))}
